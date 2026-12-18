@@ -27,14 +27,14 @@ export function Approach() {
   const Icon = stages[active].icon;
 
   return (
-    <section data-section="approach" className="on-dark overflow-hidden bg-royal text-white">
+    <section data-section="approach" className="on-dark overflow-hidden bg-brand text-white">
       <div className="pt-12 pb-12 md:pt-20 md:pb-24">
-        <SectionHeading label="How we work" title="Four stages. One shared understanding." tone="blue" className="container-x" />
+        <SectionHeading label="How we work" title="Four stages. One shared understanding." tone="brand" className="container-x" />
         <div ref={ref} className="relative mt-9 md:mt-12" onMouseEnter={() => setHold(true)} onMouseLeave={() => setHold(false)}>
           <div className="mx-auto flex min-h-[290px] w-[288px] flex-col items-center text-center" aria-live="off">
             <span className="grid size-[88px] place-items-center rounded-[20px] bg-white/20 md:size-[104px]"><Icon key={active} size={46} strokeWidth={1.6} className="fade-up" aria-hidden="true" /></span>
             <h3 className="mt-5 text-[24px] leading-[1.6] font-semibold md:text-[28px]">{stages[active].name}</h3>
-            <p key={stages[active].name} className="fade-up mt-1 text-[14px] leading-[1.6] font-medium text-white/90 md:text-[16px]">{stages[active].text}</p>
+            <p key={stages[active].name} className="fade-up mt-1 text-[14px] leading-[1.6] font-medium text-white md:text-[16px]">{stages[active].text}</p>
           </div>
           <svg className="mx-auto mt-2 block" width="18" height="10" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 0h18L9 10Z" fill="#fff" /></svg>
 

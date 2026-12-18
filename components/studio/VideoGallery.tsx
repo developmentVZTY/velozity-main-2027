@@ -30,8 +30,8 @@ function VideoCard({ video, onOpen }: { video: Video; onOpen: () => void }) {
       <span className="relative block aspect-[4/5] overflow-hidden rounded-2xl bg-night md:rounded-[20px]">
         <img src={thumb(video)} alt="" width={video.w} height={video.h} loading="lazy" className="absolute inset-0 size-full object-cover" />
         <video ref={player} muted loop playsInline preload="none" onPlaying={() => setPlaying(true)} aria-hidden="true" className={`absolute inset-0 size-full object-cover transition-opacity duration-500 ${playing ? "opacity-100" : "opacity-0"}`} />
-        <span className="absolute top-3 left-3 rounded-full bg-white px-3 py-1 text-[12px] font-semibold text-royal">{VIDEO_TYPES[video.type]}</span>
-        <span className="absolute right-3 bottom-3 flex items-center gap-1.5 rounded-full bg-night/70 px-3 py-1 text-[12px] font-medium text-white transition-colors group-hover:bg-royal"><Play size={11} fill="currentColor" />{minutes(video.dur)}</span>
+        <span className="absolute top-3 left-3 rounded-full bg-white px-3 py-1 text-[12px] font-semibold text-brand">{VIDEO_TYPES[video.type]}</span>
+        <span className="absolute right-3 bottom-3 flex items-center gap-1.5 rounded-full bg-night/70 px-3 py-1 text-[12px] font-medium text-white transition-colors group-hover:bg-brand"><Play size={11} fill="currentColor" />{minutes(video.dur)}</span>
       </span>
       <span className="mt-3 block text-[15px] leading-[1.4] font-semibold md:text-[17px]">{video.title}</span>
       <span className="mt-1 block text-[13px] text-slate md:text-[14px]">{video.brand} · {video.cat}</span>

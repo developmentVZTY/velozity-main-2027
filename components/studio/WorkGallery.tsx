@@ -27,7 +27,7 @@ function SeriesCard({ series, onOpen }: { series: Work[]; onOpen: (w: Work) => v
         ))}
         {many && <span className="absolute inset-x-0 bottom-3 flex justify-center gap-1" aria-hidden="true">{series.map((w, i) => <i key={w.id} className={cn("h-1 rounded-full bg-white transition-all", i === at ? "w-4" : "w-1 opacity-60")} />)}</span>}
       </span>
-      <span className="mt-3 block text-[12px] font-semibold text-royal md:text-[13px]">{INDUSTRIES[first.ind]}</span>
+      <span className="mt-3 block text-[12px] font-semibold text-brand md:text-[13px]">{INDUSTRIES[first.ind]}</span>
       <span className="mt-1 block text-[15px] leading-[1.4] font-semibold md:text-[17px]">{many ? first.brand : first.title}</span>
       <span className="mt-1 block text-[13px] text-slate md:text-[14px]">{many ? `${series.length} designs · ${formats}` : `${first.brand} · ${formats}`}</span>
     </button>
@@ -62,7 +62,7 @@ export function WorkGallery() {
       <div className="mt-6 grid grid-cols-2 gap-x-4 gap-y-7 md:mt-8 md:grid-cols-3 md:gap-x-6 lg:grid-cols-4">
         {series.slice(0, shown).map((s) => <SeriesCard key={`${industry}-${format}-${s[0].id}`} series={s} onOpen={(w) => openViewer(flat, w)} />)}
       </div>
-      {shown < series.length && <div className="mt-10 text-center"><button type="button" onClick={() => setShown(shown + PAGE)} className="btn-base h-12 border border-royal/50 px-7 text-[16px] font-semibold text-royal hover:bg-royal hover:text-white">Load more</button></div>}
+      {shown < series.length && <div className="mt-10 text-center"><button type="button" onClick={() => setShown(shown + PAGE)} className="btn-base h-12 border border-brand/50 px-7 text-[16px] font-semibold text-brand hover:bg-brand hover:text-white">Load more</button></div>}
     </>
   );
 }

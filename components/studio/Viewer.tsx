@@ -77,7 +77,7 @@ export function Viewer() {
     if (e.key === "ArrowLeft") go(view.index - 1);
   };
   const collection = item && !isVideo(item) ? COLLECTIONS.get(item.col)! : null;
-  const arrow = "absolute top-1/2 z-10 grid size-11 -translate-y-1/2 place-items-center rounded-full bg-night/60 text-white transition-colors hover:bg-royal";
+  const arrow = "absolute top-1/2 z-10 grid size-11 -translate-y-1/2 place-items-center rounded-full bg-night/60 text-white transition-colors hover:bg-brand";
 
   return (
     <dialog ref={dialog} onClose={onClose} onKeyDown={onKeyDown} aria-label={item ? `${item.title}, ${item.brand}` : "Studio work"} className="on-dark m-0 h-dvh max-h-none w-screen max-w-none overflow-hidden bg-night text-white backdrop:bg-night">
@@ -97,7 +97,7 @@ export function Viewer() {
             </div>
             <div ref={strip} className="relative hidden gap-2 overflow-x-auto p-4 [scrollbar-width:none] sm:flex">
               {view.list.map((x, i) => (
-                <button key={x.id} type="button" onClick={() => go(i)} aria-label={x.title} aria-current={i === view.index || undefined} className={cn("h-16 w-13 shrink-0 overflow-hidden rounded-lg border-2 transition", i === view.index ? "border-royal-soft" : "border-transparent opacity-50 hover:opacity-100")}>
+                <button key={x.id} type="button" onClick={() => go(i)} aria-label={x.title} aria-current={i === view.index || undefined} className={cn("h-16 w-13 shrink-0 overflow-hidden rounded-lg border-2 transition", i === view.index ? "border-brand-soft" : "border-transparent opacity-50 hover:opacity-100")}>
                   <img src={thumb(x)} alt="" loading="lazy" className="size-full object-cover" />
                 </button>
               ))}
@@ -106,10 +106,10 @@ export function Viewer() {
           <div className="flex max-h-[42dvh] flex-col overflow-y-auto border-t border-white/12 p-5 lg:max-h-none lg:border-t-0 lg:border-l lg:p-8">
             <div className="flex items-center justify-between">
               <span className="text-[14px] text-white/70 tabular-nums">{view.index + 1} / {view.list.length}</span>
-              <button type="button" autoFocus onClick={() => dialog.current?.close()} aria-label="Close" className="grid size-10 place-items-center rounded-full bg-white/12 transition-colors hover:bg-royal"><X size={18} /></button>
+              <button type="button" autoFocus onClick={() => dialog.current?.close()} aria-label="Close" className="grid size-10 place-items-center rounded-full bg-white/12 transition-colors hover:bg-brand"><X size={18} /></button>
             </div>
             <div aria-live="polite" className="mt-4 lg:mt-auto">
-              <p className="text-[14px] font-medium text-royal-soft">{item.brand}</p>
+              <p className="text-[14px] font-medium text-brand-soft">{item.brand}</p>
               <h2 className="mt-1 text-[22px] leading-[1.25] font-semibold lg:text-[28px]">{item.title}</h2>
             </div>
             <dl className="mt-5">
@@ -120,7 +120,7 @@ export function Viewer() {
             {collection && (
               <div className="border-t border-white/15 pt-4">
                 <p className="text-[14px] leading-[1.6] text-white/75">{collection.desc}</p>
-                {view.list !== collection.works && <button type="button" onClick={() => setView({ list: collection.works, index: collection.works.indexOf(item as Work) })} className="btn-base mt-4 h-10 w-full bg-white px-6 text-[14px] font-medium text-royal hover:bg-sky">Open {collection.name}</button>}
+                {view.list !== collection.works && <button type="button" onClick={() => setView({ list: collection.works, index: collection.works.indexOf(item as Work) })} className="btn-base mt-4 h-10 w-full bg-white px-6 text-[14px] font-medium text-brand hover:bg-blush">Open {collection.name}</button>}
               </div>
             )}
           </div>

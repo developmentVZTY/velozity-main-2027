@@ -27,11 +27,11 @@ export function Hero() {
     <section data-section="hero" className="bg-white">
       <div className="container-x grid items-center gap-12 pt-10 pb-12 md:pt-[72px] lg:grid-cols-[minmax(0,642px)_minmax(0,526px)] lg:justify-between lg:gap-10 lg:pt-[87px] lg:pb-11">
         <div className="min-w-0">
-          <p className="inline-flex min-h-8 items-center gap-2 rounded-full border border-line px-4 py-1 text-[12px] font-bold text-[#475569] uppercase md:text-[13px]">
-            <span className="size-1.5 rounded-full bg-royal" aria-hidden="true" />Building Better Intelligence
+          <p className="inline-flex min-h-8 items-center gap-2 rounded-full border border-line px-4 py-1 text-[12px] font-bold text-[#545454] uppercase md:text-[13px]">
+            <span className="size-1.5 rounded-full bg-brand" aria-hidden="true" />Building Better Intelligence
           </p>
           <h1 className="type-hero mt-5 text-ink md:mt-7" aria-label="We build agents that run the boring half of your business.">
-            <span aria-hidden="true">We build agents that run the boring half of your{" "}<span key={word} className={`block text-royal ${i ? "fade-up" : ""}`}>{word}</span></span>
+            <span aria-hidden="true">We build agents that run the boring half of your{" "}<span key={word} className={`block text-brand ${i ? "fade-up" : ""}`}>{word}</span></span>
           </h1>
           <p className="type-lead mt-5 max-w-[500px] text-muted md:mt-6">
             <span key={lead} className={`block ${i ? "fade-up" : ""}`}>{lead} <br className="hidden sm:block" />{follow}</span>
@@ -48,7 +48,7 @@ export function Hero() {
               <span className="text-[16px] font-bold tracking-[-0.02em] text-ink">LabMind</span>
               <span className="hidden h-5 w-px bg-line sm:block" aria-hidden="true" />
               <span className="hidden text-[14px] text-muted sm:block">AI lab OS for diagnostics</span>
-              <span className="ml-auto grid size-8 shrink-0 place-items-center rounded-full bg-sky text-royal"><ArrowUpRight size={11} /></span>
+              <span className="ml-auto grid size-8 shrink-0 place-items-center rounded-full bg-blush text-brand"><ArrowUpRight size={11} /></span>
             </span>
           </Link>
 

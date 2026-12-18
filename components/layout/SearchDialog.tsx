@@ -45,12 +45,12 @@ export function SearchDialog() {
   }, [pages, query]);
 
   return (
-    <dialog ref={dialog} aria-labelledby="search-title" onClick={closeOnBackdrop} className="m-auto mt-[10vh] w-[min(680px,calc(100%-32px))] rounded-[20px] bg-white p-6 text-ink shadow-[0_30px_80px_rgb(1_8_61/0.25)] backdrop:bg-navy/50 md:p-8">
+    <dialog ref={dialog} aria-labelledby="search-title" onClick={closeOnBackdrop} className="m-auto mt-[10vh] w-[min(680px,calc(100%-32px))] rounded-[20px] bg-white p-6 text-ink shadow-[0_30px_80px_rgb(0_0_0/0.25)] backdrop:bg-black/50 md:p-8">
       <div className="flex items-center justify-between gap-4">
         <h2 id="search-title" className="text-[20px] font-semibold md:text-[24px]">What would you like to explore?</h2>
-        <button type="button" aria-label="Close search" onClick={() => dialog.current?.close()} className="grid size-9 shrink-0 place-items-center rounded-full bg-ice hover:bg-royal hover:text-white"><X size={18} /></button>
+        <button type="button" aria-label="Close search" onClick={() => dialog.current?.close()} className="grid size-9 shrink-0 place-items-center rounded-full bg-ice hover:bg-brand hover:text-white"><X size={18} /></button>
       </div>
-      <label className="mt-5 flex h-12 items-center gap-3 rounded-xl border border-line px-4 focus-within:border-royal">
+      <label className="mt-5 flex h-12 items-center gap-3 rounded-xl border border-line px-4 focus-within:border-brand">
         <Search size={18} className="text-muted" aria-hidden="true" />
         <span className="sr-only">Search pages</span>
         <input type="search" autoFocus value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Try voice AI, construction, or data…" autoComplete="off" className="w-full bg-transparent text-[16px] outline-none" />
@@ -62,7 +62,7 @@ export function SearchDialog() {
           : results.map((r) => (
             <Link key={r.url} href={r.url} prefetch={false} onClick={() => dialog.current?.close()} className="group flex items-center justify-between gap-4 rounded-xl p-3 hover:bg-ice">
               <span><b className="block text-[15px] leading-5 font-semibold">{r.title}</b><small className="text-[12px] text-muted">{r.type}</small></span>
-              <ArrowRight size={16} className="shrink-0 text-royal transition-transform group-hover:translate-x-1" />
+              <ArrowRight size={16} className="shrink-0 text-brand transition-transform group-hover:translate-x-1" />
             </Link>
           ))}
       </div>

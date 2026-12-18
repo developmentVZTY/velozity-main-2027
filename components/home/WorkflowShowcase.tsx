@@ -52,25 +52,25 @@ export function WorkflowShowcase() {
   return (
     <section id="possibilities" data-section="workflow" className="on-dark relative overflow-hidden bg-night pt-12 pb-8 text-white md:pt-24 md:pb-14">
       <div className="absolute inset-0 [background:linear-gradient(rgb(255_255_255/0.04)_1px,transparent_1px)_0_0/56px_56px,linear-gradient(90deg,rgb(255_255_255/0.04)_1px,transparent_1px)_0_0/56px_56px] [mask-image:radial-gradient(70%_70%_at_50%_40%,#000,transparent)]" aria-hidden="true" />
-      <div className="absolute top-[26%] left-1/2 h-[520px] w-[1000px] max-w-full -translate-x-1/2 [background:radial-gradient(50%_50%_at_50%_50%,rgb(23_70_234/0.42),transparent)]" aria-hidden="true" />
+      <div className="absolute top-[26%] left-1/2 h-[520px] w-[1000px] max-w-full -translate-x-1/2 [background:radial-gradient(50%_50%_at_50%_50%,rgb(237_28_36/0.42),transparent)]" aria-hidden="true" />
       <div className="container-x relative">
         <div className="flex flex-col items-center text-center" data-reveal>
           <Pill dark><Workflow size={15} aria-hidden="true" />Agentic workflow engine</Pill>
-          <h2 className="mt-5 max-w-[640px] text-[24px] leading-[1.12] font-bold tracking-[-0.01em] md:text-[40px]">Your workflow runs itself. <span className="text-royal-soft">You stay in control.</span></h2>
+          <h2 className="mt-5 max-w-[640px] text-[24px] leading-[1.12] font-bold tracking-[-0.01em] md:text-[40px]">Your workflow runs itself. <span className="text-brand-soft">You stay in control.</span></h2>
           <p className="mt-5 max-w-[560px] text-[14px] leading-[1.7] text-white/70 md:text-[17px]">Agentic workflows that handle the repetitive, route the complex, and keep your team in control.</p>
         </div>
 
-        <div ref={ref} className="relative mx-auto mt-8 max-w-[800px] rounded-3xl border border-white/14 bg-linear-to-b from-white/[0.09] to-white/[0.05] p-4 shadow-[0_40px_100px_-30px_rgb(23_70_234/0.6)] md:mt-12 md:p-5" data-reveal>
+        <div ref={ref} className="relative mx-auto mt-8 max-w-[800px] rounded-3xl border border-white/14 bg-linear-to-b from-white/[0.09] to-white/[0.05] p-4 shadow-[0_40px_100px_-30px_rgb(237_28_36/0.6)] md:mt-12 md:p-5" data-reveal>
           <div className="flex items-center gap-3">
             <span className="grid size-9 shrink-0 place-items-center rounded-xl bg-white"><Image src="/assets/img/logo-mark-64.webp" alt="" width={64} height={64} className="size-5 object-contain" /></span>
             <p className="text-[15px] font-medium md:text-[17px]">{s.name}</p>
-            <p className="ml-auto flex items-center gap-2 text-[12px] font-semibold text-white/75"><i className={cn("size-2 rounded-full", shown < total ? "animate-pulse bg-royal-soft" : "bg-[#34d399]")} aria-hidden="true" />{shown < total ? "Running" : "Complete"}</p>
+            <p className="ml-auto flex items-center gap-2 text-[12px] font-semibold text-white/75"><i className={cn("size-2 rounded-full", shown < total ? "animate-pulse bg-brand-soft" : "bg-[#34d399]")} aria-hidden="true" />{shown < total ? "Running" : "Complete"}</p>
           </div>
 
           <ol className="mt-5 grid grid-cols-2 gap-2.5 md:grid-cols-4">
             {stages.map((name, i) => (
-              <li key={name} className={cn("rounded-xl border p-3 transition-colors duration-500", i < stage ? "border-royal-soft/40 bg-royal/30" : i === stage ? "border-royal-soft bg-royal/55" : "border-white/10 bg-white/[0.03]")}>
-                <p className="flex items-center justify-between text-[12px] font-semibold text-white/75">{name}{i < stage && <Check size={14} className="text-royal-soft" aria-label="Done" />}</p>
+              <li key={name} className={cn("rounded-xl border p-3 transition-colors duration-500", i < stage ? "border-brand-soft/40 bg-brand/30" : i === stage ? "border-brand-soft bg-brand/55" : "border-white/10 bg-white/[0.03]")}>
+                <p className="flex items-center justify-between text-[12px] font-semibold text-white/75">{name}{i < stage && <Check size={14} className="text-brand-soft" aria-label="Done" />}</p>
                 <p className="mt-1 text-[13px] leading-[1.35] font-semibold md:text-[14px]">{s.steps[i]}</p>
               </li>
             ))}
@@ -97,7 +97,7 @@ export function WorkflowShowcase() {
           <div className="mt-4 flex items-center justify-between gap-3">
             <div className="flex flex-wrap gap-2" role="group" aria-label="Choose a workflow">
               {scenarios.map((x, i) => (
-                <button key={x.name} type="button" aria-pressed={i === index} onClick={() => choose(i)} className={cn("flex h-9 items-center gap-2 rounded-full border px-3.5 text-[12px] font-semibold transition-colors md:text-[13px]", i === index ? "border-white bg-white text-royal" : "border-white/16 text-white hover:border-white/50")}><x.icon size={14} aria-hidden="true" />{x.name}</button>
+                <button key={x.name} type="button" aria-pressed={i === index} onClick={() => choose(i)} className={cn("flex h-9 items-center gap-2 rounded-full border px-3.5 text-[12px] font-semibold transition-colors md:text-[13px]", i === index ? "border-white bg-white text-brand" : "border-white/16 text-white hover:border-white/50")}><x.icon size={14} aria-hidden="true" />{x.name}</button>
               ))}
             </div>
             <Link href="/solutions/agentic-workflows/" aria-label="Explore agentic workflows" className="hidden size-11 shrink-0 place-items-center rounded-full bg-white text-night transition-transform hover:-translate-y-0.5 sm:grid"><ArrowUp size={20} /></Link>

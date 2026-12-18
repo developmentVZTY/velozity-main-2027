@@ -17,11 +17,11 @@ export function Testimonials() {
           {testimonials.map((t, i) => (
             <li key={t.name + t.product} className={cn("flex w-[300px] shrink-0 snap-center flex-col rounded-3xl bg-ice p-6 transition-opacity duration-500 md:w-[456px] md:p-8", i !== active && "opacity-50")}>
               <h3 className="text-[18px] leading-[1.4] font-medium md:text-[20px]">{t.stat}</h3>
-              <blockquote className="mt-4 text-[14px] leading-[1.6] text-[#5c5f66] md:text-[15px]">“{t.quote}”</blockquote>
+              <blockquote className="mt-4 text-[14px] leading-[1.6] text-[#5f5f5f] md:text-[15px]">“{t.quote}”</blockquote>
               <footer className="mt-auto pt-6">
                 <p className="text-[15px] font-medium">{t.name}</p>
-                <p className="text-[13px] leading-[1.5] text-[#6b6f78]">{t.role}</p>
-                <Link href={t.href} tabIndex={i === active ? 0 : -1} className="mt-2 inline-block text-[13px] font-semibold text-royal hover:underline">{t.product}</Link>
+                <p className="text-[13px] leading-[1.5] text-[#6f6f6f]">{t.role}</p>
+                <Link href={t.href} tabIndex={i === active ? 0 : -1} className="mt-2 inline-block text-[13px] font-semibold text-brand hover:underline">{t.product}</Link>
               </footer>
             </li>
           ))}

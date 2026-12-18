@@ -26,11 +26,11 @@ export function BriefDialog() {
   }, []);
 
   return (
-    <dialog ref={dialog} aria-labelledby="brief-title" onClick={closeOnBackdrop} className="m-auto w-[min(560px,calc(100%-32px))] overflow-hidden rounded-[24px] bg-white text-ink backdrop:bg-navy/55">
-      <button type="button" onClick={() => dialog.current?.close()} aria-label="Close" className="absolute top-3 right-3 z-10 grid size-9 place-items-center rounded-full bg-ice text-ink hover:bg-royal hover:text-white"><X size={18} /></button>
+    <dialog ref={dialog} aria-labelledby="brief-title" onClick={closeOnBackdrop} className="m-auto w-[min(560px,calc(100%-32px))] overflow-hidden rounded-[24px] bg-white text-ink backdrop:bg-black/55">
+      <button type="button" onClick={() => dialog.current?.close()} aria-label="Close" className="absolute top-3 right-3 z-10 grid size-9 place-items-center rounded-full bg-ice text-ink hover:bg-brand hover:text-white"><X size={18} /></button>
       <div className="px-6 pt-7 md:px-9">
         <p className="pill">Start a project</p>
-        <h2 id="brief-title" className="mt-4 text-[24px] leading-[1.2] font-semibold md:text-[28px]">Got a brand that needs to <span className="text-royal">move?</span></h2>
+        <h2 id="brief-title" className="mt-4 text-[24px] leading-[1.2] font-semibold md:text-[28px]">Got a brand that needs to <span className="text-brand">move?</span></h2>
       </div>
       <div className="[&>form]:rounded-none [&>form]:border-0 [&>form]:shadow-none">{source && <BriefForm source={source} autoFocus />}</div>
     </dialog>

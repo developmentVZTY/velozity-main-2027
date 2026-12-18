@@ -15,11 +15,11 @@ if (!src) throw new Error("Pass the folder of saved HTML pages.");
 
 // Old palette -> new palette, for colours written into style="" attributes and SVGs.
 const COLOURS = {
-  "#ed1c24": "#1746ea", "#c5151c": "#1239c0", "#fcebed": "#eef2ff", "#faf9f5": "#f6f7fb", "#f1eee9": "#f6f7fb",
-  "#1c1c1c": "#23272e", "#171717": "#1b1f2a", "#e7e3db": "#e6eaf2", "#787772": "#6b7280", "#686660": "#6b7280",
-  "#e9e7df": "#e6eaf2", "#f3f1ea": "#f6f7fb", "#1a1916": "#1b1f2a", "#fffdf9": "#ffffff", "#f4f2ec": "#f6f7fb",
-  "#e8e5df": "#e6eaf2", "#f5f3ee": "#f6f7fb", "#e8e6e0": "#e6eaf2", "#9c9f97": "#6b7280", "#878984": "#6b7280", "#b3b8ab": "#a9b4d0", "#c8ccc2": "#c3cbe0",
-  "#0eca7b": "#1746ea", "#09965c": "#1239c0", "#e0f8ee": "#e5edff", "#d0f5e5": "#dbe6ff", "#b0e8c8": "#bccbfa", "#f2f5f0": "#f6f7fb", "#2a2a28": "#ffffff", "#8a756a": "#6b7280", "#c45a5a": "#8a91a3", "#f5f0ee": "#f6f7fb", "#e0d8d4": "#e6eaf2", "#a0887a": "#6b7280", "#edf8f0": "#e5edff", "#c2e8cc": "#bccbfa", "#f8faf8": "#f7f8ff", "#e4ece4": "#e6eaf2",
+  "#ed1c24": "#ed1c24", "#c5151c": "#c5151c", "#fcebed": "#fef2f3", "#faf9f5": "#f7f7f7", "#f1eee9": "#f7f7f7",
+  "#1c1c1c": "#272727", "#171717": "#1f1f1f", "#e7e3db": "#eaeaea", "#787772": "#727272", "#686660": "#727272",
+  "#e9e7df": "#eaeaea", "#f3f1ea": "#f7f7f7", "#1a1916": "#1f1f1f", "#fffdf9": "#ffffff", "#f4f2ec": "#f7f7f7",
+  "#e8e5df": "#eaeaea", "#f5f3ee": "#f7f7f7", "#e8e6e0": "#eaeaea", "#9c9f97": "#727272", "#878984": "#727272", "#b3b8ab": "#b4b4b4", "#c8ccc2": "#cbcbcb",
+  "#0eca7b": "#ed1c24", "#09965c": "#c5151c", "#e0f8ee": "#feecec", "#d0f5e5": "#fee4e5", "#b0e8c8": "#fbcbcd", "#f2f5f0": "#f7f7f7", "#2a2a28": "#ffffff", "#8a756a": "#727272", "#c45a5a": "#919191", "#f5f0ee": "#f7f7f7", "#e0d8d4": "#eaeaea", "#a0887a": "#727272", "#edf8f0": "#feecec", "#c2e8cc": "#fbcbcd", "#f8faf8": "#f8f8f8", "#e4ece4": "#eaeaea",
 };
 const recolour = (s) => s
   .replace(/#[0-9a-f]{6}\b/gi, (c) => COLOURS[c.toLowerCase()] ?? c)
@@ -27,10 +27,10 @@ const recolour = (s) => s
 
 // Inline text colours that would be hard or impossible to read on the new backgrounds.
 const legible = (style) => style
-  .replace(/background:#ffffff;color:#fff\b/i, "background:#ffffff;color:#23272e").replace("border:1px solid #444", "border:1px solid #dfe4ef")
-  .replace(/background:#111\b(.*)color:#555\b/, "background:#111$1color:#a9b4d0")
-  .replace(/(^|;|\s)color:(#6b7280|#888|#999|#aaa|#8b8a7b|#8a91a3)\b/gi, "$1color:#5b6475").replace(/(^|;|\s)color:#d4a532\b/gi, "$1color:#8a6400")
-  .replace(/color:#86c46e/gi, "color:#1746ea").replace(/color:#c3cbe0/gi, "color:#ffffff").replace(/background:#25d366/gi, "background:#15803d");
+  .replace(/background:#ffffff;color:#fff\b/i, "background:#ffffff;color:#272727").replace("border:1px solid #444", "border:1px solid #e4e4e4")
+  .replace(/background:#111\b(.*)color:#555\b/, "background:#111$1color:#b4b4b4")
+  .replace(/(^|;|\s)color:(#727272|#888|#999|#aaa|#8b8a7b|#919191)\b/gi, "$1color:#646464").replace(/(^|;|\s)color:#d4a532\b/gi, "$1color:#8a6400")
+  .replace(/color:#86c46e/gi, "color:#ed1c24").replace(/color:#cbcbcb/gi, "color:#ffffff").replace(/background:#25d366/gi, "background:#15803d");
 
 function absolutise(url, route) {
   if (!url || /^(data:|mailto:|tel:|#|javascript:|sms:)/i.test(url)) return url;

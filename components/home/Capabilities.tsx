@@ -27,10 +27,10 @@ export function Capabilities() {
         <div className="mt-6 md:mt-10">
           {rows.map((r) => (
             <div key={r.title} className="grid gap-4 border-b border-line py-6 last:border-0 md:grid-cols-[260px_1fr] md:items-center md:gap-4 md:py-8">
-              <h3 className="text-[16px] leading-[1.3] font-bold md:text-[18px]"><Link href={r.all} className="transition-colors hover:text-royal">{r.title}</Link></h3>
+              <h3 className="text-[16px] leading-[1.3] font-bold md:text-[18px]"><Link href={r.all} className="transition-colors hover:text-brand">{r.title}</Link></h3>
               <ul className="flex flex-wrap gap-2 md:gap-3">
                 {r.items.map(([title, href]) => (
-                  <li key={href}><Link href={href} prefetch={false} className="flex min-h-9 items-center gap-2 rounded-full bg-[#f7f8fa] px-3.5 py-1.5 text-[13px] font-medium transition-colors hover:bg-royal hover:text-white md:px-4 md:text-[16px]"><LinkIcon href={href} size={15} />{title}</Link></li>
+                  <li key={href}><Link href={href} prefetch={false} className="flex min-h-9 items-center gap-2 rounded-full bg-[#f8f8f8] px-3.5 py-1.5 text-[13px] font-medium transition-colors hover:bg-brand hover:text-white md:px-4 md:text-[16px]"><LinkIcon href={href} size={15} />{title}</Link></li>
                 ))}
               </ul>
             </div>

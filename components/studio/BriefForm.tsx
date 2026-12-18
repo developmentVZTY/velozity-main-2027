@@ -83,18 +83,18 @@ export function BriefForm({ source, autoFocus = false }: { source: string; autoF
   }
 
   const first = values.name.trim().split(/\s+/)[0];
-  const field = "mt-5 h-12 w-full rounded-[10px] border border-[#dfe4ef] bg-ice px-4 text-[16px] outline-none focus:border-royal focus:bg-white focus:ring-2 focus:ring-royal/15 aria-invalid:border-[#c9353a]";
+  const field = "mt-5 h-12 w-full rounded-[10px] border border-[#e4e4e4] bg-ice px-4 text-[16px] outline-none focus:border-brand focus:bg-white focus:ring-2 focus:ring-brand/15 aria-invalid:border-[#c9353a]";
   const question = "text-[20px] leading-[1.35] font-semibold md:text-[24px]";
   const input = (name: "name" | "email" | "phone", label: string, type: string, autoComplete: string) => (
     <input key={name} name={name} type={type} autoComplete={autoComplete} value={values[name]} onChange={set(name)} aria-label={label} placeholder={label} aria-invalid={note ? true : undefined} aria-describedby="brief-note" className={field} />
   );
 
   return (
-    <form onSubmit={submit} noValidate className="rounded-[24px] border border-line bg-white p-6 text-ink shadow-[0_24px_60px_rgb(1_8_61/0.08)] md:p-9">
+    <form onSubmit={submit} noValidate className="rounded-[24px] border border-line bg-white p-6 text-ink shadow-[0_24px_60px_rgb(64_0_3/0.08)] md:p-9">
       <input type="text" name="website" value={values.website} onChange={set("website")} tabIndex={-1} autoComplete="off" aria-hidden="true" className="absolute -left-[9999px]" />
       <div className="flex items-center gap-4 text-[14px] font-medium text-slate">
         <span className="shrink-0">{complete ? "Brief ready" : `Step ${step} of ${STEPS}`}</span>
-        <span className="h-1.5 flex-1 overflow-hidden rounded-full bg-sky"><i className="block h-full origin-left rounded-full bg-royal transition-transform duration-500" style={{ transform: `scaleX(${Math.min(step, STEPS) / STEPS})` }} /></span>
+        <span className="h-1.5 flex-1 overflow-hidden rounded-full bg-blush"><i className="block h-full origin-left rounded-full bg-brand transition-transform duration-500" style={{ transform: `scaleX(${Math.min(step, STEPS) / STEPS})` }} /></span>
       </div>
       <div ref={panel} key={step} className="fade-up mt-7 min-h-[150px]">
         {step === 1 && <><p className={question}>First things first, what’s your name?</p>{input("name", "Your name", "text", "name")}</>}
@@ -104,7 +104,7 @@ export function BriefForm({ source, autoFocus = false }: { source: string; autoF
             <legend className={question}>What do you need?</legend>
             <div className="mt-5 flex flex-wrap gap-2">
               {NEEDS.map((n) => (
-                <label key={n} className="cursor-pointer rounded-full border border-line bg-white px-4 py-2 text-[14px] font-medium transition-colors has-checked:border-royal has-checked:bg-royal has-checked:text-white has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-royal">
+                <label key={n} className="cursor-pointer rounded-full border border-line bg-white px-4 py-2 text-[14px] font-medium transition-colors has-checked:border-brand has-checked:bg-brand has-checked:text-white has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-brand">
                   <input type="checkbox" name="need" value={n} checked={needs.includes(n)} onChange={(e) => { setNote(""); setNeeds(e.target.checked ? [...needs, n] : needs.filter((x) => x !== n)); }} className="sr-only" />{n}
                 </label>
               ))}
@@ -115,7 +115,7 @@ export function BriefForm({ source, autoFocus = false }: { source: string; autoF
         {step === 4 && <><p className={question}>Last one. What’s the best number to reach you?</p>{input("phone", "Contact number (with country code)", "tel", "tel")}</>}
         {complete && (
           <div tabIndex={-1} className="outline-none">
-            <span className="grid size-12 place-items-center rounded-full bg-royal text-white"><Check size={22} /></span>
+            <span className="grid size-12 place-items-center rounded-full bg-brand text-white"><Check size={22} /></span>
             <p className={`${question} mt-5`}>Thanks, {first}!</p>
             <p className="mt-2 text-[15px] leading-[1.6] text-muted">Your brief is with our team. We’ll reply within one business day with ideas, a timeline and a quote.</p>
           </div>
@@ -126,9 +126,9 @@ export function BriefForm({ source, autoFocus = false }: { source: string; autoF
           <p id="brief-note" role="status" className="min-h-6 text-[14px] font-medium text-[#b3262b]">{sending ? <span className="text-slate">Sending…</span> : note}</p>
           <div className="mt-3 flex items-center justify-between gap-3">
             {step > 1 ? <button type="button" onClick={() => { setNote(""); setStep(step - 1); }} className="btn-base h-11 px-4 text-[14px] font-medium text-slate hover:bg-ice"><ArrowLeft size={16} /> Back</button> : <span />}
-            <button type="submit" disabled={sending} className="btn-base h-11 bg-royal px-7 text-[14px] font-medium text-white hover:bg-[#0f37c4] disabled:opacity-60">{step === STEPS ? "Submit" : "Next"} <ArrowUpRight size={11} /></button>
+            <button type="submit" disabled={sending} className="btn-base h-11 bg-brand px-7 text-[14px] font-medium text-white hover:bg-brand-deep disabled:opacity-60">{step === STEPS ? "Submit" : "Next"} <ArrowUpRight size={11} /></button>
           </div>
-          <p className="mt-5 text-[13px] leading-[1.6] text-muted">We save your answers as you go, so we can reply even if you don’t finish. <Link href="/privacy/" className="text-royal underline">Privacy</Link></p>
+          <p className="mt-5 text-[13px] leading-[1.6] text-muted">We save your answers as you go, so we can reply even if you don’t finish. <Link href="/privacy/" className="text-brand underline">Privacy</Link></p>
         </>
       )}
     </form>

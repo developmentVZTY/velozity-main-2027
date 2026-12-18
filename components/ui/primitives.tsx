@@ -12,11 +12,11 @@ export function ArrowUpRight({ className, size = 14 }: { className?: string; siz
 }
 
 const variants = {
-  primary: "bg-royal text-white hover:bg-[#0f37c4]",
-  outline: "border border-royal/50 text-royal hover:border-royal hover:bg-royal hover:text-white",
-  white: "bg-white text-night hover:bg-sky",
-  whiteBlue: "bg-white text-royal hover:bg-sky",
-  ghost: "border border-white/60 text-white hover:bg-white hover:text-royal",
+  primary: "bg-brand text-white hover:bg-brand-deep",
+  outline: "border border-brand/50 text-brand hover:border-brand hover:bg-brand hover:text-white",
+  white: "bg-white text-night hover:bg-blush",
+  whiteBrand: "bg-white text-brand hover:bg-blush",
+  ghost: "border border-white/60 text-white hover:bg-white hover:text-brand",
 } as const;
 
 type ButtonProps = Omit<ComponentProps<typeof Link>, "children"> & {
@@ -47,7 +47,7 @@ type HeadingProps = {
   label: string;
   title: ReactNode;
   text?: ReactNode;
-  tone?: "light" | "blue" | "dark";
+  tone?: "light" | "brand" | "dark";
   className?: string;
   textWidth?: string;
   id?: string;
@@ -59,7 +59,7 @@ export function SectionHeading({ label, title, text, tone = "light", className, 
     <div className={cn("flex flex-col items-center text-center", className)} data-reveal>
       <Pill dark={tone === "dark"}>{label}</Pill>
       <h2 id={id} className={cn("type-section mt-5", tone === "light" ? "text-ink" : "text-white")}>{title}</h2>
-      {text && <p className={cn("type-lead mt-5", textWidth, tone === "light" ? "text-muted" : "text-white/85")}>{text}</p>}
+      {text && <p className={cn("type-lead mt-5", textWidth, tone === "light" ? "text-muted" : "text-white")}>{text}</p>}
     </div>
   );
 }

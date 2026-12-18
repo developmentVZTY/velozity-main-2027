@@ -9,7 +9,7 @@ const projects = [
   { href: "/case-studies/ai-receptionist-healthcare/", sector: "Healthcare", flag: "🇦🇪", place: "UAE", title: "How a multi-specialty clinic reduced missed appointments by 55% with AI Receptionist", tags: ["AI Receptionist", "Twilio", "OpenAI"], screen: "/products/ai-receptionist/ai-receptionist-dashboard-hero.webp", badge: "AI Receptionist" },
   { href: "/case-studies/construction-project-automation/", sector: "Construction", flag: "🇮🇳", place: "India", title: "How a construction firm cut estimation time by 70% with QuotationBox and SiteTrack", tags: ["QuotationBox", "SiteTrack", "React Native"], screen: "/products/quotationbox/quotationbox-dashboard-hero.webp", badge: "QuotationBox" },
 ];
-const stages = ["", "from-[#0b1f6b] to-[#1746ea]", "from-[#1b2b4d] to-[#8fa9ff]", "from-[#06070a] to-[#1d4ed8]"];
+const stages = ["", "from-[#700a0e] to-[#ed1c24]", "from-[#2c2c2c] to-[#ff6b70]", "from-[#070707] to-[#ed1c24]"];
 
 export function Projects() {
   return (
@@ -26,13 +26,13 @@ export function Projects() {
                     : <Image src={sized(p.screen!, 1400)} alt={`${p.badge} dashboard`} width={1586} height={992} loading="lazy" className="absolute top-[17%] left-[9%] w-[108%] max-w-none rounded-xl shadow-[0_30px_70px_rgb(0_0_0/0.45)] ring-1 ring-white/20 transition-transform duration-700 group-hover:-translate-y-1.5 group-hover:scale-[1.01]" />}
                   {p.logo
                     ? <span className="absolute top-4 right-4 grid h-14 place-items-center rounded-lg bg-white px-3"><Image src={sized(p.logo, 240)} alt="Nandini logo" width={1278} height={1010} className="h-9 w-auto" /></span>
-                    : <span className="absolute top-4 right-4 rounded-lg border border-white/30 bg-navy/45 px-3 py-1.5 text-[12px] font-semibold text-white uppercase">{p.badge}</span>}
+                    : <span className="absolute top-4 right-4 rounded-lg border border-white/30 bg-black/45 px-3 py-1.5 text-[12px] font-semibold text-white uppercase">{p.badge}</span>}
                 </span>
                 <span className="flex flex-1 flex-col p-5 md:p-6">
-                  <span className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[14px] font-semibold md:text-[16px]">{p.sector}<span className="h-4 w-px bg-[#d5dae6]" aria-hidden="true" /><span className="text-slate"><span aria-hidden="true">{p.flag}&ensp;</span>{p.place}</span></span>
-                  <h3 className="mt-3 text-[20px] leading-[1.35] font-semibold tracking-[-0.015em] transition-colors group-hover:text-royal md:text-[24px]">{p.title}</h3>
+                  <span className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[14px] font-semibold md:text-[16px]">{p.sector}<span className="h-4 w-px bg-[#dadada]" aria-hidden="true" /><span className="text-slate"><span aria-hidden="true">{p.flag}&ensp;</span>{p.place}</span></span>
+                  <h3 className="mt-3 text-[20px] leading-[1.35] font-semibold tracking-[-0.015em] transition-colors group-hover:text-brand md:text-[24px]">{p.title}</h3>
                   <span className="mt-auto flex flex-wrap gap-2 pt-5">
-                    {p.tags.map((t) => <span key={t} className="inline-flex h-8 items-center rounded-[10px] border border-navy/12 bg-white px-3.5 text-[12px] font-medium text-[#6b7080] md:text-[13px]">{t}</span>)}
+                    {p.tags.map((t) => <span key={t} className="inline-flex h-8 items-center rounded-[10px] border border-black/10 bg-white px-3.5 text-[12px] font-medium text-[#707070] md:text-[13px]">{t}</span>)}
                   </span>
                 </span>
               </Link>

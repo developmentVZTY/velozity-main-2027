@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/primitives";
 export function HardwareBanner() {
   return (
     <section data-section="hardware" className="on-dark relative overflow-hidden bg-night py-12 text-white md:py-20">
-      <div className="absolute inset-0 [background:radial-gradient(50%_90%_at_0%_100%,rgb(255_255_255/0.14),transparent),radial-gradient(46%_100%_at_100%_0%,rgb(23_70_234/0.5),transparent)]" aria-hidden="true" />
+      <div className="absolute inset-0 [background:radial-gradient(50%_90%_at_0%_100%,rgb(255_255_255/0.14),transparent),radial-gradient(46%_100%_at_100%_0%,rgb(237_28_36/0.5),transparent)]" aria-hidden="true" />
       <svg className="absolute top-1/2 left-[46%] size-[900px] -translate-x-1/2 -translate-y-1/2 text-white/[0.07]" viewBox="0 0 900 900" fill="none" stroke="currentColor" aria-hidden="true">
         {[90, 150, 210, 270, 330, 390, 449].map((r) => <circle key={r} cx="450" cy="450" r={r} />)}
       </svg>

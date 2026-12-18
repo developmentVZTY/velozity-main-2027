@@ -15,27 +15,27 @@ const services = [
 
 export function WhyVelozity() {
   return (
-    <section data-section="why" className="on-dark bg-royal text-white">
+    <section data-section="why" className="on-dark bg-brand text-white">
       <div className="container-x section-y md:pb-28">
-        <SectionHeading label="Why Velozity" title="The whole journey. One engineering partner." tone="blue" />
+        <SectionHeading label="Why Velozity" title="The whole journey. One engineering partner." tone="brand" />
         <ul className="mt-9 grid grid-cols-2 gap-3 md:mt-16 md:gap-6 lg:grid-cols-4">
           {services.map(([title, href, text], i) => (
             <li key={href} data-reveal style={{ "--reveal-delay": `${(i % 4) * 80}ms` } as React.CSSProperties}>
-              <Link href={href} className="block h-full rounded-2xl bg-white/10 p-5 transition-colors duration-300 hover:bg-white/[0.18] md:min-h-[274px] md:rounded-3xl md:p-8">
-                <span className="text-[18px] leading-[1.2] font-semibold text-white/90 md:text-[24px]">/0{i + 1}</span>
+              <Link href={href} className="block h-full rounded-2xl bg-black/10 p-5 transition-colors duration-300 hover:bg-black/20 md:min-h-[274px] md:rounded-3xl md:p-8">
+                <span className="text-[18px] leading-[1.2] font-semibold text-white md:text-[24px]">/0{i + 1}</span>
                 <h3 className="mt-4 max-w-[190px] text-[14px] leading-[1.25] font-bold md:mt-8 md:text-[18px] md:leading-[1.2] md:font-medium">{title}</h3>
-                <p className="mt-2 text-[12px] leading-[1.6] text-white/85 md:mt-4 md:text-[14px]">{text}</p>
+                <p className="mt-2 text-[12px] leading-[1.6] text-white md:mt-4 md:text-[14px]">{text}</p>
               </Link>
             </li>
           ))}
         </ul>
       </div>
       <figure className="border-t border-white/20 px-4 py-12 text-center md:py-20" data-reveal>
-        <blockquote className="mx-auto max-w-[1000px] text-[15px] leading-[1.7] text-white/90 md:text-[18px] md:leading-[1.6]">We bring strategy, design, and engineering together to build AI products, automate workflows, and connect the systems your business depends on.</blockquote>
+        <blockquote className="mx-auto max-w-[1000px] text-[15px] leading-[1.7] text-white md:text-[18px] md:leading-[1.6]">We bring strategy, design, and engineering together to build AI products, automate workflows, and connect the systems your business depends on.</blockquote>
         <figcaption className="mt-8 flex flex-wrap items-center justify-center gap-2.5 text-[16px]">
           <span className="grid size-11 place-items-center rounded-full bg-white"><Image src="/assets/img/logo-mark-64.webp" alt="" width={64} height={64} className="size-6 object-contain" /></span>
           Velozity Global Solutions
-          <span className="rounded-full bg-white/15 px-3 py-1.5 text-[10.4px] leading-none font-semibold uppercase">Your AI & engineering partner</span>
+          <span className="rounded-full bg-black/15 px-3 py-1.5 text-[10.4px] leading-none font-semibold uppercase">Your AI & engineering partner</span>
         </figcaption>
       </figure>
     </section>

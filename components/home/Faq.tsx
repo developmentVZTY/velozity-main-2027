@@ -23,7 +23,7 @@ export function Faq() {
           {[0, half].map((start) => (
             <div key={start} className="space-y-3 md:space-y-4">
               {faqs.slice(start, start + half).map(([q, a], i) => (
-                <details key={q} className="faq group rounded-xl border border-[#e9ebf0] bg-white transition-colors open:border-royal/30 hover:border-royal/30">
+                <details key={q} className="faq group rounded-xl border border-[#ebebeb] bg-white transition-colors open:border-brand/30 hover:border-brand/30">
                   <summary className="flex min-h-[68px] cursor-pointer list-none items-center gap-3 px-4 py-3 text-[15px] leading-[1.5] font-semibold md:min-h-20 md:gap-4 md:text-[16px] [&::-webkit-details-marker]:hidden">
                     <span className="font-bold">0{start + i + 1}.</span><span className="flex-1">{q}</span><Plus size={20} strokeWidth={1.75} className="shrink-0 transition-transform duration-300 group-open:rotate-45" aria-hidden="true" />
                   </summary>

@@ -5,22 +5,21 @@
 @theme {
   --font-sans: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
 
-  --color-royal: #1746ea;
-  --color-royal-deep: #1d4ed8;
-  --color-royal-soft: #8fa9ff;
-  --color-navy: #01083d;
-  --color-night: #06070a;
+  --color-brand: #ed1c24;
+  --color-brand-deep: #c5151c;
+  --color-brand-soft: #ff6b70;
+  --color-night: #070707;
   --color-coal: #292929;
-  --color-ink: #23272e;
-  --color-slate: #5b6475;
+  --color-ink: #272727;
+  --color-slate: #646464;
   /* Reference grey is #969696; darkened just enough to pass WCAG AA on white. */
   --color-muted: #757575;
-  --color-line: #e6eaf2;
-  --color-mist: #f6f7fb;
-  --color-ice: #f7f8ff;
-  --color-sky: #e5edff;
+  --color-line: #eaeaea;
+  --color-mist: #f7f7f7;
+  --color-ice: #f8f8f8;
+  --color-blush: #feecec;
 
-  --shadow-float: 0 20px 40px rgb(23 70 234 / 0.08);
+  --shadow-float: 0 20px 40px rgb(0 0 0 / 0.07);
   --shadow-card: 0 10px 30px rgb(0 0 0 / 0.05);
 
   --breakpoint-nav: 1200px;
@@ -31,9 +30,9 @@
   body { font-family: var(--font-sans); color: var(--color-ink); background: #fff; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-rendering: optimizeLegibility; }
   h1, h2, h3, h4 { text-wrap: balance; }
   button { cursor: pointer; }
-  :focus-visible { outline: 2px solid var(--color-royal); outline-offset: 3px; border-radius: 4px; }
+  :focus-visible { outline: 2px solid var(--color-brand); outline-offset: 3px; border-radius: 4px; }
   .on-dark :focus-visible, .on-dark:focus-visible { outline-color: #fff; }
-  ::selection { background: var(--color-royal); color: #fff; }
+  ::selection { background: var(--color-brand); color: #fff; }
 }
 
 @layer components {
@@ -47,7 +46,7 @@
   .type-section { font-size: 24px; line-height: 1.2; font-weight: 600; }
   .type-lead { font-size: 14px; line-height: 1.6; letter-spacing: -0.015em; }
 
-  .pill { display: inline-flex; align-items: center; gap: 8px; min-height: 32px; padding: 4px 16px; border-radius: 100px; border: 1px solid rgb(23 70 234 / 0.2); background: #fff; color: var(--color-royal); font-size: 13px; line-height: 1.5; font-weight: 700; text-transform: uppercase; }
+  .pill { display: inline-flex; align-items: center; gap: 8px; min-height: 32px; padding: 4px 16px; border-radius: 100px; border: 1px solid rgb(237 28 36 / 0.2); background: #fff; color: var(--color-brand); font-size: 13px; line-height: 1.5; font-weight: 700; text-transform: uppercase; }
   .pill-on-dark { background: transparent; border-color: rgb(255 255 255 / 0.3); color: #fff; }
 
   .btn-base { display: inline-flex; align-items: center; justify-content: center; gap: 8px; border-radius: 8px; white-space: nowrap; transition: background-color .25s, color .25s, border-color .25s, box-shadow .25s; }
@@ -82,7 +81,7 @@
 
 @keyframes border-run { to { --run: 360deg; } }
 @property --run { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
-.border-run { background: conic-gradient(from var(--run), rgb(23 70 234 / .22) 0 62%, #1746ea 82%, rgb(23 70 234 / .22) 100%); animation: border-run 6s linear infinite; }
+.border-run { background: conic-gradient(from var(--run), rgb(237 28 36 / .22) 0 62%, #ed1c24 82%, rgb(237 28 36 / .22) 100%); animation: border-run 6s linear infinite; }
 
 @keyframes scan { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(112px); } }
 @keyframes fill { from { transform: scaleX(0); } to { transform: scaleX(1); } }
@@ -98,7 +97,7 @@
 .carousel-center { padding-inline: max(16px, calc(50vw - 150px)); }
 @media (min-width: 768px) { .carousel-center { padding-inline: calc(50vw - 228px); } }
 
-.cta-surface { background: radial-gradient(60% 90% at 100% 100%, rgb(1 8 61 / .55), transparent), url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44'%3E%3Cpath d='M22 18v8M18 22h8' stroke='%23fff' stroke-opacity='.16'/%3E%3C/svg%3E"), var(--color-royal); }
+.cta-surface { background: radial-gradient(60% 90% at 100% 100%, rgb(64 0 3 / .55), transparent), url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44'%3E%3Cpath d='M22 18v8M18 22h8' stroke='%23fff' stroke-opacity='.16'/%3E%3C/svg%3E"), var(--color-brand); }
 
 .faq::details-content { height: 0; overflow: clip; transition: height .3s ease, content-visibility .3s allow-discrete; interpolate-size: allow-keywords; }
 .faq[open]::details-content { height: auto; }

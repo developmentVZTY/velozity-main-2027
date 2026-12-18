@@ -57,13 +57,13 @@ export function AboutTabs() {
           <div role="tablist" aria-label="About Velozity" aria-orientation="vertical" className="flex flex-col justify-between gap-5">
             {tabs.map((t, n) => (
               <button key={t.name} type="button" role="tab" id={`about-tab-${n}`} aria-controls="about-panel" aria-selected={n === i} onClick={() => { setI(n); setHeld(true); }} className={cn("grid grid-cols-[32px_1fr] gap-x-4 text-left transition-opacity", n !== i && "opacity-60 hover:opacity-100")}>
-                <span className={cn("grid size-8 place-items-center rounded-full text-[18px] font-semibold", n === i ? "bg-royal" : "bg-[#3f3f3f]")}>{n + 1}</span>
+                <span className={cn("grid size-8 place-items-center rounded-full text-[18px] font-semibold", n === i ? "bg-brand" : "bg-[#3f3f3f]")}>{n + 1}</span>
                 <span className="text-[18px] leading-8 font-semibold md:text-[20px]">{t.name}</span>
                 {n === i && <span className="fade-up col-start-2 mt-2 text-[14px] leading-[1.7] text-[#c9c9c9] md:text-[16px]">{t.text}</span>}
               </button>
             ))}
           </div>
-          <span className="relative hidden overflow-hidden rounded-full bg-[#3f3f3f] lg:block" aria-hidden="true"><span className="absolute inset-x-0 h-1/4 rounded-full bg-royal transition-[top] duration-500" style={{ top: `${i * 25}%` }} /></span>
+          <span className="relative hidden overflow-hidden rounded-full bg-[#3f3f3f] lg:block" aria-hidden="true"><span className="absolute inset-x-0 h-1/4 rounded-full bg-brand transition-[top] duration-500" style={{ top: `${i * 25}%` }} /></span>
           <div role="tabpanel" id="about-panel" aria-labelledby={`about-tab-${i}`} className="grid gap-6 rounded-3xl bg-[#3a3a3a] p-4 md:grid-cols-[338px_1fr]">
             <Image key={tab.img[0]} src={tab.img[0]} alt={tab.img[1]} width={1000} height={667} loading="lazy" className="fade-up h-[240px] w-full rounded-2xl object-cover md:h-[430px]" />
             <ul key={tab.name} className="flex flex-col justify-center gap-7 py-2 md:pr-5">

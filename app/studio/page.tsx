@@ -43,7 +43,7 @@ export default function StudioPage() {
       <JsonLd data={page.jsonLd} />
       <StudioHero />
 
-      <div aria-hidden="true" className="marquee bg-royal py-4 text-white" style={{ ["--marquee-duration" as string]: "60s" }}>
+      <div aria-hidden="true" className="marquee bg-brand py-4 text-white" style={{ ["--marquee-duration" as string]: "60s" }}>
         <div className="marquee-track">
           {[...RANGE, ...RANGE].map((name, i) => <span key={i} className="flex items-center gap-8 pr-8 text-[15px] font-medium md:text-[17px]">{name}<i className="size-1.5 rounded-full bg-white/50" /></span>)}
         </div>
@@ -55,11 +55,11 @@ export default function StudioPage() {
           <div className="mt-8 grid gap-4 md:mt-12 md:grid-cols-2 md:gap-6">
             {WAYS.map((w) => (
               <article key={w.tag} data-reveal className="rounded-[24px] bg-ice p-6 md:p-10">
-                <span className="rounded-full bg-royal px-4 py-1.5 text-[13px] font-semibold text-white">{w.tag}</span>
+                <span className="rounded-full bg-brand px-4 py-1.5 text-[13px] font-semibold text-white">{w.tag}</span>
                 <h3 className="mt-6 text-[20px] leading-[1.3] font-semibold md:text-[24px]">{w.title}</h3>
                 <p className="mt-3 text-[15px] leading-[1.65] text-slate md:text-[16px]">{w.text}</p>
                 <ul className="mt-6 grid gap-3 border-t border-line pt-6">
-                  {w.items.map((item) => <li key={item} className="flex items-start gap-3 text-[15px] font-medium"><Check size={18} className="mt-0.5 shrink-0 text-royal" aria-hidden="true" />{item}</li>)}
+                  {w.items.map((item) => <li key={item} className="flex items-start gap-3 text-[15px] font-medium"><Check size={18} className="mt-0.5 shrink-0 text-brand" aria-hidden="true" />{item}</li>)}
                 </ul>
               </article>
             ))}
@@ -67,7 +67,7 @@ export default function StudioPage() {
         </div>
       </section>
 
-      <section id="ai-video" data-section="ai-video" className="section-y bg-sky">
+      <section id="ai-video" data-section="ai-video" className="section-y bg-mist">
         <div className="container-x">
           <div className="grid items-end gap-6 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] lg:gap-16" data-reveal>
             <div>
@@ -95,15 +95,15 @@ export default function StudioPage() {
           <SectionHeading label="What we do" title="Built for feeds, shelves and screens." />
           <ol className="mt-8 grid gap-3 md:mt-12">
             {SERVICES.map((s, i) => (
-              <li key={s.name} data-reveal className="group grid grid-cols-[72px_minmax(0,1fr)] items-center gap-x-4 gap-y-3 rounded-[20px] border border-line bg-white p-4 transition-colors duration-300 hover:border-royal hover:bg-royal hover:text-white md:grid-cols-[96px_minmax(0,0.9fr)_minmax(0,1.1fr)] md:gap-x-8 md:p-5">
+              <li key={s.name} data-reveal className="group grid grid-cols-[72px_minmax(0,1fr)] items-center gap-x-4 gap-y-3 rounded-[20px] border border-line bg-white p-4 transition-colors duration-300 hover:border-brand hover:bg-brand hover:text-white md:grid-cols-[96px_minmax(0,0.9fr)_minmax(0,1.1fr)] md:gap-x-8 md:p-5">
                 <img src={`/studio/assets/${s.image}.webp`} alt="" width={96} height={96} loading="lazy" className="aspect-square w-full rounded-xl object-cover" />
                 <div>
-                  <span className="text-[13px] font-semibold text-royal transition-colors duration-300 group-hover:text-white/85">{String(i + 1).padStart(2, "0")} · {s.tag}</span>
+                  <span className="text-[13px] font-semibold text-brand transition-colors duration-300 group-hover:text-white">{String(i + 1).padStart(2, "0")} · {s.tag}</span>
                   <h3 className="mt-1 text-[18px] leading-[1.3] font-semibold md:text-[22px]">{s.name}</h3>
                 </div>
                 <div className="col-span-2 md:col-span-1">
-                  <p className="text-[15px] leading-[1.6] text-slate transition-colors duration-300 group-hover:text-white/90">{s.text}</p>
-                  <p className="mt-2 text-[13px] font-medium text-muted transition-colors duration-300 group-hover:text-white/80">{s.where}</p>
+                  <p className="text-[15px] leading-[1.6] text-slate transition-colors duration-300 group-hover:text-white">{s.text}</p>
+                  <p className="mt-2 text-[13px] font-medium text-muted transition-colors duration-300 group-hover:text-white">{s.where}</p>
                 </div>
               </li>
             ))}
@@ -116,7 +116,7 @@ export default function StudioPage() {
           <SectionHeading label="How it works" title="Fast doesn’t mean rushed." tone="dark" />
           <ol className="mt-8 grid gap-4 sm:grid-cols-2 md:mt-12 md:gap-6 lg:grid-cols-4">
             {PROCESS.map(([name, text], i) => (
-              <li key={name} data-reveal className="rounded-[24px] bg-white/8 p-6 transition-colors duration-300 hover:bg-royal md:p-8">
+              <li key={name} data-reveal className="rounded-[24px] bg-white/8 p-6 transition-colors duration-300 hover:bg-brand md:p-8">
                 <span className="text-[14px] font-semibold text-white/75">{String(i + 1).padStart(2, "0")}</span>
                 <h3 className="mt-8 text-[20px] font-semibold md:text-[22px]">{name}</h3>
                 <p className="mt-3 text-[15px] leading-[1.65] text-white/80">{text}</p>
@@ -126,11 +126,11 @@ export default function StudioPage() {
         </div>
       </section>
 
-      <section id="contact" data-section="contact" className="section-y bg-linear-to-b from-[#f3f6ff] to-white">
+      <section id="contact" data-section="contact" className="section-y bg-linear-to-b from-[#f6f6f6] to-white">
         <div className="container-x grid items-center gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,600px)] lg:gap-18">
           <div data-reveal>
             <Pill>Start a project</Pill>
-            <h2 className="type-hero mt-5">Got a brand that needs to <span className="text-royal">move?</span></h2>
+            <h2 className="type-hero mt-5">Got a brand that needs to <span className="text-brand">move?</span></h2>
             <p className="type-lead mt-5 max-w-[480px] text-muted">Tell us what you’re launching. We reply within one business day with ideas, a timeline and a quote.</p>
           </div>
           <BriefForm source="Website contact form" />

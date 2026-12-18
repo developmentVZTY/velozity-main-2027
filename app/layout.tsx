@@ -17,14 +17,14 @@ export const metadata: Metadata = {
   manifest: "/manifest.json",
   icons: { icon: { url: "/assets/brand/favicon.png", type: "image/png" }, apple: "/assets/brand/apple-touch-icon.png" },
 };
-export const viewport: Viewport = { themeColor: "#1746ea" };
+export const viewport: Viewport = { themeColor: "#ed1c24" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={bricolage.variable} data-scroll-behavior="smooth" suppressHydrationWarning>
       <body>
         <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />
-        <a href="#main" className="sr-only rounded-lg bg-royal px-4 py-2 font-semibold text-white focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-100">Skip to content</a>
+        <a href="#main" className="sr-only rounded-lg bg-brand px-4 py-2 font-semibold text-white focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-100">Skip to content</a>
         <Header />
         <main id="main">{children}</main>
         <Footer />
