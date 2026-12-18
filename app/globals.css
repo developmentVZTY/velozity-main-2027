@@ -89,7 +89,15 @@
 @keyframes fade-up { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
 .fade-up { animation: fade-up .45s cubic-bezier(.2,.7,.2,1) both; animation-delay: var(--d, 0ms); }
 @keyframes ribbon { to { transform: translateX(-160px); } }
-@keyframes pane { from { transform: translateY(10px); } to { transform: translateY(-6px); } }
+/* Connected-intelligence artwork: pages hinged on a centre spine, seen from low in front of the book.
+   --open runs 0 (shut) to 1 (open) and follows the scroll position; each page starts turning after its own --delay,
+   and grows to full height as it turns so the shut book stays clear of the text above it. */
+.book { --open: 1; --page: min(36vw, 430px); --rise: clamp(72px, 7.3vw + 34px, 105px); position: absolute; inset-inline: 0; bottom: 0; height: 240px; perspective: calc(var(--page) * 1.45); perspective-origin: 50% 100%; }
+.book-page { --turn: clamp(0, (var(--open) - var(--delay)) / (1 - var(--delay)), 1.2); --angle: calc((var(--shut) + (var(--opened) - var(--shut)) * var(--turn)) * 1deg); --grow: calc(.7 + .3 * min(var(--turn), 1)); position: absolute; top: calc(100% - var(--rise) * var(--tall)); bottom: 0; right: calc(50% + 7px); width: var(--page); border-radius: 8px 0 0; transform-origin: 100% 100%; background: linear-gradient(90deg, #feeeee, #ff6b70 8%, #f7454c 32%, #ed1c24); transform: rotateY(var(--angle)) scaleY(var(--grow)); transition: transform .4s cubic-bezier(.2,.7,.2,1); will-change: transform; }
+.book-page.right { right: auto; left: calc(50% + 7px); border-radius: 0 8px 0 0; transform-origin: 0 100%; background: linear-gradient(270deg, #feeeee, #ff6b70 8%, #f7454c 32%, #ed1c24); transform: rotateY(calc(var(--angle) * -1)) scaleY(var(--grow)); }
+.book-glow { position: absolute; left: 50%; bottom: -90px; width: min(840px, 120%); height: 180px; border-radius: 50%; background: var(--color-brand); opacity: calc(.15 + .4 * var(--open)); filter: blur(46px); transform: translateX(-50%); transition: opacity .4s linear; }
+.book-floor { position: absolute; inset: 0; background: linear-gradient(transparent 70%, rgb(0 0 0 / .22)); }
+@media (min-width: 768px) { .book { height: 340px; } }
 
 /* Full-bleed carousels: slides line up with the page container at rest. */
 .carousel { position: relative; display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; --gutter: max(16px, calc((100vw - 1232px) / 2)); padding-inline: var(--gutter); scroll-padding-inline: var(--gutter); }
