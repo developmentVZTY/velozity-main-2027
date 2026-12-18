@@ -1,0 +1,123 @@
+{
+ "route": "/studio/guides/social-media-content-creation-packages/",
+ "template": "guide",
+ "meta": {
+  "title": "Social Media Content Creation Packages | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/studio/guides/social-media-content-creation-packages/",
+  "tags": {
+   "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+   "description": "Comparing social media content creation packages? See what Reels and static posts each cost to make, where the hours go, and the mix that works for D2C brands.",
+   "robots": "index, follow, max-image-preview:large",
+   "og:type": "article",
+   "og:site_name": "Velozity Global",
+   "og:title": "Social Media Content Creation Packages: Reels vs Static, Priced Side by Side",
+   "og:description": "Comparing social media content creation packages? See what Reels and static posts each cost to make, where the hours go, and the mix that works for D2C brands.",
+   "og:url": "https://www.velozityglobal.com/studio/guides/social-media-content-creation-packages/",
+   "og:image": "https://www.velozityglobal.com/studio/assets/og/social-media-content-creation-packages.jpg",
+   "og:image:width": "1200",
+   "og:image:height": "630",
+   "og:image:alt": "Social Media Content Creation Packages: Reels vs Static, Priced Side by Side",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Social Media Content Creation Packages: Reels vs Static, Priced Side by Side",
+   "twitter:description": "Comparing social media content creation packages? See what Reels and static posts each cost to make, where the hours go, and the mix that works for D2C brands.",
+   "twitter:image": "https://www.velozityglobal.com/studio/assets/og/social-media-content-creation-packages.jpg",
+   "theme-color": "#0A0A0B"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "BlogPosting",
+   "headline": "Social Media Content Creation Packages: Reels vs Static, Priced Side by Side",
+   "description": "Comparing social media content creation packages? See what Reels and static posts each cost to make, where the hours go, and the mix that works for D2C brands.",
+   "datePublished": "2026-12-07",
+   "dateModified": "2026-12-07",
+   "mainEntityOfPage": "https://www.velozityglobal.com/studio/guides/social-media-content-creation-packages/",
+   "keywords": "social media content creation packages",
+   "image": "https://www.velozityglobal.com/studio/assets/og/social-media-content-creation-packages.jpg",
+   "author": {
+    "@type": "Organization",
+    "name": "Velozity Global"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Velozity Global",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://www.velozityglobal.com/studio/assets/brand/velozity-icon-512.png"
+    }
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/studio/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://www.velozityglobal.com/studio/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Social Media Content Creation Packages: Reels vs Static, Priced Side by Side",
+     "item": "https://www.velozityglobal.com/studio/guides/social-media-content-creation-packages/"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Why do Reels cost so much more than static posts?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A Reel involves concept, capture, editing, sound and finishing, often by different specialists. A static post is mostly design time. Even short Reels need a hook, a plan and an edit, which adds up to more hours."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is a carousel a good middle ground?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Often, yes. Carousels cost more than single posts but much less than video, and they're strong for education and saves. They won't usually reach new audiences the way Reels can, so they work best alongside some video."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I supply my own footage to cut costs?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, and it's one of the most effective ways to reduce video costs. Clips from your phone, events or team can be edited into Reels, so you pay for editing rather than production. Ask the provider for a short guide on how to film usable clips."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do AI-made Reels perform as well as filmed ones?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It depends on the format and the audience. AI product scenes and UGC-style ads can perform well, especially for paid testing, but people still respond strongly to real faces and real results. Most brands get the best results mixing both."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How many pieces of content does a small D2C brand need a month?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "There's no fixed number. A common range is three to five posts a week, with a meaningful share of video. Starting smaller and doing it well is better than spreading the budget thin across too many formats."
+     }
+    }
+   ]
+  }
+ ],
+ "html": "<header class=\"wrap post-head\">\n      <div class=\"post-head__inner\">\n        <ol class=\"crumbs\"><li><a href=\"/studio/\">Home</a></li><li><a href=\"/studio/guides/\">Guides</a></li><li>Social Media</li></ol>\n        <span class=\"chip-cat\">Social Media</span>\n        <h1 class=\"post-title\">Social Media Content Creation Packages: Reels vs Static, Priced Side by Side</h1>\n        <p class=\"post-dek\">Two quotes, same post count, very different prices. The difference is almost always video. Here's what each format costs to make, stage by stage.</p>\n        <div class=\"post-meta\">\n          <span class=\"post-meta__by\"><img src=\"/studio/assets/brand/velozity-icon-512.png\" alt=\"\" width=\"34\" height=\"34\">Velozity Global Studio</span>\n          <span>Updated 7 December 2026</span>\n          <span>7 min read</span>\n        </div>\n      </div>\n      <div class=\"post-hero\">\n        <div class=\"post-hero__bg\" style=\"background-image:url('../../assets/video/posters/smoothie-blender-ugc-ad.webp')\"></div>\n        <video src=\"/studio/assets/video/smoothie-blender-ugc-ad.mp4\" poster=\"/studio/assets/video/posters/smoothie-blender-ugc-ad.webp\" muted=\"\" loop=\"\" playsinline=\"\" preload=\"metadata\" data-autoplay=\"\" width=\"720\" height=\"1280\"></video>\n        <span class=\"post-hero__label\">An AI UGC-style Reel for a portable blender, built around a morning smoothie routine</span>\n      </div>\n    </header>\n    <div class=\"wrap post-layout\">\n      <nav class=\"toc\" aria-label=\"On this page\">\n        <p class=\"toc__title\">On this page</p>\n        <ol><li><a href=\"#what-youre-paying-for-in-a-static-post\">What you're paying for in a static post</a></li><li><a href=\"#what-youre-paying-for-in-a-reel\">What you're paying for in a Reel</a></li><li><a href=\"#side-by-side\">Side by side</a></li><li><a href=\"#how-ai-changes-the-maths\">How AI changes the maths</a></li><li><a href=\"#building-a-mix-that-fits-a-d2c-budget\">Building a mix that fits a D2C budget</a></li><li><a href=\"#questions-to-ask-before-you-sign\">Questions to ask before you sign</a></li><li><a href=\"#frequently-asked-questions\">Frequently asked questions</a></li></ol>\n        <div class=\"toc__progress\" aria-hidden=\"true\"><i></i></div>\n      </nav>\n      <article class=\"prose\" id=\"article\">\n        <div class=\"takeaways\"><p class=\"takeaways__title\">✦ Key takeaways</p><ul><li>Static posts are priced mostly on <strong>design time</strong>. Reels are priced on <strong>idea, capture, edit and finishing</strong>, which is why they cost several times more to make.</li><li>Published per-post design prices run from about <strong>$5 to $50</strong> for typical posts, more for ad creative.</li><li>For most D2C brands, a mix of <strong>roughly one Reel to every two static or carousel posts</strong> is a sensible starting point, then let performance move it.</li><li>AI production now makes some video formats (product scenes, UGC-style ads) <strong>faster to produce</strong> than a full shoot, which changes where the money goes.</li></ul></div>\n        <p>Picture a skincare founder with two quotes on the desk, trying to work out which one is the rip-off. Both offer 12 pieces of content a month. One is roughly three times the price of the other. Neither is a rip-off: the cheaper one is 12 static graphics, and the pricier one is six Reels, four carousels and two product posts. We see this pairing of quotes all the time.</p>\n<p>That's the most common confusion with social media content creation packages. They're sold by count, but priced by format. Once you know what goes into a Reel versus a static post, the quotes start making sense, and you can decide where your money will work hardest.</p>\n<h2 id=\"what-youre-paying-for-in-a-static-post\">What you're paying for in a static post</h2>\n<p>A static post, whether a single image or a carousel, is a design job. The stages look like this:</p>\n<ol>\n<li><strong>Brief and copy.</strong> The headline, the supporting line, the caption. On a well-run account, this comes from a monthly plan.</li>\n<li><strong>Assets.</strong> A product photo, a lifestyle image, an icon set or a generated background.</li>\n<li><strong>Design.</strong> Layout in the brand's templates or from scratch, with type, colour and export at the right size.</li>\n<li><strong>Revisions and export.</strong> One or two rounds of changes, then files for each placement.</li>\n</ol>\n<p>The cost depends mostly on stage three: how much of it is template work and how much is original design. Published market rates for social post design range from about <a href=\"https://www.manypixels.co/blog/post/social-media-design-cost\">$5 to $50 per post</a>, with marketplace freelancers at the bottom and experienced designers at the top. The same source puts social ad designs higher, at $15 to $60 from freelancers and $100 to $250 or more from agencies, because ad creative gets tested and scrutinised harder. Carousels cost more than single posts simply because there are more slides to design and a story to write across them.</p>\n<figure class=\"media\"><div class=\"media__frame\"><img src=\"/studio/assets/work/full/citrus-and-sky-07.webp\" alt=\"How It Works for ma:nyo\" width=\"736\" height=\"981\" loading=\"lazy\"></div><figcaption><strong>\"How It Works\" carousel slide.</strong> A product education slide from a skincare carousel. Each slide is its own design job, which is why carousels sit above single posts on price.</figcaption></figure>\n<h2 id=\"what-youre-paying-for-in-a-reel\">What you're paying for in a Reel</h2>\n<p>A Reel has more stages, and several of them need different people:</p>\n<ol>\n<li><strong>Concept and hook.</strong> What happens in the first second that stops the scroll? This is strategy work, and it's where most weak Reels fail.</li>\n<li><strong>Script or shot list.</strong> Even a 15-second Reel needs a plan: what's said, what's shown, in what order.</li>\n<li><strong>Capture.</strong> Filming on location or in a studio, a creator filming in their kitchen, or generating scenes with AI video tools.</li>\n<li><strong>Edit.</strong> Cutting to rhythm, adding text on screen, captions, transitions and colour.</li>\n<li><strong>Sound.</strong> Picking music that fits the platform's licensing rules, or recording voiceover.</li>\n<li><strong>Finishing.</strong> Cover frame, safe zones for the app's interface, exports for each platform.</li>\n</ol>\n<p>Stage three is what makes video expensive. A crew day costs what it costs, and even a simple self-shot clip needs someone to direct it. The edit is the second big cost: a basic subtitled cut is quick, while a fast-paced edit with motion graphics takes hours. We've broken edit prices down in more detail in how much it costs to edit a Reel.</p>\n<h2 id=\"side-by-side\">Side by side</h2>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>Stage</th>\n<th>Static post</th>\n<th>Carousel</th>\n<th>Reel</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Idea and copy</td>\n<td>Short headline and caption</td>\n<td>A story across 5 to 10 slides</td>\n<td>A hook, script and caption</td>\n</tr>\n<tr>\n<td>Raw material</td>\n<td>Existing photo or generated image</td>\n<td>Photos, icons, diagrams</td>\n<td>Filming, creator footage or AI generation</td>\n</tr>\n<tr>\n<td>Production</td>\n<td>Design in templates</td>\n<td>Design per slide</td>\n<td>Edit, captions, sound, motion</td>\n</tr>\n<tr>\n<td>Typical revisions</td>\n<td>Copy and colour tweaks</td>\n<td>Slide order and wording</td>\n<td>Re-cuts, music swaps, re-shoots</td>\n</tr>\n<tr>\n<td>Relative cost</td>\n<td>Lowest</td>\n<td>Low to medium</td>\n<td>Highest</td>\n</tr>\n<tr>\n<td>What it's good at</td>\n<td>Offers, proof, announcements</td>\n<td>Saves, shares, education</td>\n<td>Reach, new audiences, ads</td>\n</tr>\n</tbody>\n</table></div>\n<p>The last row matters most. You aren't choosing formats by price alone. Static posts are cheap and they're great at doing specific jobs, like announcing a sale or showing a review. Reels cost more, but they're what platforms push to people who don't follow you yet.</p>\n<h2 id=\"how-ai-changes-the-maths\">How AI changes the maths</h2>\n<p>The capture stage is where AI video has had the biggest effect on content packages. Several formats that used to need a shoot can now be made from good product photos:</p>\n<ul>\n<li><strong>Product scenes.</strong> Your product in a setting that would be expensive to build, like a splash, a beach, a rainstorm.</li>\n<li><strong>UGC-style ads.</strong> A presenter holding and talking about the product, generated rather than filmed.</li>\n<li><strong>Variant drops.</strong> One flavour or colourway per beat, cut to music.</li>\n</ul>\n<figure class=\"media\"><div class=\"media__frame\"><video src=\"/studio/assets/video/bench-chilli-sauce-film.mp4\" poster=\"/studio/assets/video/posters/bench-chilli-sauce-film.webp\" muted=\"\" loop=\"\" playsinline=\"\" preload=\"metadata\" data-autoplay=\"\" width=\"720\" height=\"900\"></video></div><figcaption><strong>Ghost &amp; Mango Chilli.</strong> A short AI product film for a food brand. No set, no food stylist, but it still needed concepting, editing and sound.</figcaption></figure>\n<p>This doesn't make video free. The idea, the edit and the sound still take skilled time, and keeping a product's label accurate across generated shots is real work. But it shifts the cost from crew days to creative direction, which usually means more videos for the same budget. Our guide to <a href=\"/studio/guides/ai-product-video/\">AI product videos</a> covers the formats that work and where a real camera still wins.</p>\n<aside class=\"cta-inline\"><div><p class=\"cta-inline__t\">Want this made for your brand?</p><p class=\"cta-inline__s\">Tell us what you're launching. You'll get ideas, a timeline and a quote within one business day.</p></div><a class=\"btn\" href=\"/studio/#contact\" data-open-brief=\"\">Get a quote <span class=\"btn__arrow\" aria-hidden=\"true\">→</span></a></aside>\n<h2 id=\"building-a-mix-that-fits-a-d2c-budget\">Building a mix that fits a D2C budget</h2>\n<p>Here's how we'd usually think about it for a direct-to-consumer brand.</p>\n<h3 id=\"if-youre-mostly-organic\">If you're mostly organic</h3>\n<p>Lean on carousels and static posts for the steady rhythm, and spend on a smaller number of Reels that are genuinely good. Four strong Reels a month beat twelve forgettable ones. Use carousels for education (ingredients, how to use, comparisons), since they get saved and shared.</p>\n<h3 id=\"if-youre-running-paid-social\">If you're running paid social</h3>\n<p>Shift the balance towards video and ad statics. Paid campaigns need fresh creative regularly, so you want several hook variations of the same Reel, plus static ads in the main sizes. The package should be built around testing, not just posting.</p>\n<h3 id=\"if-youre-launching\">If you're launching</h3>\n<p>Front-load production. A launch month might be mostly video: teaser, reveal, product film, a few UGC-style cuts. After launch, step back to a steadier mix.</p>\n<p>As a starting point, we'd suggest roughly one Reel for every two static or carousel posts, then let the numbers decide. If Reels are pulling new followers and sales, move budget towards them. If carousels are getting saved and shared, keep them.</p>\n<h2 id=\"questions-to-ask-before-you-sign\">Questions to ask before you sign</h2>\n<ul>\n<li>How many of the pieces are video, and are they fully produced or edited from footage I supply?</li>\n<li>How many hook or length variations come with each video?</li>\n<li>Do carousels count as one post or several?</li>\n<li>Is filming included, and if so, how often and where?</li>\n<li>Who owns raw footage and design files?</li>\n<li>How many revision rounds are included per format?</li>\n</ul>\n<p>If you'd also like someone to schedule, post and reply, you're looking at a management retainer rather than a content package. Our guide to <a href=\"/studio/guides/social-media-management-packages/\">social media management packages</a> explains how those tiers are built.</p>\n<p>At Velozity, content packages are the heart of our social work: Reels, AI video, carousels and ad statics, made by one team so the feed looks like one brand. Tell us your mix and we'll quote it.</p>\n<h2 id=\"frequently-asked-questions\">Frequently asked questions</h2><div class=\"faq\"><details><summary>Why do Reels cost so much more than static posts?</summary><div class=\"faq__a\"><p>A Reel involves concept, capture, editing, sound and finishing, often by different specialists. A static post is mostly design time. Even short Reels need a hook, a plan and an edit, which adds up to more hours.</p></div></details><details><summary>Is a carousel a good middle ground?</summary><div class=\"faq__a\"><p>Often, yes. Carousels cost more than single posts but much less than video, and they're strong for education and saves. They won't usually reach new audiences the way Reels can, so they work best alongside some video.</p></div></details><details><summary>Can I supply my own footage to cut costs?</summary><div class=\"faq__a\"><p>Yes, and it's one of the most effective ways to reduce video costs. Clips from your phone, events or team can be edited into Reels, so you pay for editing rather than production. Ask the provider for a short guide on how to film usable clips.</p></div></details><details><summary>Do AI-made Reels perform as well as filmed ones?</summary><div class=\"faq__a\"><p>It depends on the format and the audience. AI product scenes and UGC-style ads can perform well, especially for paid testing, but people still respond strongly to real faces and real results. Most brands get the best results mixing both.</p></div></details><details><summary>How many pieces of content does a small D2C brand need a month?</summary><div class=\"faq__a\"><p>There's no fixed number. A common range is three to five posts a week, with a meaningful share of video. Starting smaller and doing it well is better than spreading the budget thin across too many formats.</p></div></details></div>\n        <div class=\"author\"><img src=\"/studio/assets/brand/velozity-icon-512.png\" alt=\"\" width=\"54\" height=\"54\"><p><b>Written by the Velozity Global studio</b>Designers, editors and AI video producers who make launch videos, product ads, carousels and brand identities for brands that move fast.</p></div>\n      </article>\n      <aside class=\"side-cta\" aria-label=\"Work with us\">\n        <span class=\"chip-cat\">Work with us</span>\n        <h3>Get AI video and design made for your brand</h3>\n        <p>Launch videos, AI product films, carousels and brand identities, made by hand, with AI, or both.</p>\n        <ul><li>Reply within one business day</li><li>Ideas, timeline and a quote</li><li>AI and non-AI production</li></ul>\n        <a class=\"btn btn--accent\" href=\"/studio/#contact\" data-open-brief=\"\">Start a project <span class=\"btn__arrow\" aria-hidden=\"true\">→</span></a>\n      </aside>\n    </div>\n    <section class=\"related\" aria-labelledby=\"rel-title\">\n      <div class=\"wrap\">\n        <div class=\"related__head\"><h2 id=\"rel-title\">Keep reading</h2><a class=\"btn btn--ghost btn--sm\" href=\"/studio/guides/\">All guides</a></div>\n        <div class=\"post-cards\"><a class=\"post-card\" href=\"/studio/guides/social-media-agency-vs-freelancer-vs-in-house/\" data-cat=\"Social Media\" data-text=\"agency, freelancer or in-house social media? the cost and output math social media agency vs freelancer vs in-house, worked through with sourced salary and rate data, real workload hours and the hidden costs of each option. social media agency vs freelancer vs in-house social media\">\n        <div class=\"post-card__img\"><img src=\"/studio/assets/work/thumb/ember-campaigns-02.webp\" alt=\"\" width=\"480\" height=\"600\" loading=\"lazy\"></div>\n        <div class=\"post-card__body\">\n          <span class=\"post-card__cat\">Social Media</span>\n          <h3>Agency, Freelancer or In-House Social Media? The Cost and Output Math</h3>\n          <p>Social media agency vs freelancer vs in-house, worked through with sourced salary and rate data, real workload hours and the hidden costs of each option.</p>\n          <span class=\"post-card__meta\">8 min read</span>\n        </div>\n      </a><a class=\"post-card\" href=\"/studio/guides/how-much-does-social-media-marketing-cost/\" data-cat=\"Social Media\" data-text=\"how much does social media marketing cost in 2027? real numbers, broken down how much does social media marketing cost for a small business? sourced 2026 market ranges for management, content, ads and tools, plus what moves the price. how much does social media marketing cost social media\">\n        <div class=\"post-card__img\"><img src=\"/studio/assets/work/thumb/acid-lime-02.webp\" alt=\"\" width=\"480\" height=\"640\" loading=\"lazy\"></div>\n        <div class=\"post-card__body\">\n          <span class=\"post-card__cat\">Social Media</span>\n          <h3>How Much Does Social Media Marketing Cost in 2027? Real Numbers, Broken Down</h3>\n          <p>How much does social media marketing cost for a small business? Sourced 2026 market ranges for management, content, ads and tools, plus what moves the price.</p>\n          <span class=\"post-card__meta\">9 min read</span>\n        </div>\n      </a><a class=\"post-card\" href=\"/studio/guides/is-hiring-a-social-media-agency-worth-it/\" data-cat=\"Social Media\" data-text=\"is hiring a social media agency worth it for a small business? is hiring a social media agency worth it for a small business? an honest look at when it pays off, when it doesn't, and a cheaper middle path to try first. is hiring a social media agency worth it social media\">\n        <div class=\"post-card__img\"><img src=\"/studio/assets/work/thumb/fintech-green-06.webp\" alt=\"\" width=\"480\" height=\"600\" loading=\"lazy\"></div>\n        <div class=\"post-card__body\">\n          <span class=\"post-card__cat\">Social Media</span>\n          <h3>Is Hiring a Social Media Agency Worth It for a Small Business?</h3>\n          <p>Is hiring a social media agency worth it for a small business? An honest look at when it pays off, when it doesn't, and a cheaper middle path to try first.</p>\n          <span class=\"post-card__meta\">5 min read</span>\n        </div>\n      </a></div>\n      </div>\n    </section>\n    <section class=\"end-cta\">\n      <div class=\"wrap\">\n        <h2>Ready to <em>launch</em> something people actually watch?</h2>\n        <p>AI video, videography and design for launches, products and feeds. Tell us what you're building.</p>\n        <a class=\"btn btn--accent\" href=\"/studio/#contact\" data-open-brief=\"\">Start a project <span class=\"btn__arrow\" aria-hidden=\"true\">→</span></a>\n      </div>\n    </section>"
+}

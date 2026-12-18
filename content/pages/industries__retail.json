@@ -1,0 +1,62 @@
+{
+ "route": "/industries/retail/",
+ "template": "page",
+ "meta": {
+  "title": "AI in Retail & E-commerce Solutions | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/industries/retail/",
+  "tags": {
+   "viewport": "width=device-width,initial-scale=1",
+   "description": "Bring useful intelligence to retail shops, growing brands, and connected commerce operations.",
+   "robots": "index, follow",
+   "theme-color": "#faf9f5",
+   "og:title": "Retail & e-commerce AI solutions | Velozity Global",
+   "og:description": "Bring useful intelligence to retail shops, growing brands, and connected commerce operations.",
+   "og:type": "website",
+   "og:url": "https://www.velozityglobal.com/industries/retail/",
+   "og:site_name": "Velozity Global Solutions",
+   "og:image": "https://www.velozityglobal.com/assets/brand/og-default.png",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Retail & e-commerce AI solutions | Velozity Global",
+   "twitter:description": "Bring useful intelligence to retail shops, growing brands, and connected commerce operations.",
+   "twitter:image": "https://www.velozityglobal.com/assets/brand/og-default.png"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "WebPage",
+   "name": "Retail & e-commerce AI solutions",
+   "description": "Bring useful intelligence to retail shops, growing brands, and connected commerce operations.",
+   "url": "https://www.velozityglobal.com/industries/retail/",
+   "dateModified": "2026-09-22",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Velozity Global Solutions"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Industries",
+     "item": "https://www.velozityglobal.com/industries/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Retail & e-commerce"
+    }
+   ]
+  }
+ ],
+ "html": "<section class=\"page-hero\"><div class=\"wrap\"><div class=\"breadcrumbs\"><a href=\"/\">Home</a><span>/</span><a href=\"/industries/\">Industries</a><span>/</span><span aria-current=\"page\">Retail &amp; e-commerce</span></div><span class=\"eyebrow\"><i></i>AI for Retail &amp; e-commerce</span><h1>AI in retail and e-commerce. <br><span>A smarter operation behind every sale.</span></h1><p>Bring useful intelligence to retail shops, growing brands, and connected commerce operations.</p><div class=\"actions\"><a class=\"btn\" href=\"/contact/\">Talk to our team<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn secondary\" href=\"/use-cases/\">Explore use cases<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></section><p class=\"answer-summary wrap\">Bring useful intelligence to retail shops, growing brands, and connected commerce operations.</p><p class=\"last-updated wrap\">Last updated: 2026-09-22</p><section class=\"section wrap industry-detail-grid\"><div class=\"industry-large-art\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 9h18v13H3V9zM2 9l3-7h14l3 7M7 9V2M12 9V2M17 9V2M6 22v-8h5v8M15 14h3v4h-3z\"></path></svg><span>Retail &amp; e-commerce + AI</span><div class=\"industry-orbit\"></div></div><div><span class=\"eyebrow\"><i></i>The day-to-day challenge</span><h2>Start where work <br><span>gets complicated.</span></h2><ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Repeated product and order questions</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Disconnected inventory visibility</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Manual catalog and store administration</span></li></ul><p>We work with your team to understand the sources, systems, and decision boundaries behind each process.</p></div></section><section class=\"section dark\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Practical applications</span><h2>Intelligence that fits your operation.</h2></div><div class=\"grid two\"><article class=\"feature-card\"><span class=\"step-label\">01</span><h3>Assist with product discovery</h3><p>Connect approved information to a focused experience your team can use.</p></article><article class=\"feature-card\"><span class=\"step-label\">02</span><h3>Support order-status enquiries</h3><p>Integrate the relevant tools and preserve context as the task moves.</p></article><article class=\"feature-card\"><span class=\"step-label\">03</span><h3>Prepare catalog content for review</h3><p>Include validation and review at the appropriate decision points.</p></article><article class=\"feature-card\"><span class=\"step-label\">04</span><h3>Surface inventory and operational insights</h3><p>Track the result and use feedback to improve the workflow.</p></article></div></div></section><section class=\"section wrap scenario-split\"><div><span class=\"eyebrow\"><i></i>An illustrative workflow</span><h2>What this could <br><span>look like at work.</span></h2><p>A customer asks about a product. The assistant uses the approved catalog and connected availability data, then routes purchase or return actions through the store’s existing rules.</p></div><div class=\"flow-preview\"><div class=\"preview-title\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 4h6v6H4zM14 14h6v6h-6zM7 10v7h7M14 7h6M17 4v6\"></path></svg><b>Invoice workflow</b><span class=\"badge\">Illustrative</span></div><div class=\"flow-nodes\"><div class=\"flow-node \"><span><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 6c0-4 16-4 16 0s-16 4-16 0zM4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0\"></path></svg></span>Receive document<small>Connected</small></div><i class=\"flow-connector\">↓</i><div class=\"flow-node \"><span><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l2.7 6.3L21 12l-6.3 2.7L12 21l-2.7-6.3L3 12l6.3-2.7L12 3z\"></path></svg></span>Extract &amp; validate<small>Connected</small></div><i class=\"flow-connector\">↓</i><div class=\"flow-node review\"><span><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l8 3v6c0 5-8 10-8 10S4 17 4 12V6l8-3zM8 12l3 3 5-6\"></path></svg></span>Human review<small>Approval gate</small></div><i class=\"flow-connector\">↓</i><div class=\"flow-node \"><span><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg></span>Update system<small>Connected</small></div></div><div class=\"preview-foot\"><span class=\"status-dot\"></span> Your tools. One connected process.</div></div></section><section class=\"section cream-dark\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Explore the possibilities</span><h2>A closer look at the work.</h2></div><div class=\"grid two\"><a class=\"resource-card\" href=\"/use-cases/catalog-intelligence/\"><div class=\"resource-art art-retail\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 9h18v13H3V9zM2 9l3-7h14l3 7M7 9V2M12 9V2M17 9V2M6 22v-8h5v8M15 14h3v4h-3z\"></path></svg><span>Solution blueprint</span><div class=\"art-line\"></div></div><div class=\"resource-content\"><span class=\"small-label\">Retail operations</span><h3>Create useful catalog drafts from product data</h3><p>Generate draft content from approved attributes and guidelines, with a review step before publication.</p><span class=\"card-link\">Explore the workflow <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></div></a></div></div></section><section class=\"section wrap\"><div class=\"faq-grid\"><div><span class=\"eyebrow\"><i></i>Designed with your team</span><h2>Your process. <br><span>Your requirements.</span></h2></div><div class=\"faq-list\"><details><summary>Can this connect to our existing systems?<span>+</span></summary><p>Yes. We identify your systems of record, available interfaces, permissions, and owners before defining the integration.</p></details><details><summary>How do we decide what to automate?<span>+</span></summary><p>We evaluate business value, the quality of the inputs, the consequences of an action, and the review process together.</p></details></div></div></section><section class=\"section wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Solutions</span><h2>Purpose-built for your industry.</h2></div><div class=\"grid two\"><a class=\"card\" href=\"/solutions/retail-pos/\"><h3>Retail Billing Software India</h3><span class=\"card-link\">Explore<span class=\"sr-only\">: Retail Billing Software India</span></span></a><a class=\"card\" href=\"/jewellery-crm-software/\"><h3>Jewellery CRM Software</h3><span class=\"card-link\">Explore<span class=\"sr-only\">: Jewellery CRM Software</span></span></a><a class=\"card\" href=\"/solutions/rfid/\"><h3>RFID Inventory Management System</h3><span class=\"card-link\">Explore<span class=\"sr-only\">: RFID Inventory Management System</span></span></a></div></section><section class=\"cta-section dark\"><div class=\"wrap cta-grid\"><div><span class=\"eyebrow\"><i></i>A conversation is a good place to start</span><h2>A smarter next chapter <br><span>for retail &amp; e-commerce.</span></h2><p>Tell us what could work better.<br>We'll help you find the intelligent way forward.</p><div class=\"actions\"><a class=\"btn light\" href=\"/contact/\">Talk to our team<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn ghost\" href=\"/inquiry/\">Send a project brief<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></div></section>"
+}

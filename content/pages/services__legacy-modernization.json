@@ -1,0 +1,158 @@
+{
+ "route": "/services/legacy-modernization/",
+ "template": "page",
+ "meta": {
+  "title": "Legacy Software Modernization Services | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/services/legacy-modernization/",
+  "tags": {
+   "viewport": "width=device-width,initial-scale=1",
+   "description": "Legacy software modernization: VB6, .NET desktop, old PHP and Access/Excel tools moved to modern web apps, module by module, with zero data loss. From ₹5 Lakhs.",
+   "robots": "index, follow",
+   "theme-color": "#faf9f5",
+   "og:title": "Legacy Software Modernization Services | Velozity Global",
+   "og:description": "Legacy software modernization: VB6, .NET desktop, old PHP and Access/Excel tools moved to modern web apps, module by module, with zero data loss. From ₹5 Lakhs.",
+   "og:type": "website",
+   "og:url": "https://www.velozityglobal.com/services/legacy-modernization/",
+   "og:site_name": "Velozity Global Solutions",
+   "og:image": "https://www.velozityglobal.com/assets/brand/og-default.png",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Legacy Software Modernization Services | Velozity Global",
+   "twitter:description": "Legacy software modernization: VB6, .NET desktop, old PHP and Access/Excel tools moved to modern web apps, module by module, with zero data loss. From ₹5 Lakhs.",
+   "twitter:image": "https://www.velozityglobal.com/assets/brand/og-default.png"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Services",
+     "item": "https://www.velozityglobal.com/services/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Legacy Modernization"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "name": "Legacy Software Modernization",
+   "description": "Legacy software modernization: VB6, .NET desktop, old PHP and Access/Excel tools moved to modern web apps, module by module, with zero data loss. From ₹5 Lakhs.",
+   "areaServed": [
+    {
+     "@type": "Country",
+     "name": "India"
+    },
+    {
+     "@type": "Country",
+     "name": "United Arab Emirates"
+    }
+   ],
+   "provider": {
+    "@type": "Organization",
+    "name": "Velozity Global Solutions",
+    "url": "https://www.velozityglobal.com/",
+    "telephone": "+91-80720-64524",
+    "address": [
+     {
+      "@type": "PostalAddress",
+      "streetAddress": "No.43, Padmanaba Nagar, Choolaimedu",
+      "addressLocality": "Chennai",
+      "addressRegion": "Tamil Nadu",
+      "postalCode": "600094",
+      "addressCountry": "IN"
+     },
+     {
+      "@type": "PostalAddress",
+      "streetAddress": "1205, Park Place Tower, Sheikh Zayed Road",
+      "addressLocality": "Dubai",
+      "addressCountry": "AE"
+     }
+    ],
+    "sameAs": [
+     "https://www.linkedin.com/company/velozityglobal/",
+     "https://clutch.co/profile/velozity-global-solutions-india",
+     "https://www.trustpilot.com/review/velozityglobal.com",
+     "https://www.crunchbase.com/organization/velozity-global-solutions",
+     "https://www.instagram.com/velozityglobalsolutions/"
+    ]
+   },
+   "url": "https://www.velozityglobal.com/services/legacy-modernization/"
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is the strangler approach to legacy modernization?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Instead of replacing the whole system at once, a new application is built around the old one and takes over one function at a time. Users move module by module, and the old system is retired only when nothing depends on it. It is slower to describe and much safer to run."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can you do desktop app to web app migration for VB6 or .NET?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. We read the VB6 or .NET source, document the screens and business rules, and rebuild them as a web app that works on any browser. If source code is missing, we work from the database and the running application, which takes longer but is still possible."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do you make sure no data is lost?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Every migration run is reconciled against the old system: record counts, totals, balances and sample records are checked and signed off by your team. We rehearse the migration on a copy before the real switchover."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How much do legacy software modernization services cost?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Moving one desktop app or Access tool to the web costs ₹5–15 Lakhs. Phased modernization of a core system costs ₹15–50 Lakhs. Consolidating several legacy systems into one platform costs ₹50 Lakhs to ₹2 Crore."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will our staff need retraining?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Some, but less than you expect. Where the old screens work well we keep the layout and terminology, and we train each team only on the module they are moving to. Change is spread across the project instead of landing on one day."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can we keep using the old system during the project?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. That is the point of a phased approach. The old system keeps running for every module that has not been migrated yet, with data synced between old and new where needed."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should we modernize or replace with off-the-shelf software?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "If a packaged product now does what your old system does, replacing may be cheaper. Our custom vs off-the-shelf guide helps you decide, and we will recommend it honestly during the audit."
+     }
+    }
+   ]
+  }
+ ],
+ "html": "<section class=\"pp-hero\"><div class=\"wrap\"><div class=\"pp-hero-text\">\n<div class=\"breadcrumbs\"><a href=\"/\">Home</a><span>/</span><a href=\"/services/\">Services</a><span>/</span><span aria-current=\"page\">Legacy Modernization</span></div>\n<span class=\"eyebrow\"><i></i>Services · Modernization</span>\n<h1>Legacy software modernization services.</h1>\n<p class=\"pp-hero-outcome\">Velozity provides legacy software modernization services for businesses still running on VB6, old .NET desktop apps, unmaintained PHP or a web of Access databases and Excel macros. We move you to a modern web app one module at a time, so the business keeps running every day of the migration. The engineer who wrote the original system may be long gone — we start by reading the code and the data, not by guessing.</p>\n<div class=\"actions\"><a class=\"btn light\" href=\"/inquiry/?interest=Legacy%20Modernization\">Get a quote <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a>\n<a class=\"btn ghost\" href=\"https://wa.me/918072064524?text=Hi%20Velozity,%20I%20am%20interested%20in%20Legacy%20Modernization.\" target=\"_blank\" rel=\"noopener\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\" width=\"16\" height=\"16\" style=\"display:inline-block;vertical-align:middle;margin-right:6px\"><path d=\"M17.47 14.38c-.28-.14-1.65-.82-1.9-.91-.26-.1-.44-.14-.63.14-.19.28-.73.91-.89 1.1-.16.19-.33.21-.6.07-.28-.14-1.17-.43-2.23-1.37-.82-.74-1.38-1.65-1.54-1.93-.16-.28-.02-.43.12-.57.13-.13.28-.33.42-.5.14-.16.19-.28.28-.47.1-.19.05-.35-.02-.5-.07-.14-.63-1.52-.86-2.08-.23-.55-.46-.47-.63-.48h-.54c-.19 0-.5.07-.76.35-.26.28-1 .98-1 2.38s1.02 2.76 1.17 2.95c.14.19 2.01 3.07 4.88 4.3.68.3 1.21.47 1.63.6.68.22 1.3.19 1.79.12.55-.08 1.65-.67 1.88-1.33.23-.65.23-1.21.16-1.33-.07-.12-.26-.19-.54-.33zM12.05 21.5c-1.77 0-3.5-.48-5.02-1.38l-.36-.21-3.73.98.99-3.63-.24-.37A9.43 9.43 0 0 1 2.5 12.05C2.5 6.8 6.8 2.5 12.05 2.5c2.55 0 4.95 1 6.76 2.8a9.5 9.5 0 0 1 2.8 6.75c0 5.25-4.3 9.55-9.56 9.55zM12.05.5C5.7.5.5 5.7.5 12.05c0 2.05.54 4.05 1.56 5.82L.5 23.5l5.78-1.52a11.5 11.5 0 0 0 5.77 1.55C18.4 23.53 23.6 18.33 23.6 12.05 23.6 5.77 18.4.5 12.05.5z\"></path></svg>WhatsApp us</a></div>\n</div></div></section><section class=\"pp-audience\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Who it is for</span>\n<h2>Who needs legacy modernization.</h2></div>\n<ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Companies running a VB6 or .NET WinForms desktop app that only works on a few old Windows PCs in the office</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Teams whose core system is an old PHP application nobody dares to upgrade because it might break</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Businesses running operations on Access databases and Excel files with macros one person understands</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Firms that need remote, mobile or multi-branch access to software that was built for one office LAN</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Owners who have been quoted a full rewrite, felt the risk, and want a safer path</span></li></ul></div></section><section class=\"pp-problem\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>The problem</span>\n<h2>Why legacy systems become dangerous.</h2></div>\n<div class=\"pp-problem-grid\"><div class=\"pp-pain\"><div class=\"pp-pain-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 11V7a7 7 0 0 1 14 0v4M3 11h18v11H3z\"></path></svg></div><h3>Knowledge locked in one person</h3><p>The original developer left years ago, or is a freelancer you can no longer reach. Every change is a gamble, and every year fewer people can read the code at all.</p></div><div class=\"pp-pain\"><div class=\"pp-pain-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l8 3v6c0 5-8 10-8 10S4 17 4 12V6l8-3zM8 12l3 3 5-6\"></path></svg></div><h3>Security and compatibility debt</h3><p>Old frameworks stop getting security patches. Windows updates break the installer, old PHP versions are removed by hosting providers, and the system sits one update away from not starting.</p></div><div class=\"pp-pain\"><div class=\"pp-pain-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM12 6v6l4 2\"></path></svg></div><h3>Big-bang rewrites that never finish</h3><p>The usual fix is to rewrite everything and switch over on one day. These projects run long, miss the odd rules buried in the old code, and often end with two half-working systems.</p></div></div></div></section><section class=\"pp-features\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>What we build</span>\n<h2>How we modernize legacy software.</h2></div>\n<div class=\"grid two\"><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M10 18a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM16 16l6 6\"></path></svg></span><h3>Code and data audit</h3><p>We read the old source code, database schema and reports to document what the system actually does — including the business rules nobody wrote down. You get a written assessment before any rebuild starts.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5\"></path></svg></span><h3>Strangler-pattern migration</h3><p>The new web app grows around the old one. One module at a time is rebuilt and switched over, while the rest keeps running on the legacy system until its turn comes.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 6l-6 6 6 6M16 6l6 6-6 6M14 3l-4 18\"></path></svg></span><h3>Desktop app to web app migration</h3><p>VB6, WinForms and WPF screens rebuilt as fast, responsive web apps that work on any browser, tablet or phone, with role-based access instead of shared Windows logins.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 6c0-4 16-4 16 0s-16 4-16 0zM4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0\"></path></svg></span><h3>Data migration without loss</h3><p>Old Access, SQL Server, MySQL or FoxPro data cleaned, mapped and moved to PostgreSQL or SQL Server. Every migration is reconciled against the old system — record counts, totals and balances must match.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 4h6v6H4zM14 14h6v6h-6zM7 10v7h7M14 7h6M17 4v6\"></path></svg></span><h3>Excel and Access to proper software</h3><p>Spreadsheets with macros become a real application with validation, audit trails and multi-user access. Your team keeps the familiar layout where it helps, and loses the copy-paste errors.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 18a5 5 0 0 1-1-10 7 7 0 0 1 13-1 5.5 5.5 0 0 1 0 11H6z\"></path></svg></span><h3>Cloud or on-premise hosting</h3><p>Run the new system on AWS, Azure or your own server. We set up backups, monitoring and CI/CD so the new system never becomes the next legacy problem.</p></article></div></div></section><section class=\"pp-steps\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>How it works</span>\n<h2>A phased migration, step by step.</h2></div>\n<div class=\"pipeline\"><div><span>01</span><h3>Assess and map</h3><p>We audit the code, database and integrations and interview the people who use the system daily. You get a module map, a risk list and a phased plan with fixed quotes.</p></div><div><span>02</span><h3>Build the bridge</h3><p>We set up the new platform and a shared data layer or sync so old and new systems can run side by side safely during the transition.</p></div><div><span>03</span><h3>Migrate module by module</h3><p>Each module is rebuilt, tested against real data and switched over for one team at a time. If something is wrong, rollback to the old module is immediate.</p></div><div><span>04</span><h3>Retire the old system</h3><p>When the last module moves, we archive the legacy database, switch off the old app and hand over documentation, code and infrastructure.</p></div></div></div></section><section class=\"pp-pricing\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Pricing</span>\n<h2>Legacy modernization cost.</h2></div><div class=\"pp-pricing-grid\"><div class=\"pricing-tier\"><h3>Single Application</h3><div class=\"tier-meta\"><strong>₹5–15 Lakhs</strong><span>6–10 weeks</span></div><p>One desktop app, Access database or Excel tool moved to the web.</p><ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Code and data audit</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Web app with modern UI</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Full data migration and reconciliation</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>User roles and audit trail</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Cloud hosting setup</span></li></ul></div><div class=\"pricing-tier\"><h3>Phased Modernization</h3><div class=\"tier-meta\"><strong>₹15–50 Lakhs</strong><span>3–6 months</span></div><p>A core business system rebuilt module by module, running in parallel.</p><ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Strangler-pattern migration plan</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Sync between old and new systems</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Module-by-module rollout</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Integrations with Tally, ERP or APIs</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Mobile access for field teams</span></li></ul></div><div class=\"pricing-tier\"><h3>Platform Overhaul</h3><div class=\"tier-meta\"><strong>₹50 Lakhs–2 Crore</strong><span>6–10 months</span></div><p>Multiple interlinked legacy systems consolidated into one platform.</p><ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Several legacy apps consolidated</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Data warehouse and reporting</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Security hardening and SSO</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>On-premise or hybrid deployment</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Dedicated team and SLA</span></li></ul></div></div><p style=\"margin-top:20px;color:var(--muted);font-size:.92rem\">The audit is part of scoping. If the code shows a rewrite is not worth it — for example, a simple PHP upgrade will do — we will say so and quote that instead.</p></div></section><section class=\"pp-compare\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Comparison</span>\n<h2>Phased modernization vs a big-bang rewrite.</h2></div>\n<div style=\"overflow-x:auto\"><table class=\"compare-table\"><thead><tr><th>Feature</th><th>Velozity</th><th>Typical alternatives</th></tr></thead><tbody><tr><td>Business disruption</td><td><strong>Old system runs until each module is ready</strong></td><td>Single cutover day, high risk</td></tr><tr><td>Hidden business rules</td><td><strong>Found during the code audit</strong></td><td>Discovered after go-live</td></tr><tr><td>Payment</td><td><strong>Fixed quote per phase</strong></td><td>One large budget up front</td></tr><tr><td>Rollback</td><td><strong>Per module, immediate</strong></td><td>Rarely possible</td></tr><tr><td>Data migration</td><td><strong>Reconciled module by module</strong></td><td>One big import at the end</td></tr><tr><td>Value delivered</td><td><strong>First module live in weeks</strong></td><td>Nothing usable until the end</td></tr></tbody></table></div></div></section><section class=\"pp-results\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Proof</span>\n<h2>We rebuild what was broken.</h2></div>\n<div class=\"article-callout\"><h3>Modernizing a co-operative's digital estate</h3><p>For <a href=\"/case-studies/kmf-nandini/\">KMF Nandini</a>, we inherited a website with broken analytics, dead-end URLs and no backup or disaster recovery across union systems. We rebuilt the site on Next.js, fixed redirects and tracking, implemented backup and data redundancy, and replaced manual report compilation from 16 milk unions with the KMF-MIS platform. It is the same discipline we bring to a legacy migration: understand what exists, keep it running, and replace it piece by piece.</p>\n<a class=\"text-link\" href=\"/case-studies/kmf-nandini/\">Read the KMF Nandini case study <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></section><section class=\"pp-faq\"><div class=\"wrap\"><div class=\"faq-grid\"><div><span class=\"eyebrow\"><i></i>FAQ</span>\n<h2>Legacy software modernization services — FAQs.</h2></div>\n<div class=\"faq-list\"><details><summary>What is the strangler approach to legacy modernization?<span>+</span></summary><p>Instead of replacing the whole system at once, a new application is built around the old one and takes over one function at a time. Users move module by module, and the old system is retired only when nothing depends on it. It is slower to describe and much safer to run.</p></details><details><summary>Can you do desktop app to web app migration for VB6 or .NET?<span>+</span></summary><p>Yes. We read the VB6 or .NET source, document the screens and business rules, and rebuild them as a web app that works on any browser. If source code is missing, we work from the database and the running application, which takes longer but is still possible.</p></details><details><summary>How do you make sure no data is lost?<span>+</span></summary><p>Every migration run is reconciled against the old system: record counts, totals, balances and sample records are checked and signed off by your team. We rehearse the migration on a copy before the real switchover.</p></details><details><summary>How much do legacy software modernization services cost?<span>+</span></summary><p>Moving one desktop app or Access tool to the web costs ₹5–15 Lakhs. Phased modernization of a core system costs ₹15–50 Lakhs. Consolidating several legacy systems into one platform costs ₹50 Lakhs to ₹2 Crore.</p></details><details><summary>Will our staff need retraining?<span>+</span></summary><p>Some, but less than you expect. Where the old screens work well we keep the layout and terminology, and we train each team only on the module they are moving to. Change is spread across the project instead of landing on one day.</p></details><details><summary>Can we keep using the old system during the project?<span>+</span></summary><p>Yes. That is the point of a phased approach. The old system keeps running for every module that has not been migrated yet, with data synced between old and new where needed.</p></details><details><summary>Should we modernize or replace with off-the-shelf software?<span>+</span></summary><p>If a packaged product now does what your old system does, replacing may be cheaper. Our <a href=\"/blog/custom-software-vs-off-the-shelf-software/\">custom vs off-the-shelf guide</a> helps you decide, and we will recommend it honestly during the audit.</p></details></div></div></div></section><section class=\"pp-guides\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Related</span>\n<h2>Explore more.</h2></div><div class=\"grid two\"><a class=\"card\" href=\"/services/software-development/\"><h3>Custom software development</h3><p>Business software built around your workflow.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Custom software development</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card\" href=\"/cloud-migration-services-india/\"><h3>Cloud migration services</h3><p>Move servers and apps to the cloud safely.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Cloud migration services</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card\" href=\"/blog/custom-software-vs-off-the-shelf-software/\"><h3>Custom vs off-the-shelf software</h3><p>When to build and when to buy.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Custom vs off-the-shelf software</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card\" href=\"/blog/fixed-price-vs-time-and-material-software-project/\"><h3>Fixed price vs time and material</h3><p>How to contract a phased project.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Fixed price vs time and material</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a></div></div></section><section class=\"cta-section dark\"><div class=\"wrap cta-grid\"><div><span class=\"eyebrow\"><i></i>A conversation is a good place to start</span>\n<h2>Your old system still works. <br><span>Let's keep it that way while we replace it.</span></h2>\n<p>Tell us what the system does and what it is built in. We will start with an honest audit and a phased plan.<br>Call us: <a href=\"tel:+918072064524\" style=\"color:#fff\">+91 80720 64524</a></p>\n<div class=\"actions\"><a class=\"btn light\" href=\"/contact/\">Talk to our team <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a>\n<a class=\"btn ghost\" href=\"/inquiry/?interest=Legacy%20Modernization\">Send a project brief <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div>\n</div></section>"
+}

@@ -1,0 +1,115 @@
+{
+ "route": "/studio/guides/product-hunt-launch-video/",
+ "template": "guide",
+ "meta": {
+  "title": "Product Hunt Launch Video: Specs and Tips | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/studio/guides/product-hunt-launch-video/",
+  "tags": {
+   "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+   "description": "How to make a Product Hunt launch video that works in the gallery: ideal length, the first five seconds, official specs, and when a screen recording is enough.",
+   "robots": "index, follow, max-image-preview:large",
+   "og:type": "article",
+   "og:site_name": "Velozity Global",
+   "og:title": "Your Product Hunt Launch Video: Length, Hook and Gallery Specs",
+   "og:description": "How to make a Product Hunt launch video that works in the gallery: ideal length, the first five seconds, official specs, and when a screen recording is enough.",
+   "og:url": "https://www.velozityglobal.com/studio/guides/product-hunt-launch-video/",
+   "og:image": "https://www.velozityglobal.com/studio/assets/og/product-hunt-launch-video.jpg",
+   "og:image:width": "1200",
+   "og:image:height": "630",
+   "og:image:alt": "Your Product Hunt Launch Video: Length, Hook and Gallery Specs",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Your Product Hunt Launch Video: Length, Hook and Gallery Specs",
+   "twitter:description": "How to make a Product Hunt launch video that works in the gallery: ideal length, the first five seconds, official specs, and when a screen recording is enough.",
+   "twitter:image": "https://www.velozityglobal.com/studio/assets/og/product-hunt-launch-video.jpg",
+   "theme-color": "#0A0A0B"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "BlogPosting",
+   "headline": "Your Product Hunt Launch Video: Length, Hook and Gallery Specs",
+   "description": "How to make a Product Hunt launch video that works in the gallery: ideal length, the first five seconds, official specs, and when a screen recording is enough.",
+   "datePublished": "2026-12-07",
+   "dateModified": "2026-12-07",
+   "mainEntityOfPage": "https://www.velozityglobal.com/studio/guides/product-hunt-launch-video/",
+   "keywords": "product hunt launch video",
+   "image": "https://www.velozityglobal.com/studio/assets/og/product-hunt-launch-video.jpg",
+   "author": {
+    "@type": "Organization",
+    "name": "Velozity Global"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Velozity Global",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://www.velozityglobal.com/studio/assets/brand/velozity-icon-512.png"
+    }
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/studio/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://www.velozityglobal.com/studio/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Your Product Hunt Launch Video: Length, Hook and Gallery Specs",
+     "item": "https://www.velozityglobal.com/studio/guides/product-hunt-launch-video/"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is a video required on Product Hunt?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Product Hunt describes it as optional but recommended. A short, clear demo helps visitors understand your product quickly, which matters when they're comparing many launches in one sitting."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long should a Product Hunt launch video be?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Around 30 to 60 seconds works for most products. Show the core action in the first few seconds. If you need longer, put a full walkthrough on YouTube or your site and link it from your maker comment."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should I use music or voiceover?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A voiceover helps if you're explaining a workflow; music suits visual or simple products. Either way, add captions so the video still makes sense on mute. Avoid loud, generic tracks that make the video feel like an ad."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I use AI-generated footage in my Product Hunt video?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You can, for scenes and transitions, but the product itself should be shown as it really is. The Product Hunt crowd tends to try products immediately, so anything that looks better in the video than in the app will be noticed."
+     }
+    }
+   ]
+  }
+ ],
+ "html": "<header class=\"wrap post-head\">\n      <div class=\"post-head__inner\">\n        <ol class=\"crumbs\"><li><a href=\"/studio/\">Home</a></li><li><a href=\"/studio/guides/\">Guides</a></li><li>Product Launch</li></ol>\n        <span class=\"chip-cat\">Product Launch</span>\n        <h1 class=\"post-title\">Your Product Hunt Launch Video: Length, Hook and Gallery Specs</h1>\n        <p class=\"post-dek\">Product Hunt itself says a simple screen recording can beat a big-budget trailer. Here's how to make the most of that, and when to go further.</p>\n        <div class=\"post-meta\">\n          <span class=\"post-meta__by\"><img src=\"/studio/assets/brand/velozity-icon-512.png\" alt=\"\" width=\"34\" height=\"34\">Velozity Global Studio</span>\n          <span>Updated 7 December 2026</span>\n          <span>6 min read</span>\n        </div>\n      </div>\n      <div class=\"post-hero\">\n        <div class=\"post-hero__bg\" style=\"background-image:url('../../assets/video/posters/framer-email-template-promo.webp')\"></div>\n        <video src=\"/studio/assets/video/framer-email-template-promo.mp4\" poster=\"/studio/assets/video/posters/framer-email-template-promo.webp\" muted=\"\" loop=\"\" playsinline=\"\" preload=\"metadata\" data-autoplay=\"\" width=\"720\" height=\"576\"></video>\n        <span class=\"post-hero__label\">A horizontal template promo cut fast around one product moment, the kind of pacing that suits a launch gallery</span>\n      </div>\n    </header>\n    <div class=\"wrap post-layout\">\n      <nav class=\"toc\" aria-label=\"On this page\">\n        <p class=\"toc__title\">On this page</p>\n        <ol><li><a href=\"#what-the-product-hunt-launch-video-is-up-against\">What the Product Hunt launch video is up against</a></li><li><a href=\"#the-right-length\">The right length</a></li><li><a href=\"#the-first-five-seconds\">The first five seconds</a></li><li><a href=\"#screen-recording-polished-demo-or-produced-film\">Screen recording, polished demo or produced film?</a></li><li><a href=\"#make-the-gallery-and-video-one-sequence\">Make the gallery and video one sequence</a></li><li><a href=\"#a-short-pre-launch-checklist\">A short pre-launch checklist</a></li><li><a href=\"#frequently-asked-questions\">Frequently asked questions</a></li></ol>\n        <div class=\"toc__progress\" aria-hidden=\"true\"><i></i></div>\n      </nav>\n      <article class=\"prose\" id=\"article\">\n        <div class=\"takeaways\"><p class=\"takeaways__title\">✦ Key takeaways</p><ul><li>Keep your <strong>Product Hunt launch video</strong> around 30 to 60 seconds and show the product working within the first few seconds.</li><li>Product Hunt recommends <strong>1270 × 760 px</strong> gallery images and a 60-character tagline. Design the gallery and video as one sequence.</li><li>A clear screen recording with your voice often beats a polished trailer. Polish where it helps clarity, not for show.</li></ul></div>\n        <p>Start with what Product Hunt itself says. In its <a href=\"https://help.producthunt.com/en/articles/17834537-4-build-your-product-page\">launch guide</a>, the video is described as \"a quick demo of the product doing its thing\", with the note that a simple screen recording with your voice can do more than a big-budget trailer. That's the right frame for any <strong>Product Hunt launch video</strong>: it's a demo for curious, product-literate people, not a brand film.</p>\n<p>The audience is unusual. People browsing Product Hunt are early adopters, makers and other founders. They're sceptical of hype, they click through a lot of launches in a day, and they want to know one thing quickly: what does this actually do, and is it any good?</p>\n<h2 id=\"what-the-product-hunt-launch-video-is-up-against\">What the Product Hunt launch video is up against</h2>\n<p>Your video sits in a gallery alongside your images, under a tagline, next to dozens of other launches that day. A visitor might watch your first few seconds, skip to the images, read the maker comment and decide. So the video has to earn attention fast and support the rest of the page rather than repeat it.</p>\n<p>Here's what the official guide recommends for the rest of the page, so you can design the video to fit with it:</p>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>Asset</th>\n<th>Product Hunt guidance</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Gallery images</td>\n<td>Recommended 1270 × 760 px; at least one required, three or more encouraged</td>\n</tr>\n<tr>\n<td>Thumbnail</td>\n<td>Recommended 240 × 240 px; JPG, PNG or GIF up to 2 MB. GIFs only animate on hover</td>\n</tr>\n<tr>\n<td>Tagline</td>\n<td>Up to 60 characters; say what the product does, skip \"the best\" or \"#1\"</td>\n</tr>\n<tr>\n<td>Video</td>\n<td>Optional but recommended; a quick demo of the product working</td>\n</tr>\n</tbody>\n</table></div>\n<p>Source: <a href=\"https://help.producthunt.com/en/articles/17834537-4-build-your-product-page\">Product Hunt, Build your product page</a>. Launch forms change, so check the current page before you prepare files. Third-party guides note that the video is added as a YouTube link and should be horizontal; confirm in the submission form when you build your page.</p>\n<h2 id=\"the-right-length\">The right length</h2>\n<p>Aim for 30 to 60 seconds. Shorter is fine if the product is simple. Longer is risky unless you're showing something genuinely complex that visitors want to see end to end, and even then, put the most impressive moment near the start.</p>\n<p>A useful test: if someone watches only the first 10 seconds, would they be able to write your tagline from memory? If yes, the length after that matters much less.</p>\n<h2 id=\"the-first-five-seconds\">The first five seconds</h2>\n<p>Product Hunt visitors don't need a cold open, a logo sting or a slow build. Open on the product doing the thing.</p>\n<p><strong>Good openings:</strong></p>\n<ul>\n<li>The core action, mid-motion. The prompt typed, the result appearing.</li>\n<li>A before-and-after in one cut: the messy state, then the tidy state.</li>\n<li>One line of type stating the outcome, over the UI already moving.</li>\n</ul>\n<p><strong>Openings to drop:</strong></p>\n<ul>\n<li>Logo animations.</li>\n<li>Stock footage of people in offices.</li>\n<li>\"Have you ever wondered…\" voiceovers.</li>\n</ul>\n<div class=\"callout callout--tip\">\n<p>Record your UI at a higher resolution than the export and zoom in during the edit. Tight, readable crops on the part of the screen that matters are the single biggest upgrade over a raw screen recording.</p>\n</div>\n<h2 id=\"screen-recording-polished-demo-or-produced-film\">Screen recording, polished demo or produced film?</h2>\n<p>There are three levels, and the right one depends on your product more than your budget.</p>\n<p><strong>Plain screen recording with voice.</strong> You talk through the product while using it. Honest, fast, very Product Hunt. Best for developer tools, utilities and anything where the audience wants to see real speed. Clean up the desktop, use a good microphone, and cut the dead air.</p>\n<p><strong>Polished demo.</strong> Real UI, but edited: smooth zooms, cursor highlights, captions, a light music bed, clean transitions. This is where most launches should land. It's still truthful, just easier to follow.</p>\n<figure class=\"media\"><div class=\"media__frame\"><video src=\"/studio/assets/video/zsearch-mac-launch.mp4\" poster=\"/studio/assets/video/posters/zsearch-mac-launch.webp\" muted=\"\" loop=\"\" playsinline=\"\" preload=\"metadata\" data-autoplay=\"\" width=\"720\" height=\"720\"></video></div><figcaption><strong>A square SaaS spot built from real interface moments.</strong> Type and zooms do the explaining, so it reads with sound off.</figcaption></figure>\n<p><strong>Produced launch film.</strong> Motion design, AI-generated scenes, a scripted voiceover. Worth it if your product is visual, consumer-facing or entering a crowded category where first impressions decide everything. Keep the product visible early, even in a produced film. Our <a href=\"/studio/guides/saas-launch-video/\">SaaS launch video formats</a> guide breaks down the options in detail.</p>\n<aside class=\"cta-inline\"><div><p class=\"cta-inline__t\">Want this made for your brand?</p><p class=\"cta-inline__s\">Tell us what you're launching. You'll get ideas, a timeline and a quote within one business day.</p></div><a class=\"btn\" href=\"/studio/#contact\" data-open-brief=\"\">Get a quote <span class=\"btn__arrow\" aria-hidden=\"true\">→</span></a></aside>\n<h2 id=\"make-the-gallery-and-video-one-sequence\">Make the gallery and video one sequence</h2>\n<p>Think of the gallery as a storyboard that continues the video. If the video shows the main workflow, the images can each zoom into one benefit with a short headline. Some patterns that work:</p>\n<ol>\n<li><strong>Image 1:</strong> the hero screen with a clear headline (this is often what people see first).</li>\n<li><strong>Video:</strong> the product working, 30 to 60 seconds.</li>\n<li><strong>Images 3 to 5:</strong> one feature or outcome per image, readable at a glance.</li>\n<li><strong>Last image:</strong> pricing, integrations or a \"who it's for\" summary.</li>\n</ol>\n<p>Use the same colours, type and framing across both, so the page feels like one product rather than a pile of screenshots. Because the recommended image size is close to 5:3 rather than 16:9, design images at that size rather than grabbing stills from the video.</p>\n<h2 id=\"a-short-pre-launch-checklist\">A short pre-launch checklist</h2>\n<ul>\n<li>Video uploaded, public and checked on desktop and mobile.</li>\n<li>Captions burned in or available, since many people browse without sound.</li>\n<li>First frame looks good as a still, because that's what shows before play.</li>\n<li>Gallery images at the recommended size, each with one idea.</li>\n<li>Tagline under 60 characters, describing what the product does.</li>\n<li>Your maker comment ready, explaining why you built it and asking for honest feedback.</li>\n</ul>\n<p>If you're planning a wider launch around the same day, our <a href=\"/studio/guides/product-launch-marketing-checklist/\">product launch creative checklist</a> lists everything else you'll want ready, and our app launch video guide covers app store versions. If you'd like the video and gallery made for you, we produce Product Hunt sets as part of our launch work.</p>\n<h2 id=\"frequently-asked-questions\">Frequently asked questions</h2><div class=\"faq\"><details><summary>Is a video required on Product Hunt?</summary><div class=\"faq__a\"><p>No. Product Hunt describes it as optional but recommended. A short, clear demo helps visitors understand your product quickly, which matters when they're comparing many launches in one sitting.</p></div></details><details><summary>How long should a Product Hunt launch video be?</summary><div class=\"faq__a\"><p>Around 30 to 60 seconds works for most products. Show the core action in the first few seconds. If you need longer, put a full walkthrough on YouTube or your site and link it from your maker comment.</p></div></details><details><summary>Should I use music or voiceover?</summary><div class=\"faq__a\"><p>A voiceover helps if you're explaining a workflow; music suits visual or simple products. Either way, add captions so the video still makes sense on mute. Avoid loud, generic tracks that make the video feel like an ad.</p></div></details><details><summary>Can I use AI-generated footage in my Product Hunt video?</summary><div class=\"faq__a\"><p>You can, for scenes and transitions, but the product itself should be shown as it really is. The Product Hunt crowd tends to try products immediately, so anything that looks better in the video than in the app will be noticed.</p></div></details></div>\n        <div class=\"author\"><img src=\"/studio/assets/brand/velozity-icon-512.png\" alt=\"\" width=\"54\" height=\"54\"><p><b>Written by the Velozity Global studio</b>Designers, editors and AI video producers who make launch videos, product ads, carousels and brand identities for brands that move fast.</p></div>\n      </article>\n      <aside class=\"side-cta\" aria-label=\"Work with us\">\n        <span class=\"chip-cat\">Work with us</span>\n        <h3>Get AI video and design made for your brand</h3>\n        <p>Launch videos, AI product films, carousels and brand identities, made by hand, with AI, or both.</p>\n        <ul><li>Reply within one business day</li><li>Ideas, timeline and a quote</li><li>AI and non-AI production</li></ul>\n        <a class=\"btn btn--accent\" href=\"/studio/#contact\" data-open-brief=\"\">Start a project <span class=\"btn__arrow\" aria-hidden=\"true\">→</span></a>\n      </aside>\n    </div>\n    <section class=\"related\" aria-labelledby=\"rel-title\">\n      <div class=\"wrap\">\n        <div class=\"related__head\"><h2 id=\"rel-title\">Keep reading</h2><a class=\"btn btn--ghost btn--sm\" href=\"/studio/guides/\">All guides</a></div>\n        <div class=\"post-cards\"><a class=\"post-card\" href=\"/studio/guides/product-launch-teaser-video/\" data-cat=\"Product Launch\" data-text=\"how to run a product launch teaser video campaign with ai in three weeks a week-by-week plan for a product launch teaser video campaign built with ai: what to post, how each teaser is made, prompts, and the rules for revealing. product launch teaser video product launch\">\n        <div class=\"post-card__img\"><img src=\"/studio/assets/video/posters/sony-alpha-camera-reveal.webp\" alt=\"\" width=\"480\" height=\"853\" loading=\"lazy\"></div>\n        <div class=\"post-card__body\">\n          <span class=\"post-card__cat\">Product Launch</span>\n          <h3>How to Run a Product Launch Teaser Video Campaign with AI in Three Weeks</h3>\n          <p>A week-by-week plan for a product launch teaser video campaign built with AI: what to post, how each teaser is made, prompts, and the rules for revealing.</p>\n          <span class=\"post-card__meta\">7 min read</span>\n        </div>\n      </a><a class=\"post-card\" href=\"/studio/guides/product-launch-marketing-checklist/\" data-cat=\"Product Launch\" data-text=\"product launch marketing checklist: 30 creative assets to ship on day one a product launch marketing checklist for the creative side: 30 assets across video, site, social, ads, press and email, and when to make each one. product launch marketing checklist product launch\">\n        <div class=\"post-card__img\"><img src=\"/studio/assets/work/thumb/midnight-electric-08.webp\" alt=\"\" width=\"480\" height=\"600\" loading=\"lazy\"></div>\n        <div class=\"post-card__body\">\n          <span class=\"post-card__cat\">Product Launch</span>\n          <h3>Product Launch Marketing Checklist: 30 Creative Assets to Ship on Day One</h3>\n          <p>A product launch marketing checklist for the creative side: 30 assets across video, site, social, ads, press and email, and when to make each one.</p>\n          <span class=\"post-card__meta\">6 min read</span>\n        </div>\n      </a><a class=\"post-card\" href=\"/studio/guides/product-launch-video-cost/\" data-cat=\"Product Launch\" data-text=\"what does a product launch video cost? freelancer vs agency vs ai studio product launch video cost depends on who makes it and what has to be real. sourced market ranges for freelancers, agencies and ai studios, plus the line items. product launch video cost product launch\">\n        <div class=\"post-card__img\"><img src=\"/studio/assets/video/posters/finqube-waitlist-launch.webp\" alt=\"\" width=\"480\" height=\"853\" loading=\"lazy\"></div>\n        <div class=\"post-card__body\">\n          <span class=\"post-card__cat\">Product Launch</span>\n          <h3>What Does a Product Launch Video Cost? Freelancer vs Agency vs AI Studio</h3>\n          <p>Product launch video cost depends on who makes it and what has to be real. Sourced market ranges for freelancers, agencies and AI studios, plus the line items.</p>\n          <span class=\"post-card__meta\">7 min read</span>\n        </div>\n      </a></div>\n      </div>\n    </section>\n    <section class=\"end-cta\">\n      <div class=\"wrap\">\n        <h2>Ready to <em>launch</em> something people actually watch?</h2>\n        <p>AI video, videography and design for launches, products and feeds. Tell us what you're building.</p>\n        <a class=\"btn btn--accent\" href=\"/studio/#contact\" data-open-brief=\"\">Start a project <span class=\"btn__arrow\" aria-hidden=\"true\">→</span></a>\n      </div>\n    </section>"
+}

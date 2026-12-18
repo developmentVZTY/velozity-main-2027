@@ -1,0 +1,62 @@
+{
+ "route": "/industries/fintech/",
+ "template": "page",
+ "meta": {
+  "title": "AI in Fintech: Solutions & Automation | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/industries/fintech/",
+  "tags": {
+   "viewport": "width=device-width,initial-scale=1",
+   "description": "AI in fintech: solutions and automation that connect fast-moving customer experiences to controlled, reviewable financial workflows behind the scenes.",
+   "robots": "index, follow",
+   "theme-color": "#faf9f5",
+   "og:title": "Fintech AI solutions | Velozity Global",
+   "og:description": "AI in fintech: solutions and automation that connect fast-moving customer experiences to controlled, reviewable financial workflows behind the scenes.",
+   "og:type": "website",
+   "og:url": "https://www.velozityglobal.com/industries/fintech/",
+   "og:site_name": "Velozity Global Solutions",
+   "og:image": "https://www.velozityglobal.com/assets/brand/og-default.png",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Fintech AI solutions | Velozity Global",
+   "twitter:description": "AI in fintech: solutions and automation that connect fast-moving customer experiences to controlled, reviewable financial workflows behind the scenes.",
+   "twitter:image": "https://www.velozityglobal.com/assets/brand/og-default.png"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "WebPage",
+   "name": "Fintech AI solutions",
+   "description": "AI in fintech: solutions and automation that connect fast-moving customer experiences to controlled, reviewable financial workflows behind the scenes.",
+   "url": "https://www.velozityglobal.com/industries/fintech/",
+   "dateModified": "2026-09-22",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Velozity Global Solutions"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Industries",
+     "item": "https://www.velozityglobal.com/industries/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Fintech"
+    }
+   ]
+  }
+ ],
+ "html": "<section class=\"page-hero\"><div class=\"wrap\"><div class=\"breadcrumbs\"><a href=\"/\">Home</a><span>/</span><a href=\"/industries/\">Industries</a><span>/</span><span aria-current=\"page\">Fintech</span></div><span class=\"eyebrow\"><i></i>AI for Fintech</span><h1>AI in fintech. <br><span>Build intelligence into financial operations.</span></h1><p>Connect fast-moving customer experiences to controlled workflows behind the scenes.</p><div class=\"actions\"><a class=\"btn\" href=\"/contact/\">Talk to our team<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn secondary\" href=\"/use-cases/\">Explore use cases<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></section><p class=\"answer-summary wrap\">Connect fast-moving customer experiences to controlled workflows behind the scenes.</p><p class=\"last-updated wrap\">Last updated: 2026-09-22</p><section class=\"section wrap industry-detail-grid\"><div class=\"industry-large-art\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 3v18h18M7 15l4-5 4 3 6-8\"></path></svg><span>Fintech + AI</span><div class=\"industry-orbit\"></div></div><div><span class=\"eyebrow\"><i></i>The day-to-day challenge</span><h2>Start where work <br><span>gets complicated.</span></h2><ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>High volumes of routine support requests</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Manual onboarding document checks</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Disconnected operational tools</span></li></ul><p>We work with your team to understand the sources, systems, and decision boundaries behind each process.</p></div></section><section class=\"section dark\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Practical applications</span><h2>Intelligence that fits your operation.</h2></div><div class=\"grid two\"><article class=\"feature-card\"><span class=\"step-label\">01</span><h3>Guide customers through onboarding</h3><p>Connect approved information to a focused experience your team can use.</p></article><article class=\"feature-card\"><span class=\"step-label\">02</span><h3>Extract fields for staff verification</h3><p>Integrate the relevant tools and preserve context as the task moves.</p></article><article class=\"feature-card\"><span class=\"step-label\">03</span><h3>Assist support agents with approved context</h3><p>Include validation and review at the appropriate decision points.</p></article><article class=\"feature-card\"><span class=\"step-label\">04</span><h3>Monitor workflow quality and exceptions</h3><p>Track the result and use feedback to improve the workflow.</p></article></div></div></section><section class=\"section wrap scenario-split\"><div><span class=\"eyebrow\"><i></i>An illustrative workflow</span><h2>What this could <br><span>look like at work.</span></h2><p>An onboarding assistant collects missing information and organizes evidence for review. Eligibility or financial decisions remain with the responsible system and authorized team.</p></div><div class=\"flow-preview\"><div class=\"preview-title\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 4h6v6H4zM14 14h6v6h-6zM7 10v7h7M14 7h6M17 4v6\"></path></svg><b>Invoice workflow</b><span class=\"badge\">Illustrative</span></div><div class=\"flow-nodes\"><div class=\"flow-node \"><span><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 6c0-4 16-4 16 0s-16 4-16 0zM4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0\"></path></svg></span>Receive document<small>Connected</small></div><i class=\"flow-connector\">↓</i><div class=\"flow-node \"><span><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l2.7 6.3L21 12l-6.3 2.7L12 21l-2.7-6.3L3 12l6.3-2.7L12 3z\"></path></svg></span>Extract &amp; validate<small>Connected</small></div><i class=\"flow-connector\">↓</i><div class=\"flow-node review\"><span><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l8 3v6c0 5-8 10-8 10S4 17 4 12V6l8-3zM8 12l3 3 5-6\"></path></svg></span>Human review<small>Approval gate</small></div><i class=\"flow-connector\">↓</i><div class=\"flow-node \"><span><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg></span>Update system<small>Connected</small></div></div><div class=\"preview-foot\"><span class=\"status-dot\"></span> Your tools. One connected process.</div></div></section><section class=\"section cream-dark\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Explore the possibilities</span><h2>A closer look at the work.</h2></div><div class=\"grid three\"><a class=\"resource-card\" href=\"/use-cases/payment-platform/\"><div class=\"resource-art art-fintech\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 3v18h18M7 15l4-5 4 3 6-8\"></path></svg><span>Solution blueprint</span><div class=\"art-line\"></div></div><div class=\"resource-content\"><span class=\"small-label\">Financial technology</span><h3>Modernize the platform around critical workflows</h3><p>Map dependencies, automate environments, and stage migration with the responsible operational teams.</p><span class=\"card-link\">Explore the workflow <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></div></a><a class=\"resource-card\" href=\"/use-cases/financial-support/\"><div class=\"resource-art art-fintech\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 3v18h18M7 15l4-5 4 3 6-8\"></path></svg><span>Solution blueprint</span><div class=\"art-line\"></div></div><div class=\"resource-content\"><span class=\"small-label\">Customer service</span><h3>Give support teams the context to help</h3><p>Bring approved knowledge and permitted customer context into an agent-assistance experience.</p><span class=\"card-link\">Explore the workflow <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></div></a></div></div></section><section class=\"section wrap\"><div class=\"faq-grid\"><div><span class=\"eyebrow\"><i></i>Designed with your team</span><h2>Your process. <br><span>Your requirements.</span></h2></div><div class=\"faq-list\"><details><summary>Can this connect to our existing systems?<span>+</span></summary><p>Yes. We identify your systems of record, available interfaces, permissions, and owners before defining the integration.</p></details><details><summary>How do we decide what to automate?<span>+</span></summary><p>We evaluate business value, the quality of the inputs, the consequences of an action, and the review process together.</p></details></div></div></section><section class=\"cta-section dark\"><div class=\"wrap cta-grid\"><div><span class=\"eyebrow\"><i></i>A conversation is a good place to start</span><h2>A smarter next chapter <br><span>for fintech.</span></h2><p>Tell us what could work better.<br>We'll help you find the intelligent way forward.</p><div class=\"actions\"><a class=\"btn light\" href=\"/contact/\">Talk to our team<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn ghost\" href=\"/inquiry/\">Send a project brief<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></div></section>"
+}

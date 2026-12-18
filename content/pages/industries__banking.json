@@ -1,0 +1,62 @@
+{
+ "route": "/industries/banking/",
+ "template": "page",
+ "meta": {
+  "title": "AI in Banking: Solutions & Automation | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/industries/banking/",
+  "tags": {
+   "viewport": "width=device-width,initial-scale=1",
+   "description": "AI in banking: practical AI solutions and automation for banks, from customer service to back-office workflows, within clear access and review controls.",
+   "robots": "index, follow",
+   "theme-color": "#faf9f5",
+   "og:title": "Banking AI solutions | Velozity Global",
+   "og:description": "AI in banking: practical AI solutions and automation for banks, from customer service to back-office workflows, within clear access and review controls.",
+   "og:type": "website",
+   "og:url": "https://www.velozityglobal.com/industries/banking/",
+   "og:site_name": "Velozity Global Solutions",
+   "og:image": "https://www.velozityglobal.com/assets/brand/og-default.png",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Banking AI solutions | Velozity Global",
+   "twitter:description": "AI in banking: practical AI solutions and automation for banks, from customer service to back-office workflows, within clear access and review controls.",
+   "twitter:image": "https://www.velozityglobal.com/assets/brand/og-default.png"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "WebPage",
+   "name": "Banking AI solutions",
+   "description": "AI in banking: practical AI solutions and automation for banks, from customer service to back-office workflows, within clear access and review controls.",
+   "url": "https://www.velozityglobal.com/industries/banking/",
+   "dateModified": "2026-09-22",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Velozity Global Solutions"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Industries",
+     "item": "https://www.velozityglobal.com/industries/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Banking"
+    }
+   ]
+  }
+ ],
+ "html": "<section class=\"page-hero\"><div class=\"wrap\"><div class=\"breadcrumbs\"><a href=\"/\">Home</a><span>/</span><a href=\"/industries/\">Industries</a><span>/</span><span aria-current=\"page\">Banking</span></div><span class=\"eyebrow\"><i></i>AI for Banking</span><h1>AI in banking. <br><span>Modern service. Clear accountability.</span></h1><p>Give banking teams practical AI assistance within defined access and review boundaries.</p><div class=\"actions\"><a class=\"btn\" href=\"/contact/\">Talk to our team<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn secondary\" href=\"/use-cases/\">Explore use cases<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></section><p class=\"answer-summary wrap\">Give banking teams practical AI assistance within defined access and review boundaries.</p><p class=\"last-updated wrap\">Last updated: 2026-09-22</p><section class=\"section wrap industry-detail-grid\"><div class=\"industry-large-art\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2 8l10-6 10 6H2zM4 11v7M9 11v7M15 11v7M20 11v7M2 22h20M2 19h20\"></path></svg><span>Banking + AI</span><div class=\"industry-orbit\"></div></div><div><span class=\"eyebrow\"><i></i>The day-to-day challenge</span><h2>Start where work <br><span>gets complicated.</span></h2><ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Complex internal policy libraries</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Repeated service-request handling</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Sensitive actions requiring explicit review</span></li></ul><p>We work with your team to understand the sources, systems, and decision boundaries behind each process.</p></div></section><section class=\"section dark\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Practical applications</span><h2>Intelligence that fits your operation.</h2></div><div class=\"grid two\"><article class=\"feature-card\"><span class=\"step-label\">01</span><h3>Search approved internal policies</h3><p>Connect approved information to a focused experience your team can use.</p></article><article class=\"feature-card\"><span class=\"step-label\">02</span><h3>Classify and route service requests</h3><p>Integrate the relevant tools and preserve context as the task moves.</p></article><article class=\"feature-card\"><span class=\"step-label\">03</span><h3>Prepare evidence for review</h3><p>Include validation and review at the appropriate decision points.</p></article><article class=\"feature-card\"><span class=\"step-label\">04</span><h3>Record workflow and approval events</h3><p>Track the result and use feedback to improve the workflow.</p></article></div></div></section><section class=\"section wrap scenario-split\"><div><span class=\"eyebrow\"><i></i>An illustrative workflow</span><h2>What this could <br><span>look like at work.</span></h2><p>A service employee asks which documents a request needs. The assistant retrieves the current procedure, lists the requirements, and links directly to the policy.</p></div><div class=\"knowledge-preview\"><div class=\"preview-title\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M10 18a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM16 16l6 6\"></path></svg><b>Company knowledge</b><span class=\"badge\">Illustrative</span></div><div class=\"knowledge-query\">What do we need to onboard a vendor? <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></div><div class=\"answer\"><span class=\"green-symbol\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l2.7 6.3L21 12l-6.3 2.7L12 21l-2.7-6.3L3 12l6.3-2.7L12 3z\"></path></svg></span><div><h4>Start with the approved checklist.</h4><p>Collect the company documents, complete the internal review, and request procurement approval.</p><div class=\"source-pills\"><span>↗ Vendor policy</span><span>↗ Onboarding guide</span></div></div></div><div class=\"preview-foot\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l8 3v6c0 5-8 10-8 10S4 17 4 12V6l8-3zM8 12l3 3 5-6\"></path></svg> Answers grounded in your approved sources</div></div></section><section class=\"section cream-dark\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Explore the possibilities</span><h2>A closer look at the work.</h2></div><div class=\"grid three\"><a class=\"resource-card\" href=\"/use-cases/lending-operations/\"><div class=\"resource-art art-banking\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2 8l10-6 10 6H2zM4 11v7M9 11v7M15 11v7M20 11v7M2 22h20M2 19h20\"></path></svg><span>Solution blueprint</span><div class=\"art-line\"></div></div><div class=\"resource-content\"><span class=\"small-label\">Financial operations</span><h3>Organize evidence for accountable review</h3><p>Prepare a structured evidence pack, identify missing information, and route the file without automating eligibility decisions.</p><span class=\"card-link\">Explore the workflow <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></div></a><a class=\"resource-card\" href=\"/use-cases/policy-assistant/\"><div class=\"resource-art art-banking\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2 8l10-6 10 6H2zM4 11v7M9 11v7M15 11v7M20 11v7M2 22h20M2 19h20\"></path></svg><span>Solution blueprint</span><div class=\"art-line\"></div></div><div class=\"resource-content\"><span class=\"small-label\">Enterprise knowledge</span><h3>Find the policy behind the answer</h3><p>Provide source-grounded search over approved material with ownership, revisions, and access controls.</p><span class=\"card-link\">Explore the workflow <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></div></a></div></div></section><section class=\"section wrap\"><div class=\"faq-grid\"><div><span class=\"eyebrow\"><i></i>Designed with your team</span><h2>Your process. <br><span>Your requirements.</span></h2></div><div class=\"faq-list\"><details><summary>Can this connect to our existing systems?<span>+</span></summary><p>Yes. We identify your systems of record, available interfaces, permissions, and owners before defining the integration.</p></details><details><summary>How do we decide what to automate?<span>+</span></summary><p>We evaluate business value, the quality of the inputs, the consequences of an action, and the review process together.</p></details></div></div></section><section class=\"cta-section dark\"><div class=\"wrap cta-grid\"><div><span class=\"eyebrow\"><i></i>A conversation is a good place to start</span><h2>A smarter next chapter <br><span>for banking.</span></h2><p>Tell us what could work better.<br>We'll help you find the intelligent way forward.</p><div class=\"actions\"><a class=\"btn light\" href=\"/contact/\">Talk to our team<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn ghost\" href=\"/inquiry/\">Send a project brief<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></div></section>"
+}

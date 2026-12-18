@@ -1,0 +1,107 @@
+{
+ "route": "/studio/guides/is-hiring-a-social-media-agency-worth-it/",
+ "template": "guide",
+ "meta": {
+  "title": "Is a Social Media Agency Worth It? | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/studio/guides/is-hiring-a-social-media-agency-worth-it/",
+  "tags": {
+   "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+   "description": "Is hiring a social media agency worth it for a small business? An honest look at when it pays off, when it doesn't, and a cheaper middle path to try first.",
+   "robots": "index, follow, max-image-preview:large",
+   "og:type": "article",
+   "og:site_name": "Velozity Global",
+   "og:title": "Is Hiring a Social Media Agency Worth It for a Small Business?",
+   "og:description": "Is hiring a social media agency worth it for a small business? An honest look at when it pays off, when it doesn't, and a cheaper middle path to try first.",
+   "og:url": "https://www.velozityglobal.com/studio/guides/is-hiring-a-social-media-agency-worth-it/",
+   "og:image": "https://www.velozityglobal.com/studio/assets/og/is-hiring-a-social-media-agency-worth-it.jpg",
+   "og:image:width": "1200",
+   "og:image:height": "630",
+   "og:image:alt": "Is Hiring a Social Media Agency Worth It for a Small Business?",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Is Hiring a Social Media Agency Worth It for a Small Business?",
+   "twitter:description": "Is hiring a social media agency worth it for a small business? An honest look at when it pays off, when it doesn't, and a cheaper middle path to try first.",
+   "twitter:image": "https://www.velozityglobal.com/studio/assets/og/is-hiring-a-social-media-agency-worth-it.jpg",
+   "theme-color": "#0A0A0B"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "BlogPosting",
+   "headline": "Is Hiring a Social Media Agency Worth It for a Small Business?",
+   "description": "Is hiring a social media agency worth it for a small business? An honest look at when it pays off, when it doesn't, and a cheaper middle path to try first.",
+   "datePublished": "2026-12-07",
+   "dateModified": "2026-12-07",
+   "mainEntityOfPage": "https://www.velozityglobal.com/studio/guides/is-hiring-a-social-media-agency-worth-it/",
+   "keywords": "is hiring a social media agency worth it",
+   "image": "https://www.velozityglobal.com/studio/assets/og/is-hiring-a-social-media-agency-worth-it.jpg",
+   "author": {
+    "@type": "Organization",
+    "name": "Velozity Global"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Velozity Global",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://www.velozityglobal.com/studio/assets/brand/velozity-icon-512.png"
+    }
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/studio/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://www.velozityglobal.com/studio/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Is Hiring a Social Media Agency Worth It for a Small Business?",
+     "item": "https://www.velozityglobal.com/studio/guides/is-hiring-a-social-media-agency-worth-it/"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How long before a social media agency shows results?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Give it about three months. The first month is mostly audit, setup and templates, and the next two show which formats and messages work. If after three months nothing has moved, ask hard questions about the plan."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can a small business afford a social media agency?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Many can, especially at the smaller tiers or with a production-only arrangement. The better question is whether the work will bring in enough extra customers to cover the cost. If social isn't a real source of customers for you, the answer may be no for now."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What should I prepare before hiring an agency?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Your goals, a few examples of content you like, access to your accounts through business settings, good product photos, and a person who can approve content quickly. The better the input, the better the content."
+     }
+    }
+   ]
+  }
+ ],
+ "html": "<header class=\"wrap post-head\">\n      <div class=\"post-head__inner\">\n        <ol class=\"crumbs\"><li><a href=\"/studio/\">Home</a></li><li><a href=\"/studio/guides/\">Guides</a></li><li>Social Media</li></ol>\n        <span class=\"chip-cat\">Social Media</span>\n        <h1 class=\"post-title\">Is Hiring a Social Media Agency Worth It for a Small Business?</h1>\n        <p class=\"post-dek\">Sometimes it's the best money you'll spend on marketing. Sometimes it's a monthly bill for posts you could make yourself. Here's how to tell which one you're looking at.</p>\n        <div class=\"post-meta\">\n          <span class=\"post-meta__by\"><img src=\"/studio/assets/brand/velozity-icon-512.png\" alt=\"\" width=\"34\" height=\"34\">Velozity Global Studio</span>\n          <span>Updated 7 December 2026</span>\n          <span>5 min read</span>\n        </div>\n      </div>\n      <div class=\"post-hero\">\n        <div class=\"post-hero__bg\" style=\"background-image:url('../../assets/work/full/fintech-green-06.webp')\"></div>\n        <img src=\"/studio/assets/work/full/fintech-green-06.webp\" alt=\"Would a Stranger Trust You? for Duiverse\" width=\"736\" height=\"920\" loading=\"lazy\">\n        <span class=\"post-hero__label\">A single post asking \"Would a stranger trust you?\", from a type-led brand series</span>\n      </div>\n    </header>\n    <div class=\"wrap post-layout\">\n      <nav class=\"toc\" aria-label=\"On this page\">\n        <p class=\"toc__title\">On this page</p>\n        <ol><li><a href=\"#first-what-is-social-actually-for\">First, what is social actually for?</a></li><li><a href=\"#when-an-agency-is-worth-it\">When an agency is worth it</a></li><li><a href=\"#when-it-probably-isnt-worth-it\">When it probably isn't worth it</a></li><li><a href=\"#is-hiring-a-social-media-agency-worth-it-for-you-a-five-question-test\">Is hiring a social media agency worth it for you? A five-question test</a></li><li><a href=\"#the-middle-path\">The middle path</a></li><li><a href=\"#frequently-asked-questions\">Frequently asked questions</a></li></ol>\n        <div class=\"toc__progress\" aria-hidden=\"true\"><i></i></div>\n      </nav>\n      <article class=\"prose\" id=\"article\">\n        <div class=\"takeaways\"><p class=\"takeaways__title\">✦ Key takeaways</p><ul><li>An agency is worth it when social is meant to <strong>bring in customers</strong> and you lack the time or skills to make content that does that.</li><li>It's usually not worth it when social is a <strong>minor channel</strong> for your business, or when you can't give an agency access to the product, the team and quick approvals.</li><li>Ask what an <strong>extra customer a month</strong> is worth to you. That number tells you more than any price list.</li><li>There's a middle path: keep posting and replies <strong>in-house</strong>, and outsource only the content production.</li></ul></div>\n        <p>It's twenty to eleven at night. The shop's shut, the kids are asleep, and you're on the sofa trying to write a caption for a photo you took at lunch. You know you should post more. You also know this post won't do much, because it never does.</p>\n<p>That's the moment most small business owners start asking whether hiring a social media agency is worth it. The honest answer: it depends on what social media is supposed to do for your business, and whether the agency will be fed enough to do it well. Let's take those in turn.</p>\n<h2 id=\"first-what-is-social-actually-for\">First, what is social actually for?</h2>\n<p>For some businesses, social media is a shop window. People find you through Google, a referral or by walking past, then check Instagram to see if you look legitimate. A tidy, current profile is the whole job. You don't need an agency for that. A few good photos a week and some consistency will do.</p>\n<p>For others, social is where customers come from. A restaurant filling tables from Reels, a skincare brand selling through Instagram ads, a gym running trial offers, a coach whose clients all found them on LinkedIn. Here, the quality of the content directly affects revenue, and that's where an agency can pay for itself.</p>\n<p>Be honest about which one you are. Plenty of businesses hire an agency for a shop-window job and feel short-changed, because there was never much upside to capture.</p>\n<h2 id=\"when-an-agency-is-worth-it\">When an agency is worth it</h2>\n<h3 id=\"you-need-video-and-you-cant-make-it\">You need video, and you can't make it</h3>\n<p>Short-form video is what platforms push to new audiences. It's also the part most owners struggle with. Filming, editing, captions, hooks and sound take skill and hours. If your plan depends on Reels or TikToks and you can't produce them well, this is the strongest case for outside help.</p>\n<h3 id=\"youre-running-or-about-to-run-paid-social\">You're running, or about to run, paid social</h3>\n<p>Paid ads eat creative. Every few weeks you need new hooks, new edits and new statics, or the ads go stale and costs rise. A team that makes ad creative regularly will usually beat an owner doing it between other jobs.</p>\n<h3 id=\"your-time-is-worth-more-elsewhere\">Your time is worth more elsewhere</h3>\n<p>Work out roughly how many hours you spend on social each month, then think about what those hours could earn if spent on sales, service or product. If that number is higher than a retainer, the decision mostly makes itself.</p>\n<h3 id=\"youve-plateaued\">You've plateaued</h3>\n<p>You've been posting for a year, you're consistent, and nothing is growing. An outside team brings a fresh eye, formats you haven't tried, and experience of what's working in other accounts.</p>\n<figure class=\"media\"><div class=\"media__frame\"><img src=\"/studio/assets/work/full/athletic-pulse-10.webp\" alt=\"We're With You Every Step for Waves Gym\" width=\"736\" height=\"920\" loading=\"lazy\"></div><figcaption><strong>Gym campaign visual, \"We're With You Every Step\".</strong> For a gym, social is often the main lead source, which is exactly when outside help tends to pay off.</figcaption></figure>\n<h2 id=\"when-it-probably-isnt-worth-it\">When it probably isn't worth it</h2>\n<ul>\n<li><strong>Social is a minor channel.</strong> If most customers come from referrals, search or walk-ins, put the money there first.</li>\n<li><strong>You can't give access.</strong> Agencies need product, photos, people to film and fast answers. If approvals take two weeks, the content will be late and generic.</li>\n<li><strong>The budget only stretches to the cheapest tier.</strong> A very thin package can end up as a few templated posts a week with no strategy behind them. You may get more from a good freelancer on one specific task.</li>\n<li><strong>You enjoy it and you're good at it.</strong> Some owners are their brand's best content. If people respond to you on camera, a coach or an editor might help more than an agency.</li>\n</ul>\n<aside class=\"cta-inline\"><div><p class=\"cta-inline__t\">Want this made for your brand?</p><p class=\"cta-inline__s\">Tell us what you're launching. You'll get ideas, a timeline and a quote within one business day.</p></div><a class=\"btn\" href=\"/studio/#contact\" data-open-brief=\"\">Get a quote <span class=\"btn__arrow\" aria-hidden=\"true\">→</span></a></aside>\n<h2 id=\"is-hiring-a-social-media-agency-worth-it-for-you-a-five-question-test\">Is hiring a social media agency worth it for you? A five-question test</h2>\n<p>Answer these five questions honestly:</p>\n<ol>\n<li>Do customers actually come to you through social, or could they?</li>\n<li>What's one extra customer a month worth to you, over a year?</li>\n<li>How many hours a month do you spend on social now, and what are they worth?</li>\n<li>Can you give an agency product, people and quick approvals?</li>\n<li>Is the plan you're being offered built around the formats that reach new people, especially video?</li>\n</ol>\n<p>If you answered yes to the first, the value in two and three clearly beats the retainer, and yes to four and five, an agency is likely worth it. If you're mostly answering no, keep it in-house for now and revisit in six months.</p>\n<p>On cost, most agency retainers aren't as high as owners fear. In a <a href=\"https://www.heyorca.com/blog/how-to-price-social-media-services-2026\">late-2026 survey of social media agencies</a>, 31% charged under $1,000 a month per client and 49% charged between $1,000 and $2,499. Our guide on <a href=\"/studio/guides/how-much-does-social-media-marketing-cost/\">how much social media marketing costs</a> breaks down what that covers and what sits on top.</p>\n<h2 id=\"the-middle-path\">The middle path</h2>\n<p>You don't have to hand everything over. A setup that suits a lot of small businesses:</p>\n<ul>\n<li><strong>You keep:</strong> daily stories, replies to comments and DMs, quick behind-the-scenes clips on your phone.</li>\n<li><strong>You outsource:</strong> the monthly plan, Reels, carousels and ad creative.</li>\n</ul>\n<p>This keeps the personal, fast side close to you, and puts the skilled production work with people who do it every day. It also costs less than full management. We've compared this with full in-house and freelance options in our breakdown of <a href=\"/studio/guides/social-media-agency-vs-freelancer-vs-in-house/\">agency vs freelancer vs in-house social media</a>.</p>\n<p>This is the kind of work Velozity does most: we produce the Reels, AI video, carousels and ad creative, and we're happy for your team to post it and talk to your customers. If you want to see what that would look like for your business, ask us for a plan.</p>\n<h2 id=\"frequently-asked-questions\">Frequently asked questions</h2><div class=\"faq\"><details><summary>How long before a social media agency shows results?</summary><div class=\"faq__a\"><p>Give it about three months. The first month is mostly audit, setup and templates, and the next two show which formats and messages work. If after three months nothing has moved, ask hard questions about the plan.</p></div></details><details><summary>Can a small business afford a social media agency?</summary><div class=\"faq__a\"><p>Many can, especially at the smaller tiers or with a production-only arrangement. The better question is whether the work will bring in enough extra customers to cover the cost. If social isn't a real source of customers for you, the answer may be no for now.</p></div></details><details><summary>What should I prepare before hiring an agency?</summary><div class=\"faq__a\"><p>Your goals, a few examples of content you like, access to your accounts through business settings, good product photos, and a person who can approve content quickly. The better the input, the better the content.</p></div></details></div>\n        <div class=\"author\"><img src=\"/studio/assets/brand/velozity-icon-512.png\" alt=\"\" width=\"54\" height=\"54\"><p><b>Written by the Velozity Global studio</b>Designers, editors and AI video producers who make launch videos, product ads, carousels and brand identities for brands that move fast.</p></div>\n      </article>\n      <aside class=\"side-cta\" aria-label=\"Work with us\">\n        <span class=\"chip-cat\">Work with us</span>\n        <h3>Get AI video and design made for your brand</h3>\n        <p>Launch videos, AI product films, carousels and brand identities, made by hand, with AI, or both.</p>\n        <ul><li>Reply within one business day</li><li>Ideas, timeline and a quote</li><li>AI and non-AI production</li></ul>\n        <a class=\"btn btn--accent\" href=\"/studio/#contact\" data-open-brief=\"\">Start a project <span class=\"btn__arrow\" aria-hidden=\"true\">→</span></a>\n      </aside>\n    </div>\n    <section class=\"related\" aria-labelledby=\"rel-title\">\n      <div class=\"wrap\">\n        <div class=\"related__head\"><h2 id=\"rel-title\">Keep reading</h2><a class=\"btn btn--ghost btn--sm\" href=\"/studio/guides/\">All guides</a></div>\n        <div class=\"post-cards\"><a class=\"post-card\" href=\"/studio/guides/social-media-agency-vs-freelancer-vs-in-house/\" data-cat=\"Social Media\" data-text=\"agency, freelancer or in-house social media? the cost and output math social media agency vs freelancer vs in-house, worked through with sourced salary and rate data, real workload hours and the hidden costs of each option. social media agency vs freelancer vs in-house social media\">\n        <div class=\"post-card__img\"><img src=\"/studio/assets/work/thumb/ember-campaigns-02.webp\" alt=\"\" width=\"480\" height=\"600\" loading=\"lazy\"></div>\n        <div class=\"post-card__body\">\n          <span class=\"post-card__cat\">Social Media</span>\n          <h3>Agency, Freelancer or In-House Social Media? The Cost and Output Math</h3>\n          <p>Social media agency vs freelancer vs in-house, worked through with sourced salary and rate data, real workload hours and the hidden costs of each option.</p>\n          <span class=\"post-card__meta\">8 min read</span>\n        </div>\n      </a><a class=\"post-card\" href=\"/studio/guides/how-much-does-social-media-marketing-cost/\" data-cat=\"Social Media\" data-text=\"how much does social media marketing cost in 2027? real numbers, broken down how much does social media marketing cost for a small business? sourced 2026 market ranges for management, content, ads and tools, plus what moves the price. how much does social media marketing cost social media\">\n        <div class=\"post-card__img\"><img src=\"/studio/assets/work/thumb/acid-lime-02.webp\" alt=\"\" width=\"480\" height=\"640\" loading=\"lazy\"></div>\n        <div class=\"post-card__body\">\n          <span class=\"post-card__cat\">Social Media</span>\n          <h3>How Much Does Social Media Marketing Cost in 2027? Real Numbers, Broken Down</h3>\n          <p>How much does social media marketing cost for a small business? Sourced 2026 market ranges for management, content, ads and tools, plus what moves the price.</p>\n          <span class=\"post-card__meta\">9 min read</span>\n        </div>\n      </a><a class=\"post-card\" href=\"/studio/guides/social-media-content-creation-packages/\" data-cat=\"Social Media\" data-text=\"social media content creation packages: reels vs static, priced side by side comparing social media content creation packages? see what reels and static posts each cost to make, where the hours go, and the mix that works for d2c brands. social media content creation packages social media\">\n        <div class=\"post-card__img\"><img src=\"/studio/assets/video/posters/smoothie-blender-ugc-ad.webp\" alt=\"\" width=\"480\" height=\"853\" loading=\"lazy\"></div>\n        <div class=\"post-card__body\">\n          <span class=\"post-card__cat\">Social Media</span>\n          <h3>Social Media Content Creation Packages: Reels vs Static, Priced Side by Side</h3>\n          <p>Comparing social media content creation packages? See what Reels and static posts each cost to make, where the hours go, and the mix that works for D2C brands.</p>\n          <span class=\"post-card__meta\">7 min read</span>\n        </div>\n      </a></div>\n      </div>\n    </section>\n    <section class=\"end-cta\">\n      <div class=\"wrap\">\n        <h2>Ready to <em>launch</em> something people actually watch?</h2>\n        <p>AI video, videography and design for launches, products and feeds. Tell us what you're building.</p>\n        <a class=\"btn btn--accent\" href=\"/studio/#contact\" data-open-brief=\"\">Start a project <span class=\"btn__arrow\" aria-hidden=\"true\">→</span></a>\n      </div>\n    </section>"
+}

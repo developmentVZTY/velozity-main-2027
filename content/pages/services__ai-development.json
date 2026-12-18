@@ -1,0 +1,91 @@
+{
+ "route": "/services/ai-development/",
+ "template": "page",
+ "meta": {
+  "title": "AI Development Company in India | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/services/ai-development/",
+  "tags": {
+   "viewport": "width=device-width,initial-scale=1",
+   "description": "AI development company in India building custom AI agents, chatbots, document intelligence and workflow automation for businesses in India, UAE and USA.",
+   "theme-color": "#faf9f5",
+   "og:title": "AI Development Company in India | Velozity Global",
+   "og:description": "AI development company in India building custom AI agents, chatbots, document intelligence and workflow automation for businesses in India, UAE and USA.",
+   "og:type": "website",
+   "og:url": "https://www.velozityglobal.com/services/ai-development/",
+   "robots": "index, follow",
+   "og:site_name": "Velozity Global Solutions",
+   "og:image": "https://www.velozityglobal.com/assets/brand/og-default.png",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "AI Development Company in India | Velozity Global",
+   "twitter:description": "AI development company in India building custom AI agents, chatbots, document intelligence and workflow automation for businesses in India, UAE and USA.",
+   "twitter:image": "https://www.velozityglobal.com/assets/brand/og-default.png"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "WebPage",
+   "name": "AI Development Company in India",
+   "description": "AI development company in India building custom AI agents, chatbots, document intelligence and workflow automation for businesses in India, UAE and USA.",
+   "url": "https://www.velozityglobal.com/services/ai-development/",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Velozity Global"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Services",
+     "item": "https://www.velozityglobal.com/services/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "AI Development Company in India"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What services does Velozity Global offer?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We offer AI development and integration, custom software development, UI/UX design, and cloud/DevOps services. We also build and maintain our own products: JewelCRM, QuotationBox, AI Receptionist, and SiteTrack."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Where is Velozity Global located?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Our only headquarters is in Chennai, Tamil Nadu, India (No.43, Padmanaba Nagar, Choolaimedu), where our full engineering team works. We serve clients across India, the UAE (Dubai, Abu Dhabi), and the United States."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How much does it cost to build an AI chatbot?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "AI chatbot costs range from INR 2-5 Lakhs for a basic FAQ bot to INR 15-50 Lakhs for an enterprise AI platform with voice, document processing, and deep integrations. The final cost depends on complexity, channels, and integration requirements."
+     }
+    }
+   ]
+  }
+ ],
+ "html": "<section class=\"page-hero\"><div class=\"wrap\"><div class=\"breadcrumbs\"><a href=\"/\">Home</a><span>/</span><a href=\"/services/\">Services</a><span>/</span><span aria-current=\"page\">AI Development</span></div><span class=\"eyebrow\"><i></i>AI Development</span><h1>AI development company in India. <br><span>AI that works for your business.</span></h1><p>Not another demo. Real AI systems that connect to your data, automate your workflows, and give your team time back.</p><div class=\"actions\"><a class=\"btn\" href=\"/contact/\">Talk to our team<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn secondary\" href=\"/case-studies/\">See our work<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></section>\n<section class=\"section wrap detail-intro\"><div><span class=\"eyebrow\"><i></i>What we build</span><h2>AI that works for your business.</h2><p>From conversational AI agents that handle customer enquiries to document intelligence systems that extract, classify, and route information automatically. We build AI that plugs into your existing tools and processes, not the other way around.</p></div></section>\n<section class=\"section dark\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Capabilities</span><h2>The detail behind the service.</h2></div><div class=\"grid two\"><article class=\"feature-card\"><span class=\"step-label\">01</span><h3>AI Agents &amp; Chatbots</h3><p>Custom conversational agents trained on your business data. Handle customer queries, qualify leads, book appointments, and escalate to humans when needed.</p></article><article class=\"feature-card\"><span class=\"step-label\">02</span><h3>Document Intelligence</h3><p>Extract structured data from invoices, contracts, reports, and forms. Automate classification, validation, and routing without manual data entry.</p></article><article class=\"feature-card\"><span class=\"step-label\">03</span><h3>Workflow Automation</h3><p>Connect AI to your CRM, ERP, helpdesk, and communication tools. Automate handoffs, approvals, and follow-ups across your entire operation.</p></article><article class=\"feature-card\"><span class=\"step-label\">04</span><h3>Voice AI &amp; IVR</h3><p>Intelligent voice systems that understand natural language, route calls, capture intent, and integrate with your scheduling and CRM systems.</p></article></div></div></section>\n<section class=\"section wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>How we work</span><h2>Our approach</h2></div><p>We start with the problem, not the model. Every AI project begins with understanding your workflows, data sources, and team structure. We scope what can be automated, what needs human oversight, and what the ROI looks like before writing a single line of code.</p><div class=\"pipeline\"><div><span>01</span><h3>Audit your current workflows and data</h3></div><div><span>02</span><h3>Identify automation opportunities with clear ROI</h3></div><div><span>03</span><h3>Build, test, and deploy in 4-8 week sprints</h3></div><div><span>04</span><h3>Monitor performance and iterate</h3></div></div></section>\n<section class=\"section cream-dark\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Related products</span><h2>Products we have built in this space.</h2></div><div class=\"grid two\"><a class=\"card \" href=\"/products/ai-receptionist/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 5a3 3 0 0 1 6 0v7a3 3 0 0 1-6 0V5zM5 10v2a7 7 0 0 0 14 0v-2M12 19v3M8 22h8\"></path></svg></span><h3>AI Receptionist</h3><p>AI-powered virtual receptionist for businesses. Handles inbound calls, qualifies leads, books appointments, and integrates with your calendar and CRM.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: AI Receptionist</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a></div></div></section>\n<section class=\"section wrap\"><div class=\"faq-grid\"><div><span class=\"eyebrow\"><i></i>Questions</span><h2>Before we begin.</h2></div><div class=\"faq-list\"><details><summary>What services does Velozity Global offer?<span>+</span></summary><p>We offer AI development and integration, custom software development, UI/UX design, and cloud/DevOps services. We also build and maintain our own products: JewelCRM, QuotationBox, AI Receptionist, and SiteTrack.</p></details><details><summary>Where is Velozity Global located?<span>+</span></summary><p>Our only headquarters is in Chennai, Tamil Nadu, India (No.43, Padmanaba Nagar, Choolaimedu), where our full engineering team works. We serve clients across India, the UAE (Dubai, Abu Dhabi), and the United States.</p></details><details><summary>How much does it cost to build an AI chatbot?<span>+</span></summary><p>AI chatbot costs range from INR 2-5 Lakhs for a basic FAQ bot to INR 15-50 Lakhs for an enterprise AI platform with voice, document processing, and deep integrations. The final cost depends on complexity, channels, and integration requirements.</p></details><details><summary>What services does Velozity Global offer?<span>+</span></summary><p>We offer AI development and integration, custom software development, UI/UX design, and cloud/DevOps services. We also build and maintain our own products: JewelCRM, QuotationBox, AI Receptionist, and SiteTrack.</p></details></div></div></section>\n<section class=\"section wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Related guide</span><h2>Explore more.</h2></div><div class=\"grid two\"><a class=\"card\" href=\"/ai-development-company-chennai/\"><h3>AI Development Company Chennai</h3><p>Custom AI agents, chatbots, and voice AI from Chennai.</p><span class=\"card-link\">Read more<span class=\"sr-only\"> about AI Development Company Chennai</span></span></a></div></section><section class=\"cta-section dark\"><div class=\"wrap cta-grid\"><div><span class=\"eyebrow\"><i></i>A conversation is a good place to start</span><h2>Talk to us about AI for your business. <br><span>Let’s talk.</span></h2><p>Tell us what could work better.<br>We’ll help you find the intelligent way forward.</p><div class=\"actions\"><a class=\"btn light\" href=\"/contact/\">Talk to our team<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn ghost\" href=\"/contact/\">Send a project brief<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></div></section>"
+}

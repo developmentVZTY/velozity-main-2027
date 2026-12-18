@@ -1,0 +1,61 @@
+{
+ "route": "/services/ui-ux-design/",
+ "template": "page",
+ "meta": {
+  "title": "UI/UX Design Agency India | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/services/ui-ux-design/",
+  "tags": {
+   "viewport": "width=device-width,initial-scale=1",
+   "description": "User-centered design for web and mobile products. Research-driven UI/UX design, prototyping, and design systems that improve conversion and user satisfaction.",
+   "theme-color": "#faf9f5",
+   "og:title": "UI/UX Design Agency India | Velozity Global",
+   "og:description": "User-centered design for web and mobile products. Research-driven UI/UX design, prototyping, and design systems that improve conversion and user satisfaction.",
+   "og:type": "website",
+   "og:url": "https://www.velozityglobal.com/services/ui-ux-design/",
+   "robots": "index, follow",
+   "og:site_name": "Velozity Global Solutions",
+   "og:image": "https://www.velozityglobal.com/assets/brand/og-default.png",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "UI/UX Design Agency India | Velozity Global",
+   "twitter:description": "User-centered design for web and mobile products. Research-driven UI/UX design, prototyping, and design systems that improve conversion and user satisfaction.",
+   "twitter:image": "https://www.velozityglobal.com/assets/brand/og-default.png"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "WebPage",
+   "name": "UI/UX Design Agency India",
+   "description": "User-centered design for web and mobile products. Research-driven UI/UX design, prototyping, and design systems that improve conversion and user satisfaction.",
+   "url": "https://www.velozityglobal.com/services/ui-ux-design/",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Velozity Global"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Services",
+     "item": "https://www.velozityglobal.com/services/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "UI/UX Design Agency India"
+    }
+   ]
+  }
+ ],
+ "html": "<section class=\"page-hero\"><div class=\"wrap\"><div class=\"breadcrumbs\"><a href=\"/\">Home</a><span>/</span><a href=\"/services/\">Services</a><span>/</span><span aria-current=\"page\">UI/UX Design</span></div><span class=\"eyebrow\"><i></i>UI/UX Design</span><h1>Designed for people. Built for results.</h1><p>Research-driven design that turns complex workflows into simple, intuitive experiences your users actually enjoy.</p><div class=\"actions\"><a class=\"btn\" href=\"/contact/\">Talk to our team<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn secondary\" href=\"/case-studies/\">See our work<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></section>\n<section class=\"section wrap detail-intro\"><div><span class=\"eyebrow\"><i></i>What we build</span><h2>Designed for people. Built for results.</h2><p>Good design is not decoration. It is the difference between software people use and software people abandon. We design interfaces grounded in user research, tested with real users, and built to measurably improve business outcomes.</p></div></section>\n<section class=\"section dark\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Capabilities</span><h2>The detail behind the service.</h2></div><div class=\"grid two\"><article class=\"feature-card\"><span class=\"step-label\">01</span><h3>User Research &amp; Strategy</h3><p>Interviews, usability testing, analytics review, and journey mapping. We understand your users before we design for them.</p></article><article class=\"feature-card\"><span class=\"step-label\">02</span><h3>Interface Design</h3><p>Clean, accessible, responsive interfaces for web and mobile. Every screen designed for clarity and conversion.</p></article><article class=\"feature-card\"><span class=\"step-label\">03</span><h3>Prototyping &amp; Testing</h3><p>Interactive prototypes tested with real users before development begins. Catch problems early, ship with confidence.</p></article><article class=\"feature-card\"><span class=\"step-label\">04</span><h3>Design Systems</h3><p>Component libraries, style guides, and design tokens that keep your product consistent as it scales.</p></article></div></div></section>\n\n<section class=\"section cream-dark\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Related products</span><h2>Products we have built in this space.</h2></div><div class=\"grid two\"><a class=\"card \" href=\"/products/jewelcrm/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l2.7 6.3L21 12l-6.3 2.7L12 21l-2.7-6.3L3 12l6.3-2.7L12 3z\"></path></svg></span><h3>JewelCRM</h3><p>Purpose-built CRM for jewellery retailers and wholesalers. Customer management, inventory tracking, order processing, and automated follow-ups.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: JewelCRM</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card \" href=\"/products/quotationbox/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 6c0-4 16-4 16 0s-16 4-16 0zM4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0\"></path></svg></span><h3>QuotationBox</h3><p>BOQ and quotation management platform for construction. Generate accurate estimates, track revisions, and win more projects.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: QuotationBox</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a></div></div></section>\n<section class=\"section wrap\"><div class=\"faq-grid\"><div><span class=\"eyebrow\"><i></i>Questions</span><h2>Before we begin.</h2></div><div class=\"faq-list\"><details><summary>What services does Velozity Global offer?<span>+</span></summary><p>We offer AI development and integration, custom software development, UI/UX design, and cloud/DevOps services. We also build and maintain our own products: JewelCRM, QuotationBox, AI Receptionist, and SiteTrack.</p></details><details><summary>What services does Velozity Global offer?<span>+</span></summary><p>We offer AI development and integration, custom software development, UI/UX design, and cloud/DevOps services. We also build and maintain our own products: JewelCRM, QuotationBox, AI Receptionist, and SiteTrack.</p></details><details><summary>Where is Velozity Global located?<span>+</span></summary><p>Our only headquarters is in Chennai, Tamil Nadu, India (No.43, Padmanaba Nagar, Choolaimedu), where our full engineering team works. We serve clients across India, the UAE (Dubai, Abu Dhabi), and the United States.</p></details></div></div></section>\n<section class=\"section wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Related guide</span><h2>Explore more.</h2></div><div class=\"grid two\"><a class=\"card\" href=\"/ui-ux-design-company-chennai/\"><h3>UI/UX Design Company Chennai</h3><p>Chennai-based UI/UX design with local studio visits.</p><span class=\"card-link\">Read more<span class=\"sr-only\"> about UI/UX Design Company Chennai</span></span></a></div></section><section class=\"cta-section dark\"><div class=\"wrap cta-grid\"><div><span class=\"eyebrow\"><i></i>A conversation is a good place to start</span><h2>Start a design conversation. <br><span>Let’s talk.</span></h2><p>Tell us what could work better.<br>We’ll help you find the intelligent way forward.</p><div class=\"actions\"><a class=\"btn light\" href=\"/contact/\">Talk to our team<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn ghost\" href=\"/contact/\">Send a project brief<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></div></section>"
+}

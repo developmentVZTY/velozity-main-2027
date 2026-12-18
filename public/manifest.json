@@ -1,0 +1,21 @@
+{
+  "name": "Velozity Global Solutions",
+  "short_name": "Velozity",
+  "description": "Building Better Intelligence. AI products, intelligent automation, and connected software.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#1746ea",
+  "icons": [
+    {
+      "src": "/assets/brand/favicon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/brand/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

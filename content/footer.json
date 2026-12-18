@@ -1,0 +1,317 @@
+[
+ {
+  "title": "Hardware",
+  "links": [
+   {
+    "href": "/hardware/on-prem-ai-server/",
+    "title": "On-Prem AI Server"
+   },
+   {
+    "href": "/hardware/edge-ai-box/",
+    "title": "Edge AI Box"
+   },
+   {
+    "href": "/hardware/pharma-temperature-logger/",
+    "title": "Pharma Temperature Logger"
+   },
+   {
+    "href": "/hardware/rfid-inventory-reader/",
+    "title": "RFID Inventory Reader"
+   },
+   {
+    "href": "/hardware/ai-call-center-gateway/",
+    "title": "AI Call Center GSM Gateway"
+   },
+   {
+    "href": "/hardware/factory-safety-detector/",
+    "title": "Factory Safety Detector"
+   }
+  ]
+ },
+ {
+  "title": "Software",
+  "links": [
+   {
+    "href": "/products/construction-os/",
+    "title": "Construction OS"
+   },
+   {
+    "href": "/products/retail-os/",
+    "title": "Retail OS"
+   },
+   {
+    "href": "/products/telecalling-os/",
+    "title": "Telecalling OS"
+   },
+   {
+    "href": "/products/on-prem-os/",
+    "title": "On-Prem OS"
+   },
+   {
+    "href": "/products/cctv-os/",
+    "title": "CCTV OS"
+   },
+   {
+    "href": "/products/healthcare-os/",
+    "title": "Healthcare OS"
+   },
+   {
+    "href": "/products/longevity-os/",
+    "title": "Longevity OS"
+   },
+   {
+    "href": "/products/banking-os/",
+    "title": "Banking OS"
+   },
+   {
+    "href": "/products/realestate-os/",
+    "title": "Real Estate OS"
+   },
+   {
+    "href": "/products/aml-transaction-monitoring/",
+    "title": "AML Transaction Monitoring"
+   },
+   {
+    "href": "/products/compliance-os/",
+    "title": "Compliance OS"
+   },
+   {
+    "href": "/products/jewelcrm/",
+    "title": "JewelCRM"
+   },
+   {
+    "href": "/products/ai-receptionist/",
+    "title": "AI Receptionist"
+   },
+   {
+    "href": "/products/sitetrack/",
+    "title": "SiteTrack"
+   },
+   {
+    "href": "/products/quotationbox/",
+    "title": "QuotationBox"
+   },
+   {
+    "href": "/products/labmind/",
+    "title": "LabMind"
+   }
+  ]
+ },
+ {
+  "title": "Services",
+  "links": [
+   {
+    "href": "/services/ai-strategy/",
+    "title": "AI strategy & consulting"
+   },
+   {
+    "href": "/services/custom-ai-development/",
+    "title": "Custom AI development"
+   },
+   {
+    "href": "/services/ai-automation/",
+    "title": "Intelligent automation"
+   },
+   {
+    "href": "/services/business-ai-automation/",
+    "title": "Business AI automation"
+   },
+   {
+    "href": "/services/real-estate-ai-agent/",
+    "title": "Real estate AI agent"
+   },
+   {
+    "href": "/services/data-engineering/",
+    "title": "Data engineering & analytics"
+   },
+   {
+    "href": "/services/cloud-transformation/",
+    "title": "Cloud transformation"
+   },
+   {
+    "href": "/services/ai-governance/",
+    "title": "Security & AI governance"
+   },
+   {
+    "href": "/services/product-engineering/",
+    "title": "Product design & engineering"
+   },
+   {
+    "href": "/services/managed-ai-operations/",
+    "title": "Managed AI & ML operations"
+   },
+   {
+    "href": "/services/managed-cloud-operations/",
+    "title": "Managed cloud operations"
+   },
+   {
+    "href": "/services/geo-optimization/",
+    "title": "Generative Engine Optimization (GEO)"
+   },
+   {
+    "href": "/services/software-development/",
+    "title": "Custom software development"
+   },
+   {
+    "href": "/services/ai-development/",
+    "title": "AI development"
+   },
+   {
+    "href": "/services/ui-ux-design/",
+    "title": "UI/UX design"
+   },
+   {
+    "href": "/services/cloud-devops/",
+    "title": "Cloud & DevOps"
+   }
+  ]
+ },
+ {
+  "title": "Company",
+  "links": [
+   {
+    "href": "/about/",
+    "title": "About"
+   },
+   {
+    "href": "/industries/",
+    "title": "Industries"
+   },
+   {
+    "href": "/outsourcing/",
+    "title": "Offshore development"
+   },
+   {
+    "href": "/studio/",
+    "title": "Creative studio"
+   },
+   {
+    "href": "/contact/",
+    "title": "Contact"
+   },
+   {
+    "href": "/careers/",
+    "title": "Careers"
+   },
+   {
+    "href": "/faqs/",
+    "title": "FAQs"
+   },
+   {
+    "href": "/privacy/",
+    "title": "Privacy"
+   },
+   {
+    "href": "/terms/",
+    "title": "Terms"
+   },
+   {
+    "href": "/sitemap/",
+    "title": "Sitemap"
+   }
+  ]
+ },
+ {
+  "title": "Chennai",
+  "links": [
+   {
+    "href": "/software-development-chennai/",
+    "title": "Custom software development"
+   },
+   {
+    "href": "/ai-development-company-chennai/",
+    "title": "AI development"
+   },
+   {
+    "href": "/ui-ux-design-company-chennai/",
+    "title": "UI/UX design"
+   },
+   {
+    "href": "/ai-automation-agency-chennai/",
+    "title": "AI automation"
+   },
+   {
+    "href": "/construction-erp-software-chennai/",
+    "title": "Construction ERP"
+   },
+   {
+    "href": "/hospital-management-software-chennai/",
+    "title": "Hospital management"
+   },
+   {
+    "href": "/it-company-in-chennai/",
+    "title": "IT services"
+   },
+   {
+    "href": "/mobile-app-development-chennai/",
+    "title": "Mobile app development"
+   },
+   {
+    "href": "/website-development-chennai/",
+    "title": "Web development"
+   },
+   {
+    "href": "/digital-marketing-agency-chennai/",
+    "title": "Digital marketing"
+   },
+   {
+    "href": "/seo-company-in-chennai/",
+    "title": "SEO"
+   }
+  ]
+ },
+ {
+  "title": "Solutions",
+  "links": [
+   {
+    "href": "/solutions/voice-ai/",
+    "title": "Voice & conversational AI"
+   },
+   {
+    "href": "/solutions/agentic-workflows/",
+    "title": "Agentic workflows"
+   },
+   {
+    "href": "/solutions/ai-infrastructure/",
+    "title": "AI infrastructure"
+   },
+   {
+    "href": "/solutions/ai-governance/",
+    "title": "AI governance"
+   },
+   {
+    "href": "/solutions/continuous-learning/",
+    "title": "Continuous AI improvement"
+   },
+   {
+    "href": "/solutions/enterprise-knowledge/",
+    "title": "Enterprise knowledge AI"
+   }
+  ]
+ },
+ {
+  "title": "Guides",
+  "links": [
+   {
+    "href": "/guides/custom-software-development-cost-india/",
+    "title": "Software development cost India"
+   },
+   {
+    "href": "/guides/ai-development-cost-in-india/",
+    "title": "AI development cost India"
+   },
+   {
+    "href": "/guides/how-to-deploy-llm-on-premise/",
+    "title": "Deploy LLM on-premise"
+   },
+   {
+    "href": "/guides/implement-ai-small-business-india/",
+    "title": "AI for small business India"
+   },
+   {
+    "href": "/blog/ai-chatbot-development-cost-india/",
+    "title": "AI chatbot development cost"
+   }
+  ]
+ }
+]

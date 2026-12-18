@@ -1,0 +1,177 @@
+{
+ "route": "/",
+ "template": "page",
+ "meta": {
+  "title": "Software & AI Company in Chennai | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/",
+  "tags": {
+   "viewport": "width=device-width,initial-scale=1",
+   "facebook-domain-verification": "u6vhlesiit1ou7y6zp9zym0grl3jcf",
+   "description": "Velozity Global is a software and AI company in Chennai building AI agents, custom software and automation for businesses in India, UAE and USA.",
+   "robots": "index, follow",
+   "theme-color": "#faf9f5",
+   "og:title": "Software & AI Company in Chennai | Velozity Global",
+   "og:description": "Velozity Global is a software and AI company in Chennai building AI agents, custom software and automation for businesses in India, UAE and USA.",
+   "og:type": "website",
+   "og:url": "https://www.velozityglobal.com/",
+   "og:site_name": "Velozity Global Solutions",
+   "og:image": "https://www.velozityglobal.com/assets/brand/og-default.png",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Software & AI Company in Chennai | Velozity Global",
+   "twitter:description": "Velozity Global is a software and AI company in Chennai building AI agents, custom software and automation for businesses in India, UAE and USA.",
+   "twitter:image": "https://www.velozityglobal.com/assets/brand/og-default.png"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": [
+    "Organization",
+    "ProfessionalService"
+   ],
+   "@id": "https://www.velozityglobal.com/#organization",
+   "name": "Velozity Global Solutions",
+   "legalName": "Velozity Global Solutions India Private Limited",
+   "url": "https://www.velozityglobal.com",
+   "logo": "https://www.velozityglobal.com/assets/brand/logo-dark.webp",
+   "image": "https://www.velozityglobal.com/assets/brand/logo-dark.webp",
+   "description": "Building Better Intelligence. AI products, intelligent automation, and connected software for the way your business works.",
+   "slogan": "Building Better Intelligence",
+   "foundingDate": "2019",
+   "address": [
+    {
+     "@type": "PostalAddress",
+     "streetAddress": "No.43, Padmanaba Nagar, Choolaimedu",
+     "addressLocality": "Chennai",
+     "addressRegion": "Tamil Nadu",
+     "postalCode": "600094",
+     "addressCountry": "IN"
+    },
+    {
+     "@type": "PostalAddress",
+     "streetAddress": "1205, Park Place Tower, Sheikh Zayed Road",
+     "addressLocality": "Dubai",
+     "addressCountry": "AE"
+    }
+   ],
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "13.0569",
+    "longitude": "80.2425"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+91-80720-64524",
+    "email": "contact@velozityglobal.com",
+    "contactType": "sales",
+    "availableLanguage": [
+     "English"
+    ]
+   },
+   "sameAs": [
+    "https://www.linkedin.com/company/velozityglobal/",
+    "https://clutch.co/profile/velozity-global-solutions-india",
+    "https://www.trustpilot.com/review/velozityglobal.com",
+    "https://www.crunchbase.com/organization/velozity-global-solutions",
+    "https://www.instagram.com/velozityglobalsolutions/"
+   ],
+   "areaServed": {
+    "@type": "GeoCircle",
+    "geoMidpoint": {
+     "@type": "GeoCoordinates",
+     "latitude": "13.0569",
+     "longitude": "80.2425"
+    },
+    "geoRadius": "20000 km"
+   },
+   "priceRange": "$$",
+   "numberOfEmployees": {
+    "@type": "QuantitativeValue",
+    "minValue": 10,
+    "maxValue": 50
+   },
+   "knowsAbout": [
+    "Artificial Intelligence",
+    "Machine Learning",
+    "Intelligent Automation",
+    "Cloud Computing",
+    "Data Engineering",
+    "Product Design"
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "WebPage",
+   "name": "Software & AI Company in Chennai | Velozity Global",
+   "description": "Velozity Global is a software and AI company in Chennai building AI agents, custom software and automation for businesses in India, UAE and USA.",
+   "url": "https://www.velozityglobal.com/",
+   "dateModified": "2026-09-22",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Velozity Global Solutions"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "WebSite",
+   "name": "Velozity Global Solutions",
+   "url": "https://www.velozityglobal.com",
+   "description": "Building Better Intelligence. AI products, intelligent automation, and connected software.",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Velozity Global Solutions"
+   },
+   "potentialAction": {
+    "@type": "SearchAction",
+    "target": {
+     "@type": "EntryPoint",
+     "urlTemplate": "https://www.velozityglobal.com/sitemap/?q={search_term_string}"
+    },
+    "query-input": "required name=search_term_string"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "ItemList",
+   "itemListElement": [
+    {
+     "@type": "SiteNavigationElement",
+     "name": "Hardware",
+     "url": "https://www.velozityglobal.com/hardware/",
+     "position": 1
+    },
+    {
+     "@type": "SiteNavigationElement",
+     "name": "Software",
+     "url": "https://www.velozityglobal.com/products/",
+     "position": 2
+    },
+    {
+     "@type": "SiteNavigationElement",
+     "name": "Services",
+     "url": "https://www.velozityglobal.com/services/",
+     "position": 3
+    },
+    {
+     "@type": "SiteNavigationElement",
+     "name": "Industries",
+     "url": "https://www.velozityglobal.com/industries/",
+     "position": 4
+    },
+    {
+     "@type": "SiteNavigationElement",
+     "name": "Solutions",
+     "url": "https://www.velozityglobal.com/solutions/",
+     "position": 5
+    },
+    {
+     "@type": "SiteNavigationElement",
+     "name": "Contact",
+     "url": "https://www.velozityglobal.com/contact/",
+     "position": 6
+    }
+   ]
+  }
+ ],
+ "html": ""
+}

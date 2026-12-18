@@ -1,0 +1,124 @@
+{
+ "route": "/locations/bangalore/",
+ "template": "page",
+ "meta": {
+  "title": "Software Company in Bangalore | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/locations/bangalore/",
+  "tags": {
+   "viewport": "width=device-width,initial-scale=1",
+   "description": "Velozity Global is a software company serving Bangalore. AI development, custom software, and automation for startups and enterprises in Bengaluru.",
+   "theme-color": "#faf9f5",
+   "og:title": "Software Company in Bangalore | Velozity Global",
+   "og:description": "Velozity Global serves Bangalore businesses with AI development, custom software, cloud solutions, and intelligent automation. Chennai-headquartered, serving India's tech capital.",
+   "og:type": "website",
+   "og:url": "https://www.velozityglobal.com/locations/bangalore/",
+   "robots": "index, follow",
+   "og:site_name": "Velozity Global Solutions",
+   "og:image": "https://www.velozityglobal.com/assets/brand/og-default.png",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Software Company in Bangalore | Velozity Global",
+   "twitter:description": "Velozity Global is a software company serving Bangalore. AI development, custom software, and automation for startups and enterprises in Bengaluru.",
+   "twitter:image": "https://www.velozityglobal.com/assets/brand/og-default.png"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Locations",
+     "item": "https://www.velozityglobal.com/locations/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "India",
+     "item": "https://www.velozityglobal.com/locations/india/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Bangalore"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Does Velozity Global have an office in Bangalore?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Velozity Global is headquartered in Chennai with our engineering team based there. We actively serve clients across Bangalore and are available for in-person meetings, workshops, and on-site consultation in Bengaluru."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What services does Velozity Global offer to Bangalore businesses?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We offer AI development (custom agents, chatbots, intelligent automation), custom software development, UI/UX design, cloud and DevOps, and managed AI operations to businesses across Bangalore."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can Velozity Global work with Bangalore startups?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. We've worked with multiple Bangalore-based startups on MVP development, AI product engineering, and scaling existing platforms. Our pricing is competitive and we understand the fast-paced startup environment."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How does Velozity Global collaborate with Bangalore clients?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We use a hybrid collaboration model. Our Chennai team works remotely with regular video standups, shared project boards, and sprint reviews. We also travel to Bangalore for kickoff meetings, design sprints, and quarterly reviews."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What industries does Velozity Global serve in Bangalore?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We serve Bangalore businesses in healthcare, fintech, SaaS, retail and e-commerce, real estate, and professional services with AI-powered solutions and custom software."
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "LocalBusiness",
+   "name": "Velozity Global Solutions",
+   "description": "AI development, custom software, and intelligent automation company with an office in Bengaluru, India.",
+   "url": "https://www.velozityglobal.com/locations/bangalore/",
+   "telephone": "+918072064524",
+   "email": "contact@velozityglobal.com",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "4th Floor, Gupta House, 736, 7th Cross Rd, 3rd Block, Koramangala",
+    "addressLocality": "Bengaluru",
+    "addressRegion": "Karnataka",
+    "postalCode": "560034",
+    "addressCountry": "IN"
+   },
+   "image": "https://www.velozityglobal.com/assets/brand/logo-dark.webp",
+   "priceRange": "$",
+   "sameAs": [
+    "https://www.velozityglobal.com/"
+   ]
+  }
+ ],
+ "html": "<section class=\"page-hero\" style=\"position:relative;overflow:hidden;padding-bottom:120px\"><div class=\"wrap\"><div class=\"breadcrumbs\"><a href=\"/\">Home</a><span>/</span><a href=\"/locations/\">Locations</a><span>/</span><a href=\"/locations/india/\">India</a><span>/</span><span aria-current=\"page\">Bangalore</span></div><span class=\"eyebrow\"><i></i>Velozity Global in Bangalore</span><h1>Software company in Bangalore.</h1><p>Velozity Global is a software company serving Bangalore businesses with AI development, custom software, and intelligent automation. Our Chennai-headquartered team works closely with Bengaluru's startup and enterprise ecosystem.</p><div class=\"actions\"><a data-track=\"location_cta_click\" class=\"btn\" href=\"/contact/\">Talk to our team<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a data-track=\"location_cta_click\" class=\"btn secondary\" href=\"/case-studies/\">See our work<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div><img src=\"/assets/locations/velozity-bangalore-background.webp\" alt=\"\" aria-hidden=\"true\" style=\"position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:1100px;height:auto;opacity:.22;pointer-events:none\" loading=\"eager\"></div></section>\n<section class=\"section wrap\"><div class=\"detail-intro\"><div><span class=\"eyebrow\"><i></i>Bengaluru</span><h2>Namaskara, Bengaluru.</h2><p>Our Chennai-based engineering team works closely with Bangalore businesses, bringing competitive rates and deep product development experience.</p><ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Chennai-headquartered team serving Bangalore's startup and enterprise ecosystem</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Experience with Bangalore's SaaS, fintech, and healthtech industries</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Competitive rates compared to Bangalore-based development shops</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Available for on-site workshops, design sprints, and quarterly reviews</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Products already used by businesses across Karnataka</span></li></ul></div><div class=\"visual\"><div class=\"grid two\" style=\"gap:16px\"><div class=\"card\" style=\"text-align:center;padding:28px 20px\"><span style=\"font-size:32px;font-weight:600;color:var(--ink);display:block\">SaaS</span><span style=\"font-size:13px;color:var(--muted)\">Startup hub</span></div><div class=\"card\" style=\"text-align:center;padding:28px 20px\"><span style=\"font-size:32px;font-weight:600;color:var(--ink);display:block\">Fintech</span><span style=\"font-size:13px;color:var(--muted)\">Enterprise sector</span></div><div class=\"card\" style=\"text-align:center;padding:28px 20px\"><span style=\"font-size:32px;font-weight:600;color:var(--ink);display:block\">2hr</span><span style=\"font-size:13px;color:var(--muted)\">Flight from Chennai</span></div><div class=\"card\" style=\"text-align:center;padding:28px 20px\"><span style=\"font-size:32px;font-weight:600;color:var(--ink);display:block\">50+</span><span style=\"font-size:13px;color:var(--muted)\">Team in Chennai</span></div></div></div></div></section>\n<section class=\"section cream-dark\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Our services</span><h2>What we deliver to Bangalore.</h2></div><div class=\"grid two\"><a class=\"card \" href=\"/services/ai-development/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l2.7 6.3L21 12l-6.3 2.7L12 21l-2.7-6.3L3 12l6.3-2.7L12 3z\"></path></svg></span><h3>AI Development</h3><p>Custom AI agents, chatbots, document processing, and intelligent automation built around your business logic and data.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: AI Development</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card \" href=\"/services/software-development/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 6l-6 6 6 6M16 6l6 6-6 6M14 3l-4 18\"></path></svg></span><h3>Custom Software</h3><p>End-to-end web, mobile, and enterprise application development. From MVPs to production platforms used by thousands.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Custom Software</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card \" href=\"/services/ui-ux-design/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 4h6v6H4zM14 14h6v6h-6zM7 10v7h7M14 7h6M17 4v6\"></path></svg></span><h3>UI/UX Design</h3><p>User research, interface design, prototyping, and design systems for web and mobile products that convert and retain users.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: UI/UX Design</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card \" href=\"/services/cloud-devops/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 6c0-4 16-4 16 0s-16 4-16 0zM4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0\"></path></svg></span><h3>Cloud &amp; DevOps</h3><p>Cloud architecture, migration, CI/CD pipelines, and infrastructure automation on AWS, Azure, and Google Cloud.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Cloud &amp; DevOps</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a></div></div></section>\n<section class=\"section wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Our products</span><h2>Products built and supported here.</h2></div><div class=\"grid two\"><a class=\"card \" href=\"/products/jewelcrm/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l2.7 6.3L21 12l-6.3 2.7L12 21l-2.7-6.3L3 12l6.3-2.7L12 3z\"></path></svg></span><h3>JewelCRM</h3><p>Purpose-built CRM for jewellery retailers and wholesalers. Customer management, inventory tracking, order processing, and automated follow-ups.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: JewelCRM</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card \" href=\"/products/quotationbox/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 6c0-4 16-4 16 0s-16 4-16 0zM4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0\"></path></svg></span><h3>QuotationBox</h3><p>BOQ and quotation management platform for construction. Generate accurate estimates, track revisions, and win more projects.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: QuotationBox</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card \" href=\"/products/ai-receptionist/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 5a3 3 0 0 1 6 0v7a3 3 0 0 1-6 0V5zM5 10v2a7 7 0 0 0 14 0v-2M12 19v3M8 22h8\"></path></svg></span><h3>AI Receptionist</h3><p>AI-powered virtual receptionist for businesses. Handles inbound calls, qualifies leads, books appointments, and integrates with your calendar and CRM.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: AI Receptionist</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card \" href=\"/products/sitetrack/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2 11l10-9 10 9M5 9v13h14V9M9 22v-8h6v8\"></path></svg></span><h3>SiteTrack</h3><p>Construction site management platform. Progress tracking, worker management, material monitoring, and field reporting in one mobile-first tool.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: SiteTrack</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a></div></section>\n<section class=\"section cream-dark\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Visit us</span><h2>Our Bangalore office.</h2></div><div class=\"grid two\"><div class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z\"></path><circle cx=\"12\" cy=\"10\" r=\"3\"></circle></svg></span><h3>Office address</h3><p><strong>Velozity Global Solutions</strong> <br>4th Floor, Gupta House <br>736, 7th Cross Rd, 3rd Block, Koramangala <br>Bengaluru, Karnataka 560034 <br>India</p></div><div class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.97.36 1.91.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.84.57 2.81.7a2 2 0 0 1 1.72 2.03z\"></path></svg></span><h3>Get in touch</h3><p><a href=\"tel:+918072064524\">+91 80720 64524</a><br><a href=\"mailto:contact@velozityglobal.com\">contact@velozityglobal.com</a></p></div></div></div></section>\n<section class=\"section wrap\"><div class=\"faq-category\"><h2>Common questions</h2><div class=\"faq-list\"><details><summary>Does Velozity Global have an office in Bangalore?<span>+</span></summary><p>Velozity Global is headquartered in Chennai with our engineering team based there. We actively serve clients across Bangalore and are available for in-person meetings, workshops, and on-site consultation in Bengaluru.</p></details><details><summary>What services does Velozity Global offer to Bangalore businesses?<span>+</span></summary><p>We offer AI development (custom agents, chatbots, intelligent automation), custom software development, UI/UX design, cloud and DevOps, and managed AI operations to businesses across Bangalore.</p></details><details><summary>Can Velozity Global work with Bangalore startups?<span>+</span></summary><p>Yes. We've worked with multiple Bangalore-based startups on MVP development, AI product engineering, and scaling existing platforms. Our pricing is competitive and we understand the fast-paced startup environment.</p></details><details><summary>How does Velozity Global collaborate with Bangalore clients?<span>+</span></summary><p>We use a hybrid collaboration model. Our Chennai team works remotely with regular video standups, shared project boards, and sprint reviews. We also travel to Bangalore for kickoff meetings, design sprints, and quarterly reviews.</p></details><details><summary>What industries does Velozity Global serve in Bangalore?<span>+</span></summary><p>We serve Bangalore businesses in healthcare, fintech, SaaS, retail and e-commerce, real estate, and professional services with AI-powered solutions and custom software.</p></details></div></div></section>\n<section class=\"section wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Bangalore expertise</span><h2>Explore our Bangalore services.</h2></div><div class=\"grid two\"><a class=\"card\" href=\"/software-development-bangalore/\"><h3>Software Development Company Bangalore</h3><span class=\"card-link\">Learn more<span class=\"sr-only\"> about Software Development Company Bangalore</span></span></a><a class=\"card\" href=\"/mobile-app-development-bangalore/\"><h3>Mobile App Development Company Bangalore</h3><span class=\"card-link\">Learn more<span class=\"sr-only\"> about Mobile App Development Company Bangalore</span></span></a><a class=\"card\" href=\"/website-development-bangalore/\"><h3>Website Development Company Bangalore</h3><span class=\"card-link\">Learn more<span class=\"sr-only\"> about Website Development Company Bangalore</span></span></a></div></section><section class=\"cta-section dark\"><div class=\"wrap cta-grid\"><div><span class=\"eyebrow\"><i></i>A conversation is a good place to start</span><h2>Let's build something <br><span>for Bangalore.</span></h2><p>Tell us what could work better.<br>We'll help you find the intelligent way forward.</p><div class=\"actions\"><a data-track=\"location_cta_click\" class=\"btn light\" href=\"/contact/\">Talk to our team<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a data-track=\"location_cta_click\" class=\"btn ghost\" href=\"/contact/\">Send a project brief<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></div></section>"
+}

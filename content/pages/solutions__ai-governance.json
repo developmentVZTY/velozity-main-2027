@@ -1,0 +1,87 @@
+{
+ "route": "/solutions/ai-governance/",
+ "template": "page",
+ "meta": {
+  "title": "AI Governance Framework & Controls | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/solutions/ai-governance/",
+  "tags": {
+   "viewport": "width=device-width,initial-scale=1",
+   "description": "An AI governance framework with controls built into the workflow, so AI-assisted decisions stay reviewable and business actions stay accountable.",
+   "robots": "index, follow",
+   "theme-color": "#faf9f5",
+   "og:title": "AI governance | Velozity Global",
+   "og:description": "An AI governance framework with controls built into the workflow, so AI-assisted decisions stay reviewable and business actions stay accountable.",
+   "og:type": "website",
+   "og:url": "https://www.velozityglobal.com/solutions/ai-governance/",
+   "og:site_name": "Velozity Global Solutions",
+   "og:image": "https://www.velozityglobal.com/assets/brand/og-default.png",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "AI governance | Velozity Global",
+   "twitter:description": "An AI governance framework with controls built into the workflow, so AI-assisted decisions stay reviewable and business actions stay accountable.",
+   "twitter:image": "https://www.velozityglobal.com/assets/brand/og-default.png"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "WebPage",
+   "name": "AI governance",
+   "description": "An AI governance framework with controls built into the workflow, so AI-assisted decisions stay reviewable and business actions stay accountable.",
+   "url": "https://www.velozityglobal.com/solutions/ai-governance/",
+   "dateModified": "2026-09-22",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Velozity Global Solutions"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "name": "AI governance",
+   "description": "An AI governance framework with controls built into the workflow, so AI-assisted decisions stay reviewable and business actions stay accountable.",
+   "provider": {
+    "@type": "Organization",
+    "name": "Velozity Global Solutions"
+   },
+   "url": "https://www.velozityglobal.com/solutions/ai-governance/"
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "AI solutions",
+     "item": "https://www.velozityglobal.com/solutions/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "AI governance"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Can this work with an existing agent?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. We can assess the current tool boundaries and add controls around actions, records, and human review."
+     }
+    }
+   ]
+  }
+ ],
+ "html": "<section class=\"page-hero\"><div class=\"wrap\"><div class=\"breadcrumbs\"><a href=\"/\">Home</a><span>/</span><a href=\"/solutions/\">AI solutions</a><span>/</span><span aria-current=\"page\">AI governance</span></div><span class=\"eyebrow\"><i></i>AI governance</span><h1>AI governance framework and controls. <br><span>Autonomy with a clear line of control.</span></h1><p>Make AI-assisted decisions reviewable and business actions accountable with controls embedded directly into the workflow.</p><div class=\"actions\"><a class=\"btn\" href=\"/contact/\">Talk to our team<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn secondary\" href=\"/use-cases/\">Explore use cases<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></section><p class=\"answer-summary wrap\">Make AI-assisted decisions reviewable and business actions accountable with controls embedded directly into the workflow.</p><p class=\"last-updated wrap\">Last updated: 2026-09-22</p><section class=\"section wrap detail-intro\"><div><span class=\"eyebrow\"><i></i>The opportunity</span><h2>Build around the work. <br><span>Not just the technology.</span></h2><p>Reviewing an answer after a tool has acted can be too late. Governance works best when access, evidence, and approval are checked at the action boundary.</p><ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Action policies</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Reviewer workspace</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Evidence records</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Intervention controls</span></li></ul></div><div class=\"visual-stage\"><div class=\"flow-preview\"><div class=\"preview-title\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 4h6v6H4zM14 14h6v6h-6zM7 10v7h7M14 7h6M17 4v6\"></path></svg><b>Invoice workflow</b><span class=\"badge\">Illustrative</span></div><div class=\"flow-nodes\"><div class=\"flow-node \"><span><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 6c0-4 16-4 16 0s-16 4-16 0zM4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0\"></path></svg></span>Receive document<small>Connected</small></div><i class=\"flow-connector\">↓</i><div class=\"flow-node \"><span><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l2.7 6.3L21 12l-6.3 2.7L12 21l-2.7-6.3L3 12l6.3-2.7L12 3z\"></path></svg></span>Extract &amp; validate<small>Connected</small></div><i class=\"flow-connector\">↓</i><div class=\"flow-node review\"><span><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l8 3v6c0 5-8 10-8 10S4 17 4 12V6l8-3zM8 12l3 3 5-6\"></path></svg></span>Human review<small>Approval gate</small></div><i class=\"flow-connector\">↓</i><div class=\"flow-node \"><span><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg></span>Update system<small>Connected</small></div></div><div class=\"preview-foot\"><span class=\"status-dot\"></span> Your tools. One connected process.</div></div></div></section><section class=\"section dark\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Designed for the complete workflow</span><h2>The capability is in the details.</h2></div><div class=\"grid two\"><article class=\"feature-card\"><span class=\"step-label\">01</span><h3>Policy checks</h3><p>Validate proposed actions against business rules and permitted tool operations.</p></article><article class=\"feature-card\"><span class=\"step-label\">02</span><h3>Review by exception</h3><p>Route conflicting evidence, missing context, and low-confidence outputs for human review.</p></article><article class=\"feature-card\"><span class=\"step-label\">03</span><h3>Evidence panels</h3><p>Show source records, validation results, and the action proposed for the reviewer.</p></article><article class=\"feature-card\"><span class=\"step-label\">04</span><h3>Stop and recover</h3><p>Provide interruption, correction, and recovery paths appropriate to the workflow.</p></article></div></div></section><section class=\"section wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>How it comes together</span><h2>A connected path from input to outcome.</h2></div><div class=\"pipeline\"><div><span>01</span><h3>Gather task evidence</h3></div><div><span>02</span><h3>Check policy and permission</h3></div><div><span>03</span><h3>Request review when needed</h3></div><div><span>04</span><h3>Act and record the outcome</h3></div></div></section><section class=\"section cream-dark\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Applied to your industry</span><h2>Built for the context that matters.</h2></div><div class=\"grid three\"><a class=\"card \" href=\"/industries/banking/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2 8l10-6 10 6H2zM4 11v7M9 11v7M15 11v7M20 11v7M2 22h20M2 19h20\"></path></svg></span><h3>Banking</h3><p>Give banking teams practical AI assistance within defined access and review boundaries.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Banking</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card \" href=\"/industries/healthcare/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 3h8v5h5v8h-5v5H8v-5H3V8h5V3z\"></path></svg></span><h3>Healthcare</h3><p>Make administrative work easier while preserving accountable clinical decisions.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Healthcare</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card \" href=\"/industries/fintech/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 3v18h18M7 15l4-5 4 3 6-8\"></path></svg></span><h3>Fintech</h3><p>Connect fast-moving customer experiences to controlled workflows behind the scenes.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Fintech</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a></div></div></section><section class=\"section wrap\"><div class=\"faq-grid\"><div><span class=\"eyebrow\"><i></i>Before we begin</span><h2>Useful details. <br><span>Clear expectations.</span></h2></div><div class=\"faq-list\"><details><summary>Can this work with an existing agent?<span>+</span></summary><p>Yes. We can assess the current tool boundaries and add controls around actions, records, and human review.</p></details><details><summary>What happens after deployment?<span>+</span></summary><p>We agree the operating model with you: managed support, internal handover, or a combination with clear responsibilities.</p></details></div></div></section><section class=\"cta-section dark\"><div class=\"wrap cta-grid\"><div><span class=\"eyebrow\"><i></i>A conversation is a good place to start</span><h2>Let’s build a useful <br><span>next step together.</span></h2><p>Tell us what could work better.<br>We'll help you find the intelligent way forward.</p><div class=\"actions\"><a class=\"btn light\" href=\"/contact/\">Talk to our team<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn ghost\" href=\"/inquiry/\">Send a project brief<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></div></section>"
+}

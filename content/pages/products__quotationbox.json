@@ -1,0 +1,171 @@
+{
+ "route": "/products/quotationbox/",
+ "template": "page",
+ "meta": {
+  "title": "BOQ & Quotation Software: QuotationBox | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/products/quotationbox/",
+  "tags": {
+   "viewport": "width=device-width,initial-scale=1",
+   "description": "Create, send and track quotations in minutes. Auto GST calculation, WhatsApp sharing, follow-up reminders and one-click convert to invoice. Try free.",
+   "theme-color": "#faf9f5",
+   "og:title": "Quotation Management Software India | QuotationBox by Velozity",
+   "og:description": "Create, send and track quotations in minutes. Auto GST calculation, WhatsApp sharing, follow-up reminders and one-click convert to invoice. Try free.",
+   "og:type": "website",
+   "og:url": "https://www.velozityglobal.com/products/quotationbox/",
+   "robots": "index, follow",
+   "og:site_name": "Velozity Global Solutions",
+   "og:image": "https://www.velozityglobal.com/assets/og/quotationbox.jpg",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Quotation Management Software India | QuotationBox by Velozity",
+   "twitter:description": "Create, send and track quotations in minutes. Auto GST calculation, WhatsApp sharing, follow-up reminders and one-click convert to invoice. Try free.",
+   "twitter:image": "https://www.velozityglobal.com/assets/og/quotationbox.jpg"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is quotation management software and who needs it?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Quotation management software helps businesses create, send, track and manage sales quotations professionally. Any business that sends quotes to customers — manufacturers, traders, service providers, contractors — needs it to close more deals faster."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can the software automatically calculate GST on quotations?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Automatic CGST, SGST and IGST calculation based on your and your customer's GST registration and location. HSN/SAC codes and tax breakdowns are included on every quotation."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How does quotation tracking improve sales conversion?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "By tracking which quotes are opened, pending or expired, and automatically reminding you to follow up. Most quotes are lost due to lack of follow-up, not pricing. Tracking fixes this systematically."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I convert quotations to invoices with one click?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. When a customer accepts a quote, convert it to a GST-compliant invoice with one click. All line items, taxes and customer details carry over automatically. No retyping."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does the software support sending quotations via WhatsApp?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Share professional PDF quotations directly on WhatsApp. Since most Indian business communication happens on WhatsApp, this dramatically speeds up the quote-to-response cycle."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I create different templates for different products?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Create multiple quotation templates with different layouts, terms and branding. Select the appropriate template when creating a new quote."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How does the software track quotation revisions?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Every revision is saved as a version with full change history. You can compare versions, see what changed, and revert if needed. No more file-naming chaos."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the cost of quotation management software in India?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Affordable monthly plans with no per-quote charges. Pricing based on number of users. Contact us for a plan that fits your team size."
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "Organization",
+     "@id": "https://www.velozityglobal.com/#organization",
+     "name": "Velozity Global Solutions",
+     "legalName": "Velozity Global Solutions India Private Limited",
+     "url": "https://www.velozityglobal.com",
+     "logo": "https://www.velozityglobal.com/assets/brand/logo-dark.webp",
+     "foundingDate": "2019",
+     "email": "contact@velozityglobal.com",
+     "telephone": "+91-80720-64524",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "No.43, Padmanaba Nagar, Choolaimedu",
+      "addressLocality": "Chennai",
+      "addressRegion": "Tamil Nadu",
+      "postalCode": "600094",
+      "addressCountry": "IN"
+     },
+     "sameAs": [
+      "https://www.linkedin.com/company/velozityglobal/",
+      "https://clutch.co/profile/velozity-global-solutions-india",
+      "https://www.trustpilot.com/review/velozityglobal.com",
+      "https://www.crunchbase.com/organization/velozity-global-solutions",
+      "https://www.instagram.com/velozityglobalsolutions/"
+     ]
+    },
+    {
+     "@type": [
+      "Product",
+      "SoftwareApplication"
+     ],
+     "@id": "https://www.velozityglobal.com/products/quotationbox/#product",
+     "name": "BOQ & Quotation Software: QuotationBox",
+     "description": "Create, send and track quotations in minutes. Auto GST calculation, WhatsApp sharing, follow-up reminders and one-click convert to invoice. Try free.",
+     "url": "https://www.velozityglobal.com/products/quotationbox/",
+     "image": "https://www.velozityglobal.com/products/quotationbox/quotationbox-dashboard-hero.webp",
+     "brand": {
+      "@id": "https://www.velozityglobal.com/#organization"
+     },
+     "manufacturer": {
+      "@id": "https://www.velozityglobal.com/#organization"
+     },
+     "category": "Business Software",
+     "applicationCategory": "BusinessApplication",
+     "operatingSystem": "Web"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Products",
+     "item": "https://www.velozityglobal.com/products/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "BOQ & Quotation Software: QuotationBox"
+    }
+   ]
+  }
+ ],
+ "html": "<section class=\"page-hero\"><div class=\"wrap\"><div class=\"breadcrumbs\"><a href=\"/\">Home</a><span>/</span><a href=\"/products/\">Products</a><span>/</span><span aria-current=\"page\">QuotationBox</span></div><span class=\"eyebrow\"><i></i>QuotationBox</span><h1>Send quotes in 2 minutes. <br><span>Close deals, not spreadsheets.</span></h1><p>Quotation management software that replaces your Excel quotes with professional, trackable proposals. GST-compliant, shareable on WhatsApp, with follow-up reminders so no deal dies from neglect.</p><div class=\"actions\"><a class=\"btn\" href=\"/contact/\">Book a demo<svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn secondary\" href=\"https://wa.me/918072064524?text=Hi%2C%20I%27d%20like%20to%20know%20more%20about%20QuotationBox\" target=\"_blank\" rel=\"noopener\">WhatsApp us<svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></section><div style=\"text-align:center;padding:0 20px 40px;background:var(--ink)\"><img src=\"/products/quotationbox/quotationbox-dashboard-hero.webp\" alt=\"QuotationBox dashboard showing AI-powered overview and analytics\" width=\"900\" height=\"560\" style=\"width:100%;max-width:1100px;height:auto;border-radius:12px;box-shadow:0 12px 40px rgba(0,0,0,.25);margin:0 auto;display:block\"></div><section class=\"section wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>The problem</span><h2>Sound familiar?</h2></div><div class=\"grid three\"><article class=\"card\"><h3>\"Creating a quotation takes 30 minutes in Excel. With wrong GST half the time.\"</h3><p>Copy-paste from old quotes, manually calculate GST, format the layout, convert to PDF, attach to email. Your sales team spends more time making quotes than selling.</p></article><article class=\"card\"><h3>\"I sent 50 quotes last month. I have no idea which ones are still alive.\"</h3><p>Quotes sent by email disappear into inboxes. Nobody follows up systematically. You don't know if the customer opened it, is comparing prices, or already bought from someone else.</p></article><article class=\"card\"><h3>\"Customer asked for revision 4. I can't find revision 2.\"</h3><p>Each revision is a new Excel file with a slightly different name. Version control is nonexistent. When the customer asks about a specific version, your team scrambles through folders.</p></article></div></section><section class=\"section cream-dark\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>How it works</span><h2>Up and running in days, <br><span>not months.</span></h2></div><div class=\"pipeline\"><div><span>Step 1</span><h3>Create quotes from templates — select products, quantities, rates. GST calculated automatically.</h3></div><div><span>Step 2</span><h3>Send via WhatsApp or email — professional PDF quotation shared in one click.</h3></div><div><span>Step 3</span><h3>Track and follow up — see when quotes are opened. Automated follow-up reminders.</h3></div><div><span>Step 4</span><h3>Convert to invoice — accepted quotes become GST invoices with one click. No retyping.</h3></div></div></div></section><section class=\"section wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Features</span><h2>Everything you need. <br><span>Nothing you don't.</span></h2></div><div class=\"grid two\"><article class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l2.7 6.3L21 12l-6.3 2.7L12 21l-2.7-6.3L3 12l6.3-2.7L12 3z\"></path></svg></span><h3>Quick quote creation</h3><p>Select from your product catalogue, add quantities and rates. Professional PDF quotation generated in under 2 minutes. Customisable templates with your branding.</p></article><article class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l8 3v6c0 5-8 10-8 10S4 17 4 12V6l8-3zM8 12l3 3 5-6\"></path></svg></span><h3>Automatic GST calculation</h3><p>CGST, SGST, IGST calculated automatically based on customer location. HSN codes, SAC codes and tax breakdowns included.</p></article><article class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M10 18a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM16 16l6 6\"></path></svg></span><h3>Quote tracking and analytics</h3><p>Track quote status: sent, opened, pending, accepted, rejected. See your win rate, average deal size and time-to-close by customer and product.</p></article><article class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2 12h5l3-8 4 16 3-8h5\"></path></svg></span><h3>Automated follow-up reminders</h3><p>Set follow-up schedules for pending quotes. The system reminds you when it's time to follow up. Most deals die from lack of follow-up, not lack of interest.</p></article><article class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 4h6v6H4zM14 14h6v6h-6zM7 10v7h7M14 7h6M17 4v6\"></path></svg></span><h3>Revision management</h3><p>Create revisions without losing previous versions. Full history of every quote revision with changes highlighted. No more file-naming confusion.</p></article><article class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 6l-6 6 6 6M16 6l6 6-6 6M14 3l-4 18\"></path></svg></span><h3>One-click invoice conversion</h3><p>When a customer accepts, convert the quotation to a GST-compliant invoice with one click. No retyping, no errors.</p></article><article class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 5a3 3 0 0 1 6 0v7a3 3 0 0 1-6 0V5zM5 10v2a7 7 0 0 0 14 0v-2M12 19v3M8 22h8\"></path></svg></span><h3>WhatsApp and email sharing</h3><p>Share quotations directly on WhatsApp or email. Most Indian business happens on WhatsApp — meet your customers where they are.</p></article><article class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 3v18h18M7 15l4-5 4 3 6-8\"></path></svg></span><h3>Product catalogue management</h3><p>Maintain a master catalogue with product descriptions, images, HSN codes and standard rates. Pull items into quotes from the catalogue.</p></article></div></section><section class=\"section cream-dark\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Integrations</span><h2>Works with what you already use.</h2></div><div class=\"grid three\"><article class=\"card\"><h3>WhatsApp Business</h3><p>Share quotation PDFs directly on WhatsApp to customers and receive responses.</p></article><article class=\"card\"><h3>Tally</h3><p>Sync accepted quotations and invoices with Tally for accounting and GST returns.</p></article><article class=\"card\"><h3>Email</h3><p>Send quotes via email with tracking to know when they're opened.</p></article><article class=\"card\"><h3>Excel and Google Sheets</h3><p>Import product catalogues from Excel. Export quotation data for custom reporting.</p></article><article class=\"card\"><h3>Payment gateways</h3><p>Add payment links to invoices for instant UPI or card payment collection.</p></article><article class=\"card\"><h3>CRM systems</h3><p>Sync quote data with Zoho CRM, HubSpot or your custom CRM.</p></article></div></div></section><section class=\"section dark\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Pricing</span><h2>Custom pricing for every team.</h2><p>Affordable plans for teams of all sizes. Includes templates, product catalogue setup, team training and ongoing support. No per-quote charges.</p></div><div class=\"actions\" style=\"justify-content:center\"><a class=\"btn light\" href=\"/contact/\">Get a quote<svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn ghost\" href=\"https://wa.me/918072064524?text=Hi%2C%20I%27d%20like%20pricing%20for%20QuotationBox\" target=\"_blank\" rel=\"noopener\">WhatsApp for pricing<svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></section><section class=\"section wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Deployment &amp; security</span><h2>Built for Indian enterprises.</h2></div><div class=\"grid three\"><article class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 18a5 5 0 0 1-1-10 7 7 0 0 1 13-1 5.5 5.5 0 0 1 0 11H6z\"></path></svg></span><h3>Cloud-based</h3><p>Access from any device — desktop, laptop, tablet or phone. Create and send quotes from anywhere.</p></article><article class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l8 3v6c0 5-8 10-8 10S4 17 4 12V6l8-3zM8 12l3 3 5-6\"></path></svg></span><h3>Quote data security</h3><p>All quotation and customer data encrypted. Role-based access for sales teams. Complete audit trail.</p></article><article class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 3h18v7H3zM3 14h18v7H3zM7 6h1M7 17h1\"></path></svg></span><h3>Works offline too</h3><p>Create quotes offline on mobile. They sync and send when you're back online.</p></article></div></section><section class=\"section wrap\"><div class=\"faq-grid\"><div><span class=\"eyebrow\"><i></i>Questions</span><h2>Common questions <br><span>about QuotationBox.</span></h2></div><div class=\"faq-list\"><details><summary>What is quotation management software and who needs it?<span>+</span></summary><p>Quotation management software helps businesses create, send, track and manage sales quotations professionally. Any business that sends quotes to customers — manufacturers, traders, service providers, contractors — needs it to close more deals faster.</p></details><details><summary>Can the software automatically calculate GST on quotations?<span>+</span></summary><p>Yes. Automatic CGST, SGST and IGST calculation based on your and your customer's GST registration and location. HSN/SAC codes and tax breakdowns are included on every quotation.</p></details><details><summary>How does quotation tracking improve sales conversion?<span>+</span></summary><p>By tracking which quotes are opened, pending or expired, and automatically reminding you to follow up. Most quotes are lost due to lack of follow-up, not pricing. Tracking fixes this systematically.</p></details><details><summary>Can I convert quotations to invoices with one click?<span>+</span></summary><p>Yes. When a customer accepts a quote, convert it to a GST-compliant invoice with one click. All line items, taxes and customer details carry over automatically. No retyping.</p></details><details><summary>Does the software support sending quotations via WhatsApp?<span>+</span></summary><p>Yes. Share professional PDF quotations directly on WhatsApp. Since most Indian business communication happens on WhatsApp, this dramatically speeds up the quote-to-response cycle.</p></details><details><summary>Can I create different templates for different products?<span>+</span></summary><p>Yes. Create multiple quotation templates with different layouts, terms and branding. Select the appropriate template when creating a new quote.</p></details><details><summary>How does the software track quotation revisions?<span>+</span></summary><p>Every revision is saved as a version with full change history. You can compare versions, see what changed, and revert if needed. No more file-naming chaos.</p></details><details><summary>What is the cost of quotation management software in India?<span>+</span></summary><p>Affordable monthly plans with no per-quote charges. Pricing based on number of users. Contact us for a plan that fits your team size.</p></details></div></div></section><section class=\"section wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Related guide</span><h2>Explore more.</h2></div><div class=\"grid two\"><a class=\"card\" href=\"/boq-software-india/\"><h3>BOQ Software India</h3><p>AI-powered bill of quantities in CPWD and IS 1200 formats.</p><span class=\"card-link\">Read more<span class=\"sr-only\"> about BOQ Software India</span></span></a></div></section><section class=\"cta-section dark\"><div class=\"wrap cta-grid\"><div><span class=\"eyebrow\"><i></i>A conversation is a good place to start</span><h2>See QuotationBox in action. <br><span>Book a demo.</span></h2><p>Tell us what could work better.<br>We'll show you exactly how it fits your workflow.</p><div class=\"actions\"><a class=\"btn light\" href=\"/contact/\">Book a demo<svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn ghost\" href=\"/inquiry/\">Send a project brief<svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></div></section>"
+}

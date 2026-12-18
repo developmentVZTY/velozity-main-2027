@@ -1,0 +1,61 @@
+{
+ "route": "/case-studies/jewelcrm-retail-chain/",
+ "template": "page",
+ "meta": {
+  "title": "JewelCRM Case Study: 40% More Repeat Sales | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/case-studies/jewelcrm-retail-chain/",
+  "tags": {
+   "viewport": "width=device-width,initial-scale=1",
+   "description": "JewelCRM case study: how a multi-store jewellery retailer automated customer follow-ups, tracked purchase history and grew repeat sales 40% in 6 months.",
+   "theme-color": "#faf9f5",
+   "og:title": "JewelCRM Case Study: 40% More Repeat Sales | Velozity Global",
+   "og:description": "JewelCRM case study: how a multi-store jewellery retailer automated customer follow-ups, tracked purchase history and grew repeat sales 40% in 6 months.",
+   "og:type": "website",
+   "og:url": "https://www.velozityglobal.com/case-studies/jewelcrm-retail-chain/",
+   "robots": "index, follow",
+   "og:site_name": "Velozity Global Solutions",
+   "og:image": "https://www.velozityglobal.com/assets/brand/og-default.png",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "JewelCRM Case Study: 40% More Repeat Sales | Velozity Global",
+   "twitter:description": "JewelCRM case study: how a multi-store jewellery retailer automated customer follow-ups, tracked purchase history and grew repeat sales 40% in 6 months.",
+   "twitter:image": "https://www.velozityglobal.com/assets/brand/og-default.png"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "WebPage",
+   "name": "JewelCRM Case Study - 40% More Repeat Sales",
+   "description": "JewelCRM case study: how a multi-store jewellery retailer automated customer follow-ups, tracked purchase history and grew repeat sales 40% in 6 months.",
+   "url": "https://www.velozityglobal.com/case-studies/jewelcrm-retail-chain/",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Velozity Global"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Case Studies",
+     "item": "https://www.velozityglobal.com/case-studies/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "JewelCRM Case Study: 40% More Repeat Sales"
+    }
+   ]
+  }
+ ],
+ "html": "<section class=\"page-hero\"><div class=\"wrap\"><div class=\"breadcrumbs\"><a href=\"/\">Home</a><span>/</span><a href=\"/case-studies/\">Case Studies</a><span>/</span><span aria-current=\"page\">How a jewellery retail chain increased r...</span></div><span class=\"eyebrow\"><i></i>Retail - Jewellery · India</span><h1>How a jewellery retail chain increased repeat sales by 40% with JewelCRM</h1><p>A multi-store jewellery retail chain was losing repeat customers because follow-ups were manual, inconsistent, and relied on individual salespeople remembering customer preferences. Pu...</p></div></section>\n<section class=\"section wrap article-layout\"><aside><span class=\"small-label\">IN THIS CASE STUDY</span><a href=\"#challenge\">The Challenge</a><a href=\"#solution\">The Solution</a><a href=\"#results\">Results</a><a href=\"#tech\">Technology</a><hr><span class=\"small-label\">INDUSTRY</span><span>Retail - Jewellery</span><span class=\"small-label\">LOCATION</span><span>India</span><span class=\"small-label\">DURATION</span><span>8 weeks</span></aside><article class=\"prose\">\n<h2 id=\"challenge\">The Challenge</h2><p>A multi-store jewellery retail chain was losing repeat customers because follow-ups were manual, inconsistent, and relied on individual salespeople remembering customer preferences. Purchase history was scattered across paper registers and Excel files.</p>\n<h2 id=\"solution\">The Solution</h2><p>We deployed JewelCRM across all stores with centralized customer profiles, automated follow-up sequences for birthdays, anniversaries, and festivals, and a WhatsApp integration for sending personalized catalogs. Staff training was completed in 2 weeks.</p>\n<h2 id=\"results\">Results</h2><div class=\"results-grid\"><div class=\"result-card\"><strong>40%</strong><span>increase in repeat purchases within 6 months</span></div><div class=\"result-card\"><strong>3x</strong><span>more customer touchpoints per month</span></div><div class=\"result-card\"><strong>60%</strong><span>reduction in manual follow-up effort</span></div><div class=\"result-card\"><strong>2 weeks</strong><span>from deployment to full adoption</span></div></div>\n\n<h2 id=\"tech\">Technology Used</h2><div class=\"tech-tags\"><span class=\"tech-tag\">JewelCRM</span><span class=\"tech-tag\">WhatsApp Business API</span><span class=\"tech-tag\">Node.js</span><span class=\"tech-tag\">React</span><span class=\"tech-tag\">PostgreSQL</span></div>\n<div class=\"related-links\"><h3>Related Product</h3><a class=\"text-link\" href=\"/products/jewelcrm/\">JewelCRM<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div>\n</article></section>\n<section class=\"section cream-dark\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>More case studies</span><h2>Explore other projects.</h2></div><div class=\"grid three\"><a class=\"resource-card\" href=\"/case-studies/kmf-nandini/\"><div class=\"resource-art\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 3v18h18M7 15l4-5 4 3 6-8\"></path></svg><span>Government &amp; Co-operatives</span><div class=\"art-line\"></div></div><div class=\"resource-content\"><span class=\"small-label\">Government &amp; Co-operatives · Karnataka, India</span><h3>We build and run the digital platform behind KMF Nandini</h3><p>Bilingual website, Strapi CMS, and KMF-MIS platform for Karnataka's largest dairy co-operative with 16 milk unions and ...</p><span class=\"card-link\">Read case study <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></div></a><a class=\"resource-card\" href=\"/case-studies/ai-receptionist-healthcare/\"><div class=\"resource-art\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 3v18h18M7 15l4-5 4 3 6-8\"></path></svg><span>Healthcare</span><div class=\"art-line\"></div></div><div class=\"resource-content\"><span class=\"small-label\">Healthcare · UAE</span><h3>How a multi-specialty clinic reduced missed appointments by 55% with AI Receptionist</h3><p>A multi-specialty clinic in the UAE was losing patients due to unanswered calls during peak hours and after busin...</p><span class=\"card-link\">Read case study <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></div></a><a class=\"resource-card\" href=\"/case-studies/construction-project-automation/\"><div class=\"resource-art\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 3v18h18M7 15l4-5 4 3 6-8\"></path></svg><span>Construction</span><div class=\"art-line\"></div></div><div class=\"resource-content\"><span class=\"small-label\">Construction · India</span><h3>How a construction firm cut estimation time by 70% with QuotationBox and SiteTrack</h3><p>A mid-sized construction company managing multiple active sites was spending 2-3 days preparing each Bill of Qua...</p><span class=\"card-link\">Read case study <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></div></a></div></div></section>\n<section class=\"cta-section dark\"><div class=\"wrap cta-grid\"><div><span class=\"eyebrow\"><i></i>A conversation is a good place to start</span><h2>Your next big idea. <br><span>Let’s make it work.</span></h2><p>Tell us what could work better.<br>We’ll help you find the intelligent way forward.</p><div class=\"actions\"><a data-track=\"case_study_cta_click\" class=\"btn light\" href=\"/contact/\">Talk to our team<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a data-track=\"case_study_cta_click\" class=\"btn ghost\" href=\"/contact/\">Send a project brief<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></div></section>"
+}

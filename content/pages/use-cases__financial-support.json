@@ -1,0 +1,62 @@
+{
+ "route": "/use-cases/financial-support/",
+ "template": "page",
+ "meta": {
+  "title": "AI Customer Support for Financial Services | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/use-cases/financial-support/",
+  "tags": {
+   "viewport": "width=device-width,initial-scale=1",
+   "description": "AI customer support for financial services: an agent-assist experience that gives support teams approved knowledge and permitted customer context.",
+   "robots": "index, follow",
+   "theme-color": "#faf9f5",
+   "og:title": "Give support teams the context to help | Velozity Global",
+   "og:description": "AI customer support for financial services: an agent-assist experience that gives support teams approved knowledge and permitted customer context.",
+   "og:type": "website",
+   "og:url": "https://www.velozityglobal.com/use-cases/financial-support/",
+   "og:site_name": "Velozity Global Solutions",
+   "og:image": "https://www.velozityglobal.com/assets/brand/og-default.png",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Give support teams the context to help | Velozity Global",
+   "twitter:description": "AI customer support for financial services: an agent-assist experience that gives support teams approved knowledge and permitted customer context.",
+   "twitter:image": "https://www.velozityglobal.com/assets/brand/og-default.png"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "WebPage",
+   "name": "Give support teams the context to help",
+   "description": "AI customer support for financial services: an agent-assist experience that gives support teams approved knowledge and permitted customer context.",
+   "url": "https://www.velozityglobal.com/use-cases/financial-support/",
+   "dateModified": "2026-09-22",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Velozity Global Solutions"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Use cases",
+     "item": "https://www.velozityglobal.com/use-cases/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "AI Customer Support for Financial Services"
+    }
+   ]
+  }
+ ],
+ "html": "<section class=\"page-hero\"><div class=\"wrap\"><div class=\"breadcrumbs\"><a href=\"/\">Home</a><span>/</span><a href=\"/use-cases/\">Use cases</a><span>/</span><span aria-current=\"page\">Customer service</span></div><span class=\"eyebrow\"><i></i>Solution blueprint · Customer service</span><h1>AI customer support for financial services. <br><span>Give support teams the context to help</span></h1><p>Bring approved knowledge and permitted customer context into an agent-assistance experience.</p><div class=\"actions\"><a class=\"btn\" href=\"/contact/\">Talk to our team<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn secondary\" href=\"/use-cases/\">Explore use cases<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></section><div class=\"uc-hero-img wrap\"><img src=\"/assets/use-cases/financial-support.webp\" alt=\"Give support teams the context to help\" width=\"1568\" height=\"784\"></div><section class=\"section wrap article-layout\"><aside><span class=\"small-label\">IN THIS BLUEPRINT</span><a href=\"#challenge\">The challenge</a><a href=\"#approach\">The approach</a><a href=\"#workflow\">Workflow design</a><a href=\"#measure\">What to measure</a><hr><span class=\"small-label\">INDUSTRY</span><a href=\"/industries/fintech/\">Fintech ↗</a></aside><article class=\"prose\"><p class=\"disclosure\">Illustrative solution blueprint. This describes a possible approach, not a completed client engagement or a promise of results.</p><h2 id=\"challenge\">The challenge</h2><p>Support staff search multiple systems to understand a customer question and the applicable procedure.</p><p>The useful starting point is to understand the inputs, the current handoffs, and the exceptions that require someone to make a judgment. Those boundaries shape both the application and its operating process.</p><h2 id=\"approach\">The approach</h2><p>Bring approved knowledge and permitted customer context into an agent-assistance experience.</p><p>The design connects approved sources and business tools through a defined workflow. Each step keeps the information needed for the next one. Actions that need authorization stay behind explicit review gates.</p><h2 id=\"workflow\">A possible workflow</h2><ol><li>Identify the service intent</li><li>Retrieve the relevant guidance</li><li>Present source-linked assistance</li><li>Record the next action</li></ol><div class=\"article-visual\"><div class=\"knowledge-preview\"><div class=\"preview-title\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M10 18a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM16 16l6 6\"></path></svg><b>Company knowledge</b><span class=\"badge\">Illustrative</span></div><div class=\"knowledge-query\">What do we need to onboard a vendor? <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></div><div class=\"answer\"><span class=\"green-symbol\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l2.7 6.3L21 12l-6.3 2.7L12 21l-2.7-6.3L3 12l6.3-2.7L12 3z\"></path></svg></span><div><h4>Start with the approved checklist.</h4><p>Collect the company documents, complete the internal review, and request procurement approval.</p><div class=\"source-pills\"><span>↗ Vendor policy</span><span>↗ Onboarding guide</span></div></div></div><div class=\"preview-foot\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l8 3v6c0 5-8 10-8 10S4 17 4 12V6l8-3zM8 12l3 3 5-6\"></path></svg> Answers grounded in your approved sources</div></div></div><h2 id=\"measure\">What to measure</h2><p>Agree the baseline and acceptance criteria before a rollout. Useful measures for this workflow could include:</p><ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Answer support from sources</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Time spent searching</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Escalation quality</span></li></ul><p>Evaluate the complete process, including corrections and human review. The result of the first rollout should tell your team where to expand, where to refine, and where to keep the existing approach.</p><h2>Build the right foundation</h2><p>Data access, integration availability, and the quality of incoming information influence the scope. We work through those requirements with your operational and technical owners before defining the first release.</p><div class=\"related-links\"><a class=\"text-link\" href=\"/services/custom-ai-development/\">Custom AI development<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"text-link\" href=\"/solutions/enterprise-knowledge/\">Enterprise knowledge AI<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></article></section><section class=\"section cream-dark\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>More possibilities</span><h2>Explore another workflow.</h2></div><div class=\"grid three\"><a class=\"resource-card\" href=\"/use-cases/invoice-processing/\"><div class=\"resource-art\"><img src=\"/assets/use-cases/invoice-processing.webp\" alt=\"From incoming invoice to review-ready record\" loading=\"lazy\"><span>Solution blueprint</span></div><div class=\"resource-content\"><span class=\"small-label\">Finance operations</span><h3>From incoming invoice to review-ready record</h3><p>Extract the useful fields, match the document to the relevant record, and present discrepancies in a focused review queue.</p><span class=\"card-link\">Explore the workflow <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></div></a><a class=\"resource-card\" href=\"/use-cases/service-desk/\"><div class=\"resource-art\"><img src=\"/assets/use-cases/service-desk.webp\" alt=\"A clearer route for every service request\" loading=\"lazy\"><span>Solution blueprint</span></div><div class=\"resource-content\"><span class=\"small-label\">Internal operations</span><h3>A clearer route for every service request</h3><p>Classify requests, retrieve approved knowledge, and create structured service records with clear ownership.</p><span class=\"card-link\">Explore the workflow <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></div></a><a class=\"resource-card\" href=\"/use-cases/freight-reconciliation/\"><div class=\"resource-art\"><img src=\"/assets/use-cases/freight-reconciliation.webp\" alt=\"Make freight discrepancies easier to resolve\" loading=\"lazy\"><span>Solution blueprint</span></div><div class=\"resource-content\"><span class=\"small-label\">Logistics</span><h3>Make freight discrepancies easier to resolve</h3><p>Bring the records together, compare the agreed fields, and surface only the differences that need attention.</p><span class=\"card-link\">Explore the workflow <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></div></a></div></div></section><section class=\"cta-section dark\"><div class=\"wrap cta-grid\"><div><span class=\"eyebrow\"><i></i>A conversation is a good place to start</span><h2>Your next big idea. <br><span>Let’s make it work.</span></h2><p>Tell us what could work better.<br>We'll help you find the intelligent way forward.</p><div class=\"actions\"><a class=\"btn light\" href=\"/contact/\">Talk to our team<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn ghost\" href=\"/inquiry/\">Send a project brief<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></div></section>"
+}

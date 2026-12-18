@@ -1,0 +1,62 @@
+{
+ "route": "/technology/openai/",
+ "template": "page",
+ "meta": {
+  "title": "OpenAI Development Services | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/technology/openai/",
+  "tags": {
+   "viewport": "width=device-width,initial-scale=1",
+   "description": "OpenAI development services: applications, assistants and workflows built on OpenAI models, with the product experience and engineering around them.",
+   "robots": "index, follow",
+   "theme-color": "#faf9f5",
+   "og:title": "OpenAI engineering | Velozity Global",
+   "og:description": "OpenAI development services: applications, assistants and workflows built on OpenAI models, with the product experience and engineering around them.",
+   "og:type": "website",
+   "og:url": "https://www.velozityglobal.com/technology/openai/",
+   "og:site_name": "Velozity Global Solutions",
+   "og:image": "https://www.velozityglobal.com/assets/brand/og-default.png",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "OpenAI engineering | Velozity Global",
+   "twitter:description": "OpenAI development services: applications, assistants and workflows built on OpenAI models, with the product experience and engineering around them.",
+   "twitter:image": "https://www.velozityglobal.com/assets/brand/og-default.png"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "WebPage",
+   "name": "OpenAI engineering",
+   "description": "OpenAI development services: applications, assistants and workflows built on OpenAI models, with the product experience and engineering around them.",
+   "url": "https://www.velozityglobal.com/technology/openai/",
+   "dateModified": "2026-09-22",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Velozity Global Solutions"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Technology",
+     "item": "https://www.velozityglobal.com/technology/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "OpenAI Development Services"
+    }
+   ]
+  }
+ ],
+ "html": "<section class=\"page-hero\"><div class=\"wrap\"><div class=\"breadcrumbs\"><a href=\"/\">Home</a><span>/</span><a href=\"/technology/\">Technology</a><span>/</span><span aria-current=\"page\">OpenAI</span></div><span class=\"eyebrow\"><i></i>Building with OpenAI</span><h1>OpenAI development services. <br><span>From a model capability to a working product.</span></h1><p>Design OpenAI-based applications, assistants, and workflows with the product experience and engineering around them.</p><div class=\"actions\"><a class=\"btn\" href=\"/contact/\">Talk to our team<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn secondary\" href=\"/use-cases/\">Explore use cases<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></section><section class=\"section wrap section-topless\"><p class=\"fit-note\">These pages describe technology capabilities, not vendor partnership status or certifications.</p><div class=\"grid three\"><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l2.7 6.3L21 12l-6.3 2.7L12 21l-2.7-6.3L3 12l6.3-2.7L12 3z\"></path></svg></span><h3>Product integration</h3><p>Bring AI into an existing application or a focused new product experience.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l2.7 6.3L21 12l-6.3 2.7L12 21l-2.7-6.3L3 12l6.3-2.7L12 3z\"></path></svg></span><h3>Connected workflows</h3><p>Combine approved knowledge and business tools around a defined task.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l2.7 6.3L21 12l-6.3 2.7L12 21l-2.7-6.3L3 12l6.3-2.7L12 3z\"></path></svg></span><h3>Production ownership</h3><p>Establish access controls, evaluations, and a maintainable operating process.</p></article></div></section><section class=\"section dark\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>The surrounding engineering</span><h2>Bring the complete workflow together.</h2></div><div class=\"grid three\"><a class=\"card \" href=\"/services/custom-ai-development/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l2.7 6.3L21 12l-6.3 2.7L12 21l-2.7-6.3L3 12l6.3-2.7L12 3z\"></path></svg></span><h3>Custom AI development</h3><p>Intelligence designed around your product.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Custom AI development</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card \" href=\"/services/product-engineering/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 6l-6 6 6 6M16 6l6 6-6 6M14 3l-4 18\"></path></svg></span><h3>Product design &amp; engineering</h3><p>Good software is still the foundation.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Product design &amp; engineering</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card \" href=\"/services/managed-ai-operations/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2 12h5l3-8 4 16 3-8h5\"></path></svg></span><h3>Managed AI &amp; ML operations</h3><p>Keep the system useful after launch.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Managed AI &amp; ML operations</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a></div></div></section><section class=\"cta-section dark\"><div class=\"wrap cta-grid\"><div><span class=\"eyebrow\"><i></i>A conversation is a good place to start</span><h2>Your next big idea. <br><span>Let’s make it work.</span></h2><p>Tell us what could work better.<br>We'll help you find the intelligent way forward.</p><div class=\"actions\"><a class=\"btn light\" href=\"/contact/\">Talk to our team<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn ghost\" href=\"/inquiry/\">Send a project brief<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></div></section>"
+}

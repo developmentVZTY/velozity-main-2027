@@ -1,0 +1,72 @@
+{
+ "route": "/insights/ai-cctv-making-cameras-intelligent/",
+ "template": "page",
+ "meta": {
+  "title": "AI CCTV: Make Existing Cameras Intelligent | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/insights/ai-cctv-making-cameras-intelligent/",
+  "tags": {
+   "viewport": "width=device-width,initial-scale=1",
+   "description": "Add AI video analytics to your existing CCTV cameras without replacing them: intrusion detection, crowd counting, PPE monitoring and fire alerts at the edge.",
+   "robots": "index, follow",
+   "theme-color": "#faf9f5",
+   "og:title": "AI-Powered CCTV Analytics | Velozity Global",
+   "og:description": "Add AI video analytics to your existing CCTV cameras without replacing them: intrusion detection, crowd counting, PPE monitoring and fire alerts at the edge.",
+   "og:type": "website",
+   "og:url": "https://www.velozityglobal.com/insights/ai-cctv-making-cameras-intelligent/",
+   "og:site_name": "Velozity Global Solutions",
+   "og:image": "https://www.velozityglobal.com/assets/brand/og-default.png",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "AI-Powered CCTV Analytics | Velozity Global",
+   "twitter:description": "Add AI video analytics to your existing CCTV cameras without replacing them: intrusion detection, crowd counting, PPE monitoring and fire alerts at the edge.",
+   "twitter:image": "https://www.velozityglobal.com/assets/brand/og-default.png"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "headline": "AI CCTV: Make Existing Cameras Intelligent | Velozity Global",
+   "description": "Add AI video analytics to your existing CCTV cameras without replacing them: intrusion detection, crowd counting, PPE monitoring and fire alerts at the edge.",
+   "articleSection": "Factory safety",
+   "author": {
+    "@type": "Organization",
+    "name": "Velozity Global Solutions"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Velozity Global Solutions",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://www.velozityglobal.com/assets/brand/og-default.png"
+    }
+   },
+   "datePublished": "2026-09-23",
+   "dateModified": "2026-09-23",
+   "url": "https://www.velozityglobal.com/insights/ai-cctv-making-cameras-intelligent/"
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Insights",
+     "item": "https://www.velozityglobal.com/insights/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "AI CCTV: Make Existing Cameras Intelligent"
+    }
+   ]
+  }
+ ],
+ "html": "<section class=\"article-hero\"><div class=\"wrap\"><div class=\"breadcrumbs\"><a href=\"/\">Home</a><span>/</span><a href=\"/insights/\">Insights</a><span>/</span><span aria-current=\"page\">Security</span></div><span class=\"eyebrow\"><i></i>Security · Velozity perspectives</span><h1>AI-powered CCTV: making existing cameras intelligent</h1><p>Add AI video analytics to your existing CCTV cameras without replacement. Intrusion detection, crowd counting, PPE monitoring, and fire alerts from edge AI devices.</p><div class=\"article-meta\"><span class=\"author-mark\">V</span><span>Velozity Global Solutions<br><small>Engineering perspectives · 5 min read</small></span></div></div></section><section class=\"section wrap article-layout section-topless\"><aside><span class=\"small-label\">IN THIS ARTICLE</span><a href=\"#section-0\">Your cameras are watching. Nobody is analysing.</a><a href=\"#section-1\">Edge AI: intelligence without cloud dependency</a><a href=\"#section-2\">Use cases beyond security</a><a href=\"#section-3\">Choosing between edge and server-based analytics</a><a class=\"text-link\" href=\"/insights/\">All insights<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></aside><article class=\"prose\"><div class=\"article-cover\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M10 18a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM16 16l6 6\"></path></svg><span>Security<br><b>Velozity perspectives.</b></span></div><h2 id=\"section-0\">Your cameras are watching. Nobody is analysing.</h2><p>Most businesses have CCTV cameras installed. Very few are getting intelligence from them. Security guards monitoring 20+ feeds suffer attention fatigue within 20 minutes. Critical events are missed in plain sight, and footage is only reviewed after incidents.</p><p>The gap is not in recording, it is in analysis. Your cameras capture everything. The question is whether anyone or anything is watching in real time.</p><h2 id=\"section-1\">Edge AI: intelligence without cloud dependency</h2><p>Edge AI devices plug into your existing cameras or NVRs and run video analytics on-site. No footage goes to the cloud, no bandwidth costs, no privacy concerns. Detection happens in under 50 milliseconds.</p><p>These devices connect via standard ONVIF or RTSP protocols, meaning they work with virtually any IP camera you already own. No rip-and-replace. Your existing camera investment is protected.</p><p>Alerts are delivered via SMS, email, WhatsApp, or webhook to your security team, supervisors, or building management system. You choose which events trigger which channels.</p><h2 id=\"section-2\">Use cases beyond security</h2><p>Intrusion and perimeter breach detection is the obvious application. But AI video analytics extends far beyond security. Crowd counting and occupancy monitoring for retail stores and public spaces. PPE compliance for factories and construction sites.</p><p>Vehicle and license plate recognition for gated communities and logistics yards. Smoke and fire early warning that detects threats faster than traditional smoke detectors in large open spaces.</p><p>Loitering and dwell-time analysis for retail to understand customer behaviour. Queue length monitoring for banks and service centres to optimise staffing.</p><h2 id=\"section-3\">Choosing between edge and server-based analytics</h2><p>For single sites with up to 16 cameras, a compact edge AI box is the most cost-effective option. It draws under 25 watts, requires no server room, and deploys in hours.</p><p>For large campuses or multi-site deployments with 50+ cameras, a centralised on-premise server with multiple GPU cards provides better economics and centralised management.</p><p>The decision depends on camera count, detection complexity, and whether you need a single dashboard across multiple locations.</p><div class=\"article-callout\"><h3>Related products</h3><p><a href=\"/hardware/edge-ai-box/\">Edge AI Box</a> · <a href=\"/products/cctv-os/\">CCTV OS</a> · <a href=\"/hardware/factory-safety-detector/\">Factory Safety Detector</a></p></div><div class=\"article-callout\"><h3>Want smarter cameras?</h3><p>Velozity's Edge AI Box adds intelligence to your existing CCTV system. No camera replacement needed.</p><a class=\"text-link\" href=\"/contact/\">Request a quote<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></article></section><section class=\"section cream-dark\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Keep exploring</span><h2>More from the engineering desk.</h2></div><div class=\"grid three\"><a class=\"resource-card\" href=\"/insights/human-review-in-agentic-workflows/\"><div class=\"resource-art editorial-art\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l8 3v6c0 5-8 10-8 10S4 17 4 12V6l8-3zM8 12l3 3 5-6\"></path></svg><span>Velozity perspectives</span><div class=\"art-line\"></div></div><div class=\"resource-content\"><span class=\"small-label\">AI governance · 3 min read</span><h3>Put human review where the action happens</h3><p>An approval is useful when the reviewer has the evidence.</p><span class=\"card-link\">Read the insight <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></div></a><a class=\"resource-card\" href=\"/insights/choose-your-first-ai-workflow/\"><div class=\"resource-art editorial-art\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM16 8l-3 5-5 3 3-5 5-3z\"></path></svg><span>Velozity perspectives</span><div class=\"art-line\"></div></div><div class=\"resource-content\"><span class=\"small-label\">Strategy · 3 min read</span><h3>How to choose your first AI workflow</h3><p>A practical way to move from ideas to a first project.</p><span class=\"card-link\">Read the insight <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></div></a><a class=\"resource-card\" href=\"/insights/enterprise-knowledge-that-stays-useful/\"><div class=\"resource-art editorial-art\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M10 18a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM16 16l6 6\"></path></svg><span>Velozity perspectives</span><div class=\"art-line\"></div></div><div class=\"resource-content\"><span class=\"small-label\">Data &amp; knowledge · 3 min read</span><h3>The work behind a trustworthy knowledge assistant</h3><p>Useful answers depend on ownership and the quality of evidence.</p><span class=\"card-link\">Read the insight <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></div></a></div></div></section><div class=\"article-callout\" id=\"product-callout-ai-cctv-making-cameras-intelligent\"><h3>Related product</h3><p>This guide relates to <a href=\"/products/cctv-os/\">CCTV OS</a> — see how it works, pricing, and results.</p><a class=\"text-link\" href=\"/products/cctv-os/\">Explore CCTV OS →</a></div><section class=\"cta-section dark\"><div class=\"wrap cta-grid\"><div><span class=\"eyebrow\"><i></i>A conversation is a good place to start</span><h2>Your next big idea. <br><span>Let's make it work.</span></h2><p>Tell us what could work better.<br>We'll help you find the intelligent way forward.</p><div class=\"actions\"><a class=\"btn light\" href=\"/contact/\">Talk to our team<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn ghost\" href=\"/inquiry/\">Send a project brief<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></div></section>"
+}

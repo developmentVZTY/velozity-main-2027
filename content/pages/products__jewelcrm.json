@@ -1,0 +1,171 @@
+{
+ "route": "/products/jewelcrm/",
+ "template": "page",
+ "meta": {
+  "title": "Jewellery Store CRM & Management Software | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/products/jewelcrm/",
+  "tags": {
+   "viewport": "width=device-width,initial-scale=1",
+   "description": "CRM built for Indian jewellery stores. Track customers, inventory, karigar accounts and schemes. GST billing with hallmark tracking. Book a demo.",
+   "theme-color": "#faf9f5",
+   "og:title": "Jewellery Store CRM & Management Software | Velozity Global",
+   "og:description": "CRM built for Indian jewellery stores. Track customers, inventory, karigar accounts and schemes. GST billing with hallmark tracking. Book a demo.",
+   "og:type": "website",
+   "og:url": "https://www.velozityglobal.com/products/jewelcrm/",
+   "robots": "index, follow",
+   "og:site_name": "Velozity Global Solutions",
+   "og:image": "https://www.velozityglobal.com/assets/og/jewelcrm.jpg",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Jewellery Store CRM & Management Software | Velozity Global",
+   "twitter:description": "CRM built for Indian jewellery stores. Track customers, inventory, karigar accounts and schemes. GST billing with hallmark tracking. Book a demo.",
+   "twitter:image": "https://www.velozityglobal.com/assets/og/jewelcrm.jpg"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is jewellery CRM software and how does it help?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Jewellery CRM tracks customer relationships, purchase history and preferences specifically for jewellery businesses. It helps you remember every customer, manage festivals and occasions, run targeted campaigns and build the kind of personal relationship that brings customers back for generations."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can the software track old gold exchange and melting records?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Record old gold purchases with purity test results, weight, exchange value and melting records. Complete audit trail from old gold received to credit applied on new purchase."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How does CRM help manage gold saving schemes?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Track monthly collections, maturity dates, bonus calculations and redemptions for all scheme members. Automated reminders for pending instalments. Reports for scheme liability management."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does the software support GST billing with hallmark details?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. GST-compliant invoicing with hallmark HUID, BIS certification details, making charges, stone charges and net gold weight. Supports old gold exchange adjustment on bills."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I manage karigar accounts and job work?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Track gold issued to each karigar, designs assigned, wastage reported, finished goods received and balance gold. Reconciliation reports and job work billing included."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How does the CRM track customer purchase history?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Every transaction is linked to a customer profile with product details, occasion, preferences and family information. When a customer visits, staff can see their complete history instantly."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can the software manage inventory with making charges and wastage?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Track each item with gross weight, net weight, stone weight, making charges per gram, wastage percentage and selling price. Barcode-based tracking from karigar to showcase to sale."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does the software support multi-store jewellery chains?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Centralised customer database, inter-store inventory visibility and transfer, consolidated reporting and chain-wide campaign management. Each store can also operate independently if needed."
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "Organization",
+     "@id": "https://www.velozityglobal.com/#organization",
+     "name": "Velozity Global Solutions",
+     "legalName": "Velozity Global Solutions India Private Limited",
+     "url": "https://www.velozityglobal.com",
+     "logo": "https://www.velozityglobal.com/assets/brand/logo-dark.webp",
+     "foundingDate": "2019",
+     "email": "contact@velozityglobal.com",
+     "telephone": "+91-80720-64524",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "No.43, Padmanaba Nagar, Choolaimedu",
+      "addressLocality": "Chennai",
+      "addressRegion": "Tamil Nadu",
+      "postalCode": "600094",
+      "addressCountry": "IN"
+     },
+     "sameAs": [
+      "https://www.linkedin.com/company/velozityglobal/",
+      "https://clutch.co/profile/velozity-global-solutions-india",
+      "https://www.trustpilot.com/review/velozityglobal.com",
+      "https://www.crunchbase.com/organization/velozity-global-solutions",
+      "https://www.instagram.com/velozityglobalsolutions/"
+     ]
+    },
+    {
+     "@type": [
+      "Product",
+      "SoftwareApplication"
+     ],
+     "@id": "https://www.velozityglobal.com/products/jewelcrm/#product",
+     "name": "Jewellery Store CRM & Management Software",
+     "description": "CRM built for Indian jewellery stores. Track customers, inventory, karigar accounts and schemes. GST billing with hallmark tracking. Book a demo.",
+     "url": "https://www.velozityglobal.com/products/jewelcrm/",
+     "image": "https://www.velozityglobal.com/products/jewelcrm/jewelcrm-dashboard-hero.webp",
+     "brand": {
+      "@id": "https://www.velozityglobal.com/#organization"
+     },
+     "manufacturer": {
+      "@id": "https://www.velozityglobal.com/#organization"
+     },
+     "category": "Business Software",
+     "applicationCategory": "BusinessApplication",
+     "operatingSystem": "Web"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Products",
+     "item": "https://www.velozityglobal.com/products/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Jewellery Store CRM & Management Software"
+    }
+   ]
+  }
+ ],
+ "html": "<section class=\"page-hero\"><div class=\"wrap\"><div class=\"breadcrumbs\"><a href=\"/\">Home</a><span>/</span><a href=\"/products/\">Products</a><span>/</span><span aria-current=\"page\">JewelCRM</span></div><span class=\"eyebrow\"><i></i>JewelCRM</span><h1>Your customers buy jewellery for life's biggest moments. <br><span>Remember every one of them.</span></h1><p>A CRM built specifically for Indian jewellery stores. Track customer relationships across weddings, festivals and milestones. Manage inventory with making charges, karigar accounts and gold schemes.</p><div class=\"actions\"><a class=\"btn\" href=\"/contact/\">Book a demo<svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn secondary\" href=\"https://wa.me/918072064524?text=Hi%2C%20I%27d%20like%20to%20know%20more%20about%20JewelCRM\" target=\"_blank\" rel=\"noopener\">WhatsApp us<svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></section><div style=\"text-align:center;padding:0 20px 40px;background:var(--ink)\"><img src=\"/products/jewelcrm/jewelcrm-dashboard-hero.webp\" alt=\"JewelCRM dashboard showing AI-powered overview and analytics\" width=\"900\" height=\"560\" style=\"width:100%;max-width:1100px;height:auto;border-radius:12px;box-shadow:0 12px 40px rgba(0,0,0,.25);margin:0 auto;display:block\"></div><section class=\"section wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>The problem</span><h2>Sound familiar?</h2></div><div class=\"grid three\"><article class=\"card\"><h3>\"A customer came back after 3 years. We had no record of what they bought.\"</h3><p>Jewellery is a relationship business. Customers expect you to remember their preferences, past purchases and family occasions. But your records are in a register that nobody can search.</p></article><article class=\"card\"><h3>\"Tracking karigar accounts and job work is pure chaos.\"</h3><p>Gold issued to karigars, designs in progress, wastage tracking, job work billing — it's all managed in notebooks. Reconciling gold with karigars is a monthly headache that never fully balances.</p></article><article class=\"card\"><h3>\"Dhanteras is next week and we didn't send a single campaign to our customers.\"</h3><p>Your competitors send personalised offers for Dhanteras, Akshaya Tritiya and wedding season. You have customer phone numbers somewhere, but no system to segment and message them.</p></article></div></section><section class=\"section cream-dark\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>How it works</span><h2>Up and running in days, <br><span>not months.</span></h2></div><div class=\"pipeline\"><div><span>Step 1</span><h3>Import your customer data — from registers, Excel or your billing software. We help digitise everything.</h3></div><div><span>Step 2</span><h3>Start tracking relationships — every purchase, preference, family occasion and interaction recorded.</h3></div><div><span>Step 3</span><h3>Manage inventory and karigars — stock with making charges, karigar job work and gold scheme management.</h3></div><div><span>Step 4</span><h3>Run campaigns — send personalised WhatsApp offers for festivals, anniversaries and new collections.</h3></div></div></div></section><section class=\"section wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Features</span><h2>Everything you need. <br><span>Nothing you don't.</span></h2></div><div class=\"grid two\"><article class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l2.7 6.3L21 12l-6.3 2.7L12 21l-2.7-6.3L3 12l6.3-2.7L12 3z\"></path></svg></span><h3>Customer lifetime tracking</h3><p>Complete purchase history for every customer. Wedding purchases, festival buying patterns, family member preferences. Know your customers better than they expect.</p></article><article class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM16 8l-3 5-5 3 3-5 5-3z\"></path></svg></span><h3>Festival and occasion reminders</h3><p>Auto-reminders for Dhanteras, Akshaya Tritiya, customer anniversaries and birthdays. Never miss an opportunity to reach out.</p></article><article class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 4h6v6H4zM14 14h6v6h-6zM7 10v7h7M14 7h6M17 4v6\"></path></svg></span><h3>Karigar and job work management</h3><p>Track gold issued to karigars, designs in progress, wastage, and finished goods received. Reconcile karigar accounts with full audit trail.</p></article><article class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 6c0-4 16-4 16 0s-16 4-16 0zM4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0\"></path></svg></span><h3>Gold and diamond scheme management</h3><p>Manage monthly gold saving schemes, diamond upgrade plans and advance booking schemes. Track collections, maturity and redemptions.</p></article><article class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 3v18h18M7 15l4-5 4 3 6-8\"></path></svg></span><h3>Inventory with making charges</h3><p>Track stock with gold weight, stone weight, making charges, wastage and net weight. Barcode-based item tracking.</p></article><article class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l8 3v6c0 5-8 10-8 10S4 17 4 12V6l8-3zM8 12l3 3 5-6\"></path></svg></span><h3>GST billing with hallmark</h3><p>GST-compliant billing with hallmark and BIS certification details. Old gold exchange tracking with purity testing records.</p></article><article class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 5a3 3 0 0 1 6 0v7a3 3 0 0 1-6 0V5zM5 10v2a7 7 0 0 0 14 0v-2M12 19v3M8 22h8\"></path></svg></span><h3>WhatsApp catalogue and campaigns</h3><p>Share new collection photos on WhatsApp. Run targeted campaigns to segments — high-value customers, scheme members, wedding season buyers.</p></article><article class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M10 18a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM16 16l6 6\"></path></svg></span><h3>Old gold exchange tracking</h3><p>Record old gold purchases with purity test results, melting records and exchange value. Complete trail from old gold to new purchase.</p></article></div></section><section class=\"section cream-dark\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Integrations</span><h2>Works with what you already use.</h2></div><div class=\"grid three\"><article class=\"card\"><h3>WhatsApp Business</h3><p>Send catalogue images, festival offers and scheme reminders directly to customers on WhatsApp.</p></article><article class=\"card\"><h3>Tally</h3><p>Sync sales, purchases, karigar accounts and scheme collections with Tally for accounting.</p></article><article class=\"card\"><h3>Barcode and billing hardware</h3><p>Works with barcode printers, scanners, weighing scales and receipt printers.</p></article><article class=\"card\"><h3>Gold rate APIs</h3><p>Auto-update gold and silver rates for accurate pricing and scheme calculations.</p></article><article class=\"card\"><h3>SMS gateways</h3><p>Send bulk SMS for scheme reminders, festival greetings and promotional campaigns.</p></article><article class=\"card\"><h3>Payment gateways</h3><p>UPI and card payments for scheme collections and retail billing.</p></article></div></div></section><section class=\"section dark\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Pricing</span><h2>Custom pricing for every team.</h2><p>Pricing based on number of stores and users. Includes setup, data migration from existing records, staff training and ongoing support.</p></div><div class=\"actions\" style=\"justify-content:center\"><a class=\"btn light\" href=\"/contact/\">Get a quote<svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn ghost\" href=\"https://wa.me/918072064524?text=Hi%2C%20I%27d%20like%20pricing%20for%20JewelCRM\" target=\"_blank\" rel=\"noopener\">WhatsApp for pricing<svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></section><section class=\"section wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Deployment &amp; security</span><h2>Built for Indian enterprises.</h2></div><div class=\"grid three\"><article class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 18a5 5 0 0 1-1-10 7 7 0 0 1 13-1 5.5 5.5 0 0 1 0 11H6z\"></path></svg></span><h3>Cloud or local</h3><p>Cloud for multi-store chains with real-time sync. Local installation for single-store jewellers who prefer data on their own computer.</p></article><article class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l8 3v6c0 5-8 10-8 10S4 17 4 12V6l8-3zM8 12l3 3 5-6\"></path></svg></span><h3>Secure customer data</h3><p>Customer purchase history and contact data encrypted. Role-based access — billing staff, showroom managers and owners see different levels of detail.</p></article><article class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 3h18v7H3zM3 14h18v7H3zM7 6h1M7 17h1\"></path></svg></span><h3>Works on existing systems</h3><p>Runs on Windows PCs, laptops and tablets. No special hardware needed beyond standard billing peripherals.</p></article></div></section><section class=\"section wrap\"><div class=\"faq-grid\"><div><span class=\"eyebrow\"><i></i>Questions</span><h2>Common questions <br><span>about JewelCRM.</span></h2></div><div class=\"faq-list\"><details><summary>What is jewellery CRM software and how does it help?<span>+</span></summary><p>Jewellery CRM tracks customer relationships, purchase history and preferences specifically for jewellery businesses. It helps you remember every customer, manage festivals and occasions, run targeted campaigns and build the kind of personal relationship that brings customers back for generations.</p></details><details><summary>Can the software track old gold exchange and melting records?<span>+</span></summary><p>Yes. Record old gold purchases with purity test results, weight, exchange value and melting records. Complete audit trail from old gold received to credit applied on new purchase.</p></details><details><summary>How does CRM help manage gold saving schemes?<span>+</span></summary><p>Track monthly collections, maturity dates, bonus calculations and redemptions for all scheme members. Automated reminders for pending instalments. Reports for scheme liability management.</p></details><details><summary>Does the software support GST billing with hallmark details?<span>+</span></summary><p>Yes. GST-compliant invoicing with hallmark HUID, BIS certification details, making charges, stone charges and net gold weight. Supports old gold exchange adjustment on bills.</p></details><details><summary>Can I manage karigar accounts and job work?<span>+</span></summary><p>Yes. Track gold issued to each karigar, designs assigned, wastage reported, finished goods received and balance gold. Reconciliation reports and job work billing included.</p></details><details><summary>How does the CRM track customer purchase history?<span>+</span></summary><p>Every transaction is linked to a customer profile with product details, occasion, preferences and family information. When a customer visits, staff can see their complete history instantly.</p></details><details><summary>Can the software manage inventory with making charges and wastage?<span>+</span></summary><p>Yes. Track each item with gross weight, net weight, stone weight, making charges per gram, wastage percentage and selling price. Barcode-based tracking from karigar to showcase to sale.</p></details><details><summary>Does the software support multi-store jewellery chains?<span>+</span></summary><p>Yes. Centralised customer database, inter-store inventory visibility and transfer, consolidated reporting and chain-wide campaign management. Each store can also operate independently if needed.</p></details></div></div></section><section class=\"section wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Related guide</span><h2>Explore more.</h2></div><div class=\"grid two\"><a class=\"card\" href=\"/jewellery-crm-software/\"><h3>Jewellery CRM Software India</h3><p>Comprehensive guide to jewellery CRM features, pricing, and comparison.</p><span class=\"card-link\">Read more<span class=\"sr-only\"> about Jewellery CRM Software India</span></span></a></div></section><section class=\"cta-section dark\"><div class=\"wrap cta-grid\"><div><span class=\"eyebrow\"><i></i>A conversation is a good place to start</span><h2>See JewelCRM in action. <br><span>Book a demo.</span></h2><p>Tell us what could work better.<br>We'll show you exactly how it fits your workflow.</p><div class=\"actions\"><a class=\"btn light\" href=\"/contact/\">Book a demo<svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn ghost\" href=\"/inquiry/\">Send a project brief<svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></div></section>"
+}

@@ -1,0 +1,87 @@
+{
+ "route": "/solutions/enterprise-knowledge/",
+ "template": "page",
+ "meta": {
+  "title": "Enterprise Knowledge Assistant with AI | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/solutions/enterprise-knowledge/",
+  "tags": {
+   "viewport": "width=device-width,initial-scale=1",
+   "description": "An enterprise knowledge assistant that connects approved documents and business sources, so your team gets source-grounded answers with citations.",
+   "robots": "index, follow",
+   "theme-color": "#faf9f5",
+   "og:title": "Enterprise knowledge AI | Velozity Global",
+   "og:description": "An enterprise knowledge assistant that connects approved documents and business sources, so your team gets source-grounded answers with citations.",
+   "og:type": "website",
+   "og:url": "https://www.velozityglobal.com/solutions/enterprise-knowledge/",
+   "og:site_name": "Velozity Global Solutions",
+   "og:image": "https://www.velozityglobal.com/assets/brand/og-default.png",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Enterprise knowledge AI | Velozity Global",
+   "twitter:description": "An enterprise knowledge assistant that connects approved documents and business sources, so your team gets source-grounded answers with citations.",
+   "twitter:image": "https://www.velozityglobal.com/assets/brand/og-default.png"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "WebPage",
+   "name": "Enterprise knowledge AI",
+   "description": "An enterprise knowledge assistant that connects approved documents and business sources, so your team gets source-grounded answers with citations.",
+   "url": "https://www.velozityglobal.com/solutions/enterprise-knowledge/",
+   "dateModified": "2026-09-22",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Velozity Global Solutions"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "name": "Enterprise knowledge AI",
+   "description": "An enterprise knowledge assistant that connects approved documents and business sources, so your team gets source-grounded answers with citations.",
+   "provider": {
+    "@type": "Organization",
+    "name": "Velozity Global Solutions"
+   },
+   "url": "https://www.velozityglobal.com/solutions/enterprise-knowledge/"
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "AI solutions",
+     "item": "https://www.velozityglobal.com/solutions/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Enterprise knowledge AI"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What happens when the source does not contain an answer?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The experience should make uncertainty clear and offer a useful next step, such as opening relevant documents or contacting the responsible team."
+     }
+    }
+   ]
+  }
+ ],
+ "html": "<section class=\"page-hero\"><div class=\"wrap\"><div class=\"breadcrumbs\"><a href=\"/\">Home</a><span>/</span><a href=\"/solutions/\">AI solutions</a><span>/</span><span aria-current=\"page\">Enterprise knowledge AI</span></div><span class=\"eyebrow\"><i></i>Enterprise knowledge AI</span><h1>Enterprise knowledge assistant. <br><span>Find the answer. See where it came from.</span></h1><p>Connect approved documents and business sources to an assistant that helps your team find useful, source-grounded answers.</p><div class=\"actions\"><a class=\"btn\" href=\"/contact/\">Talk to our team<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn secondary\" href=\"/use-cases/\">Explore use cases<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></section><p class=\"answer-summary wrap\">Connect approved documents and business sources to an assistant that helps your team find useful, source-grounded answers.</p><p class=\"last-updated wrap\">Last updated: 2026-09-22</p><section class=\"section wrap detail-intro\"><div><span class=\"eyebrow\"><i></i>The opportunity</span><h2>Build around the work. <br><span>Not just the technology.</span></h2><p>Information is often available but difficult to find. Teams search across folders, messages, and systems, then rely on memory to decide which version to trust.</p><ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Knowledge connectors</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Search and answer experience</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Source citations</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Access controls</span></li></ul></div><div class=\"visual-stage\"><div class=\"knowledge-preview\"><div class=\"preview-title\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M10 18a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM16 16l6 6\"></path></svg><b>Company knowledge</b><span class=\"badge\">Illustrative</span></div><div class=\"knowledge-query\">What do we need to onboard a vendor? <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></div><div class=\"answer\"><span class=\"green-symbol\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l2.7 6.3L21 12l-6.3 2.7L12 21l-2.7-6.3L3 12l6.3-2.7L12 3z\"></path></svg></span><div><h4>Start with the approved checklist.</h4><p>Collect the company documents, complete the internal review, and request procurement approval.</p><div class=\"source-pills\"><span>↗ Vendor policy</span><span>↗ Onboarding guide</span></div></div></div><div class=\"preview-foot\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l8 3v6c0 5-8 10-8 10S4 17 4 12V6l8-3zM8 12l3 3 5-6\"></path></svg> Answers grounded in your approved sources</div></div></div></section><section class=\"section dark\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Designed for the complete workflow</span><h2>The capability is in the details.</h2></div><div class=\"grid two\"><article class=\"feature-card\"><span class=\"step-label\">01</span><h3>Connected sources</h3><p>Index approved documents, repositories, and structured records with ownership and refresh policies.</p></article><article class=\"feature-card\"><span class=\"step-label\">02</span><h3>Contextual retrieval</h3><p>Find relevant evidence for a question and carry useful context into the response.</p></article><article class=\"feature-card\"><span class=\"step-label\">03</span><h3>Source transparency</h3><p>Make supporting documents and references accessible alongside the answer.</p></article><article class=\"feature-card\"><span class=\"step-label\">04</span><h3>Permission-aware design</h3><p>Apply the user’s access boundaries to retrieval and connected tool actions.</p></article></div></div></section><section class=\"section wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>How it comes together</span><h2>A connected path from input to outcome.</h2></div><div class=\"pipeline\"><div><span>01</span><h3>Ask a business question</h3></div><div><span>02</span><h3>Retrieve permitted sources</h3></div><div><span>03</span><h3>Compose a grounded answer</h3></div><div><span>04</span><h3>Open the supporting evidence</h3></div></div></section><section class=\"section cream-dark\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Applied to your industry</span><h2>Built for the context that matters.</h2></div><div class=\"grid three\"><a class=\"card \" href=\"/industries/construction/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 22V7h9v15M12 22V2h9v20M6 11h3M6 15h3M15 6h3M15 10h3M15 14h3M1 22h22\"></path></svg></span><h3>Construction</h3><p>Connect the office, the documents, and the work on site.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Construction</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card \" href=\"/industries/banking/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2 8l10-6 10 6H2zM4 11v7M9 11v7M15 11v7M20 11v7M2 22h20M2 19h20\"></path></svg></span><h3>Banking</h3><p>Give banking teams practical AI assistance within defined access and review boundaries.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Banking</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card \" href=\"/industries/manufacturing/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 22V11l6-4v5l6-5v5h6v10H3zM18 12V2h3v10M7 17h2M12 17h2M17 17h2\"></path></svg></span><h3>Manufacturing</h3><p>Reduce manual coordination between production, procurement, and service teams.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Manufacturing</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a></div></div></section><section class=\"section wrap\"><div class=\"faq-grid\"><div><span class=\"eyebrow\"><i></i>Before we begin</span><h2>Useful details. <br><span>Clear expectations.</span></h2></div><div class=\"faq-list\"><details><summary>What happens when the source does not contain an answer?<span>+</span></summary><p>The experience should make uncertainty clear and offer a useful next step, such as opening relevant documents or contacting the responsible team.</p></details><details><summary>What happens after deployment?<span>+</span></summary><p>We agree the operating model with you: managed support, internal handover, or a combination with clear responsibilities.</p></details></div></div></section><section class=\"cta-section dark\"><div class=\"wrap cta-grid\"><div><span class=\"eyebrow\"><i></i>A conversation is a good place to start</span><h2>Let’s build a useful <br><span>next step together.</span></h2><p>Tell us what could work better.<br>We'll help you find the intelligent way forward.</p><div class=\"actions\"><a class=\"btn light\" href=\"/contact/\">Talk to our team<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn ghost\" href=\"/inquiry/\">Send a project brief<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></div></section>"
+}

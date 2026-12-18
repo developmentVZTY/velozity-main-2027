@@ -1,0 +1,174 @@
+{
+ "route": "/solutions/dairy/",
+ "template": "page",
+ "meta": {
+  "title": "Dairy Cooperative Management Software | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/solutions/dairy/",
+  "tags": {
+   "viewport": "width=device-width,initial-scale=1",
+   "description": "Dairy cooperative management software and milk union MIS from the team behind KMF-MIS for KMF Nandini's 16 milk unions. Dashboards, auto reports, bilingual.",
+   "robots": "index, follow",
+   "theme-color": "#faf9f5",
+   "og:title": "Dairy Cooperative Management Software | Velozity Global",
+   "og:description": "Dairy cooperative management software and milk union MIS from the team behind KMF-MIS for KMF Nandini's 16 milk unions. Dashboards, auto reports, bilingual.",
+   "og:type": "website",
+   "og:url": "https://www.velozityglobal.com/solutions/dairy/",
+   "og:site_name": "Velozity Global Solutions",
+   "og:image": "https://www.velozityglobal.com/assets/brand/og-default.png",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Dairy Cooperative Management Software | Velozity Global",
+   "twitter:description": "Dairy cooperative management software and milk union MIS from the team behind KMF-MIS for KMF Nandini's 16 milk unions. Dashboards, auto reports, bilingual.",
+   "twitter:image": "https://www.velozityglobal.com/assets/brand/og-default.png"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Solutions",
+     "item": "https://www.velozityglobal.com/solutions/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Dairy"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "name": "Dairy Cooperative Management Software and Milk Union MIS",
+   "description": "Dairy cooperative management software and milk union MIS from the team behind KMF-MIS for KMF Nandini's 16 milk unions. Dashboards, auto reports, bilingual.",
+   "areaServed": [
+    {
+     "@type": "Country",
+     "name": "India"
+    },
+    {
+     "@type": "Country",
+     "name": "United Arab Emirates"
+    }
+   ],
+   "provider": {
+    "@type": "Organization",
+    "name": "Velozity Global Solutions",
+    "url": "https://www.velozityglobal.com/",
+    "telephone": "+91-80720-64524",
+    "address": [
+     {
+      "@type": "PostalAddress",
+      "streetAddress": "No.43, Padmanaba Nagar, Choolaimedu",
+      "addressLocality": "Chennai",
+      "addressRegion": "Tamil Nadu",
+      "postalCode": "600094",
+      "addressCountry": "IN"
+     },
+     {
+      "@type": "PostalAddress",
+      "streetAddress": "1205, Park Place Tower, Sheikh Zayed Road",
+      "addressLocality": "Dubai",
+      "addressCountry": "AE"
+     }
+    ],
+    "sameAs": [
+     "https://www.linkedin.com/company/velozityglobal/",
+     "https://clutch.co/profile/velozity-global-solutions-india",
+     "https://www.trustpilot.com/review/velozityglobal.com",
+     "https://www.crunchbase.com/organization/velozity-global-solutions",
+     "https://www.instagram.com/velozityglobalsolutions/"
+    ]
+   },
+   "url": "https://www.velozityglobal.com/solutions/dairy/"
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is dairy cooperative management software?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Software that gives a co-operative one place for its operational data: procurement, processing, sales, cattle feed, quality and progress figures from each union or society, with dashboards and reports on top. For federations, the core job is consolidating data from many units without manual compilation."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is a milk union MIS?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A management information system for a milk union or federation. It collects figures from every unit, validates them, and produces the weekly and monthly reports and dashboards that management and the board review."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can you build something like KMF-MIS for our union?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The architecture we use for KMF is designed around how federations and unions work, and it adapts to other dairy unions, agricultural co-operatives and state federations. Your report formats decide the details."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do you handle society-level milk collection?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We can build or integrate collection-centre modules, such as milk quantity and fat/SNF readings from automatic milk collection units and farmer payment calculations, where your project needs them. Many unions already have a collection system, in which case we pull its data into the MIS rather than replace it."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will our existing data be migrated safely?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. We migrate with checks at each step and run the old and new systems side by side until the figures match. The old system is retired only after that."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can it work in Kannada, Tamil or other languages?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The KMF Nandini website runs in English and Kannada, and the same approach supports any Indian language with proper Unicode and fonts."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do you maintain the platform after launch?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. For KMF we provide ongoing maintenance, monitoring and analytics alongside the build. Most co-operatives prefer one team that both builds and runs the system, so that knowledge does not leave when one person does."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can farmers and the public ask questions in their own language?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Ask Nandini, the AI assistant we built for KMF, answers farmer, buyer and job-seeker questions from KMF's own content in the visitor's language. We can build the same for your union's website or WhatsApp."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can we host it on our own servers?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. We can deploy to your cloud account, a private cloud or on-premise servers, and we work within DPDP Act requirements."
+     }
+    }
+   ]
+  }
+ ],
+ "html": "<section class=\"pp-hero\"><div class=\"wrap\"><div class=\"pp-hero-text\">\n<div class=\"breadcrumbs\"><a href=\"/\">Home</a><span>/</span><a href=\"/solutions/\">Solutions</a><span>/</span><span aria-current=\"page\">Dairy</span></div>\n<span class=\"eyebrow\"><i></i>Solutions · Dairy co-operatives</span>\n<h1>Dairy cooperative management software and milk union MIS.</h1>\n<p class=\"pp-hero-outcome\">Dairy cooperative management software for federations, milk unions and their societies: one place for operational data, automated weekly and monthly reports, dashboards for leadership and a bilingual public website. We built and run the <a href=\"/case-studies/kmf-nandini/\">KMF-MIS platform for KMF Nandini</a>, used by its central office and all 16 member milk unions.</p>\n<div class=\"actions\"><a class=\"btn light\" href=\"/inquiry/?interest=Dairy%20Cooperative%20Software\">Get a quote <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a>\n<a class=\"btn ghost\" href=\"https://wa.me/918072064524?text=Hi%20Velozity,%20I%20am%20interested%20in%20Dairy%20Cooperative%20Software.\" target=\"_blank\" rel=\"noopener\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\" width=\"16\" height=\"16\" style=\"display:inline-block;vertical-align:middle;margin-right:6px\"><path d=\"M17.47 14.38c-.28-.14-1.65-.82-1.9-.91-.26-.1-.44-.14-.63.14-.19.28-.73.91-.89 1.1-.16.19-.33.21-.6.07-.28-.14-1.17-.43-2.23-1.37-.82-.74-1.38-1.65-1.54-1.93-.16-.28-.02-.43.12-.57.13-.13.28-.33.42-.5.14-.16.19-.28.28-.47.1-.19.05-.35-.02-.5-.07-.14-.63-1.52-.86-2.08-.23-.55-.46-.47-.63-.48h-.54c-.19 0-.5.07-.76.35-.26.28-1 .98-1 2.38s1.02 2.76 1.17 2.95c.14.19 2.01 3.07 4.88 4.3.68.3 1.21.47 1.63.6.68.22 1.3.19 1.79.12.55-.08 1.65-.67 1.88-1.33.23-.65.23-1.21.16-1.33-.07-.12-.26-.19-.54-.33zM12.05 21.5c-1.77 0-3.5-.48-5.02-1.38l-.36-.21-3.73.98.99-3.63-.24-.37A9.43 9.43 0 0 1 2.5 12.05C2.5 6.8 6.8 2.5 12.05 2.5c2.55 0 4.95 1 6.76 2.8a9.5 9.5 0 0 1 2.8 6.75c0 5.25-4.3 9.55-9.56 9.55zM12.05.5C5.7.5.5 5.7.5 12.05c0 2.05.54 4.05 1.56 5.82L.5 23.5l5.78-1.52a11.5 11.5 0 0 0 5.77 1.55C18.4 23.53 23.6 18.33 23.6 12.05 23.6 5.77 18.4.5 12.05.5z\"></path></svg>WhatsApp us</a></div>\n</div></div></section><section class=\"pp-audience\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Who it is for</span>\n<h2>Who we build dairy co-operative software for.</h2></div>\n<ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>State dairy federations that need consolidated data from every member milk union</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>District milk unions reporting procurement, processing and sales figures upwards every month</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Co-operatives replacing a fragile in-house MIS that only one developer understands</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Unions that want a bilingual public website their own staff can update</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Private dairies and producer companies that work with village collection centres</span></li></ul></div></section><section class=\"pp-problem\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>The problem</span>\n<h2>Why milk union MIS projects stall.</h2></div>\n<div class=\"pp-problem-grid\"><div class=\"pp-pain\"><div class=\"pp-pain-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM12 6v6l4 2\"></path></svg></div><h3>Monthly reports are compiled by hand</h3><p>Each union sends figures in its own format. Someone at the central office copies them into a master sheet, checks totals and chases late unions. The report is ready when the month it describes is long gone.</p></div><div class=\"pp-pain\"><div class=\"pp-pain-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 6c0-4 16-4 16 0s-16 4-16 0zM4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0\"></path></svg></div><h3>Data has no single source</h3><p>Procurement, cattle feed, quality and progress figures sit in separate files and tables. When two reports disagree, nobody can say which number is right or who changed it.</p></div><div class=\"pp-pain\"><div class=\"pp-pain-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 11V7a7 7 0 0 1 14 0v4M3 11h18v11H3z\"></path></svg></div><h3>The old system is a risk</h3><p>Many co-operative MIS tools run on one ageing server with no staging, no backups that anyone has tested and no audit log. One failure or one resignation can stop reporting entirely.</p></div></div></div></section><section class=\"pp-features\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>What we build</span>\n<h2>What our milk union MIS software includes.</h2></div>\n<div class=\"grid two\"><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 6c0-4 16-4 16 0s-16 4-16 0zM4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0\"></path></svg></span><h3>Shared data platform for every union</h3><p>Each union enters or uploads its figures into one system with role-based access. The federation sees all unions in real time; each union sees its own data and its own comparisons.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 3v18h18M7 15l4-5 4 3 6-8\"></path></svg></span><h3>Leadership dashboards</h3><p>KPI cards and trend charts for procurement, sales, cattle feed and progress, with filters by union, month and financial year. Drill down from the federation total to one union in a click.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z\"></path></svg></span><h3>Automated weekly and monthly reports</h3><p>Pick a report, choose the month and union, and download PDF or Excel. Scheduled reports are generated and emailed to stakeholders without anyone compiling them by hand.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l8 3v6c0 5-8 10-8 10S4 17 4 12V6l8-3zM8 12l3 3 5-6\"></path></svg></span><h3>Validation and audit trail</h3><p>Field-level validation, duplicate detection and completion tracking per union and month. Every entry is tagged with user and timestamp, so corrections are traceable instead of mysterious.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l2.7 6.3L21 12l-6.3 2.7L12 21l-2.7-6.3L3 12l6.3-2.7L12 3z\"></path></svg></span><h3>Union rankings and comparisons</h3><p>Performance and quality rankings across unions calculated automatically from submitted data, so reviews start from the same numbers everyone can see.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z\"></path></svg></span><h3>Bilingual website and AI assistant</h3><p>A public site in English and a regional language, with a CMS your staff run themselves for tenders, notices, products and recruitment. An AI assistant answers farmer, buyer and job-seeker questions from your own content.</p></article></div></div></section><section class=\"pp-steps\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>How it works</span>\n<h2>How we deliver a dairy MIS.</h2></div>\n<div class=\"pipeline\"><div><span>01</span><h3>Study the reports you file today</h3><p>We collect every report format the unions submit and the federation produces. That list becomes the data model and the first set of automated reports.</p></div><div><span>02</span><h3>Build alongside the old system</h3><p>The new platform is built against the same data, so nothing is lost. Old and new run in parallel until the numbers match.</p></div><div><span>03</span><h3>Onboard unions in batches</h3><p>Union staff are trained on data entry, bulk Excel upload and their own dashboards. Completion tracking shows who has submitted and who has not.</p></div><div><span>04</span><h3>Run, monitor and improve</h3><p>We handle hosting, backups, monitoring and changes. New reports are added as configuration, not as a fresh project.</p></div></div></div></section><section class=\"pp-compare\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Comparison</span>\n<h2>Velozity vs a typical in-house MIS.</h2></div>\n<div style=\"overflow-x:auto\"><table class=\"compare-table\"><thead><tr><th>Feature</th><th>Velozity</th><th>Typical alternatives</th></tr></thead><tbody><tr><td>Report generation</td><td><strong>One click, plus scheduled email</strong></td><td>Manual compilation every month</td></tr><tr><td>Data entry</td><td><strong>Validation, duplicate checks, bulk Excel import</strong></td><td>Free text, errors found later</td></tr><tr><td>Audit trail</td><td><strong>Every change logged with user and time</strong></td><td>None</td></tr><tr><td>Backups and recovery</td><td><strong>Backups, redundancy and monitoring in place</strong></td><td>Untested or missing</td></tr><tr><td>Languages</td><td><strong>English plus Kannada, Tamil, Hindi or others</strong></td><td>English only</td></tr><tr><td>Support</td><td><strong>A team that builds and runs it</strong></td><td>Depends on one developer</td></tr></tbody></table></div></div></section><section class=\"pp-results\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Proof</span>\n<h2>Running today for Karnataka's largest dairy co-operative.</h2></div>\n<div class=\"article-callout\"><h3>KMF Nandini: website, AI CMS and KMF-MIS.</h3><p>KMF coordinates 16 member milk unions and over 15,000 village dairy co-operative societies. We built and run its bilingual English and Kannada website, a CMS its team uses to publish notices and tenders without developers, the Ask Nandini AI assistant, and the KMF-MIS platform that connects the central office and all 16 unions to one source of operational data with automated weekly and monthly reports. Backup and data redundancy were part of the work. <a href=\"/case-studies/kmf-nandini/\">Read the full KMF Nandini case study</a>.</p>\n<a class=\"text-link\" href=\"/case-studies/kmf-nandini/\">Read the KMF Nandini case study <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></section><section class=\"pp-faq\"><div class=\"wrap\"><div class=\"faq-grid\"><div><span class=\"eyebrow\"><i></i>FAQ</span>\n<h2>Dairy cooperative management software — FAQs.</h2></div>\n<div class=\"faq-list\"><details><summary>What is dairy cooperative management software?<span>+</span></summary><p>Software that gives a co-operative one place for its operational data: procurement, processing, sales, cattle feed, quality and progress figures from each union or society, with dashboards and reports on top. For federations, the core job is consolidating data from many units without manual compilation.</p></details><details><summary>What is a milk union MIS?<span>+</span></summary><p>A management information system for a milk union or federation. It collects figures from every unit, validates them, and produces the weekly and monthly reports and dashboards that management and the board review.</p></details><details><summary>Can you build something like KMF-MIS for our union?<span>+</span></summary><p>Yes. The architecture we use for KMF is designed around how federations and unions work, and it adapts to other dairy unions, agricultural co-operatives and state federations. Your report formats decide the details.</p></details><details><summary>Do you handle society-level milk collection?<span>+</span></summary><p>We can build or integrate collection-centre modules, such as milk quantity and fat/SNF readings from automatic milk collection units and farmer payment calculations, where your project needs them. Many unions already have a collection system, in which case we pull its data into the MIS rather than replace it.</p></details><details><summary>Will our existing data be migrated safely?<span>+</span></summary><p>Yes. We migrate with checks at each step and run the old and new systems side by side until the figures match. The old system is retired only after that.</p></details><details><summary>Can it work in Kannada, Tamil or other languages?<span>+</span></summary><p>Yes. The KMF Nandini website runs in English and Kannada, and the same approach supports any Indian language with proper Unicode and fonts.</p></details><details><summary>Do you maintain the platform after launch?<span>+</span></summary><p>Yes. For KMF we provide ongoing maintenance, monitoring and analytics alongside the build. Most co-operatives prefer one team that both builds and runs the system, so that knowledge does not leave when one person does.</p></details><details><summary>Can farmers and the public ask questions in their own language?<span>+</span></summary><p>Yes. Ask Nandini, the AI assistant we built for KMF, answers farmer, buyer and job-seeker questions from KMF's own content in the visitor's language. We can build the same for your union's website or WhatsApp.</p></details><details><summary>Can we host it on our own servers?<span>+</span></summary><p>Yes. We can deploy to your cloud account, a private cloud or on-premise servers, and we work within DPDP Act requirements.</p></details></div></div></div></section><section class=\"pp-guides\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Related</span>\n<h2>Explore more.</h2></div><div class=\"grid two\"><a class=\"card\" href=\"/case-studies/kmf-nandini/\"><h3>KMF Nandini case study</h3><p>Website, AI CMS and KMF-MIS for 16 milk unions.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: KMF Nandini case study</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card\" href=\"/services/erp-development/\"><h3>ERP development</h3><p>Custom ERP for operations, procurement and finance.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: ERP development</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card\" href=\"/services/legacy-modernization/\"><h3>Legacy modernisation</h3><p>Move an ageing in-house system to a maintainable platform.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Legacy modernisation</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card\" href=\"/services/ai-chatbot/\"><h3>AI chatbot development</h3><p>Multilingual assistants that answer from your own content.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: AI chatbot development</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a></div></div></section><section class=\"cta-section dark\"><div class=\"wrap cta-grid\"><div><span class=\"eyebrow\"><i></i>A conversation is a good place to start</span>\n<h2>Stop compiling union reports by hand. <br><span>Let the MIS do it.</span></h2>\n<p>Send us the reports your unions file today. We will show you how they become one-click and scheduled.<br>Call us: <a href=\"tel:+918072064524\" style=\"color:#fff\">+91 80720 64524</a></p>\n<div class=\"actions\"><a class=\"btn light\" href=\"/contact/\">Talk to our team <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a>\n<a class=\"btn ghost\" href=\"/inquiry/?interest=Dairy%20Cooperative%20Software\">Send a project brief <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div>\n</div></section>"
+}

@@ -1,0 +1,158 @@
+{
+ "route": "/solutions/wellness-center/",
+ "template": "page",
+ "meta": {
+  "title": "Wellness Center Management Software | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/solutions/wellness-center/",
+  "tags": {
+   "viewport": "width=device-width,initial-scale=1",
+   "description": "Wellness center management software for clients, protocols, prescriptions, billing and WhatsApp reminders. Longevity OS from ₹40,000/month, or a custom build.",
+   "robots": "index, follow",
+   "theme-color": "#faf9f5",
+   "og:title": "Wellness Center Management Software | Velozity Global",
+   "og:description": "Wellness center management software for clients, protocols, prescriptions, billing and WhatsApp reminders. Longevity OS from ₹40,000/month, or a custom build.",
+   "og:type": "website",
+   "og:url": "https://www.velozityglobal.com/solutions/wellness-center/",
+   "og:site_name": "Velozity Global Solutions",
+   "og:image": "https://www.velozityglobal.com/assets/brand/og-default.png",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Wellness Center Management Software | Velozity Global",
+   "twitter:description": "Wellness center management software for clients, protocols, prescriptions, billing and WhatsApp reminders. Longevity OS from ₹40,000/month, or a custom build.",
+   "twitter:image": "https://www.velozityglobal.com/assets/brand/og-default.png"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Solutions",
+     "item": "https://www.velozityglobal.com/solutions/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Wellness Center"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "name": "Wellness Center Management Software",
+   "description": "Wellness center management software for clients, protocols, prescriptions, billing and WhatsApp reminders. Longevity OS from ₹40,000/month, or a custom build.",
+   "areaServed": [
+    {
+     "@type": "Country",
+     "name": "India"
+    },
+    {
+     "@type": "Country",
+     "name": "United Arab Emirates"
+    }
+   ],
+   "provider": {
+    "@type": "Organization",
+    "name": "Velozity Global Solutions",
+    "url": "https://www.velozityglobal.com/",
+    "telephone": "+91-80720-64524",
+    "address": [
+     {
+      "@type": "PostalAddress",
+      "streetAddress": "No.43, Padmanaba Nagar, Choolaimedu",
+      "addressLocality": "Chennai",
+      "addressRegion": "Tamil Nadu",
+      "postalCode": "600094",
+      "addressCountry": "IN"
+     },
+     {
+      "@type": "PostalAddress",
+      "streetAddress": "1205, Park Place Tower, Sheikh Zayed Road",
+      "addressLocality": "Dubai",
+      "addressCountry": "AE"
+     }
+    ],
+    "sameAs": [
+     "https://www.linkedin.com/company/velozityglobal/",
+     "https://clutch.co/profile/velozity-global-solutions-india",
+     "https://www.trustpilot.com/review/velozityglobal.com",
+     "https://www.crunchbase.com/organization/velozity-global-solutions",
+     "https://www.instagram.com/velozityglobalsolutions/"
+    ]
+   },
+   "url": "https://www.velozityglobal.com/solutions/wellness-center/"
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is wellness center management software?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Software that runs a wellness centre's day-to-day work: client records, consultations, protocols, prescriptions, reminders, billing and memberships. Good wellness software also tracks whether programmes are working, through biomarkers and client check-ins."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How much does it cost?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Longevity OS is ₹40,000 per month per clinic, GST extra. A custom platform built around your own programmes typically costs ₹5–15 Lakhs for a focused web platform, or ₹15–50 Lakhs with a client mobile app and multi-centre features."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should we use Longevity OS or a custom build?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "If you run a preventive health or longevity clinic with lab-driven protocols, Longevity OS usually fits and goes live in under three weeks. If your programmes, packages or client experience are unusual, or you want a branded app, a custom build is usually the better choice. We will tell you which after one conversation."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can it send WhatsApp reminders?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Appointment, supplement, check-in and renewal reminders go out on WhatsApp automatically, and every message is logged against the client."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it connect to diagnostic labs?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Longevity OS integrates with Thyrocare, SRL Diagnostics, Metropolis and Dr Lal PathLabs. Results from other labs can be uploaded as PDF or entered manually."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How is client data protected?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Data is encrypted, access is role-based, consent is recorded per client, and every change to a record is logged. Longevity OS follows DPDP Act guidelines and is hosted in Indian data centres."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is it suitable for spas or gyms?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It is designed for centres where practitioners prescribe and track programmes. A spa or gym that mainly needs booking and memberships may be better served by a simpler tool, and we will say so."
+     }
+    }
+   ]
+  }
+ ],
+ "html": "<section class=\"pp-hero\"><div class=\"wrap\"><div class=\"pp-hero-text\">\n<div class=\"breadcrumbs\"><a href=\"/\">Home</a><span>/</span><a href=\"/solutions/\">Solutions</a><span>/</span><span aria-current=\"page\">Wellness Center</span></div>\n<span class=\"eyebrow\"><i></i>Solutions · Wellness</span>\n<h1>Wellness center management software that follows the client, not the appointment.</h1>\n<p class=\"pp-hero-outcome\">Wellness center management software built around long programmes: client health records, protocols, prescriptions, follow-ups, billing and WhatsApp reminders in one place. Start with <a href=\"/products/longevity-os/\">Longevity OS</a>, our platform for preventive health and longevity clinics, or have us build a platform shaped around your own programmes and client app.</p>\n<div class=\"actions\"><a class=\"btn light\" href=\"/inquiry/?interest=Wellness%20Center%20Management%20Software\">Get a quote <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a>\n<a class=\"btn ghost\" href=\"https://wa.me/918072064524?text=Hi%20Velozity,%20I%20am%20interested%20in%20Wellness%20Center%20Management%20Software.\" target=\"_blank\" rel=\"noopener\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\" width=\"16\" height=\"16\" style=\"display:inline-block;vertical-align:middle;margin-right:6px\"><path d=\"M17.47 14.38c-.28-.14-1.65-.82-1.9-.91-.26-.1-.44-.14-.63.14-.19.28-.73.91-.89 1.1-.16.19-.33.21-.6.07-.28-.14-1.17-.43-2.23-1.37-.82-.74-1.38-1.65-1.54-1.93-.16-.28-.02-.43.12-.57.13-.13.28-.33.42-.5.14-.16.19-.28.28-.47.1-.19.05-.35-.02-.5-.07-.14-.63-1.52-.86-2.08-.23-.55-.46-.47-.63-.48h-.54c-.19 0-.5.07-.76.35-.26.28-1 .98-1 2.38s1.02 2.76 1.17 2.95c.14.19 2.01 3.07 4.88 4.3.68.3 1.21.47 1.63.6.68.22 1.3.19 1.79.12.55-.08 1.65-.67 1.88-1.33.23-.65.23-1.21.16-1.33-.07-.12-.26-.19-.54-.33zM12.05 21.5c-1.77 0-3.5-.48-5.02-1.38l-.36-.21-3.73.98.99-3.63-.24-.37A9.43 9.43 0 0 1 2.5 12.05C2.5 6.8 6.8 2.5 12.05 2.5c2.55 0 4.95 1 6.76 2.8a9.5 9.5 0 0 1 2.8 6.75c0 5.25-4.3 9.55-9.56 9.55zM12.05.5C5.7.5.5 5.7.5 12.05c0 2.05.54 4.05 1.56 5.82L.5 23.5l5.78-1.52a11.5 11.5 0 0 0 5.77 1.55C18.4 23.53 23.6 18.33 23.6 12.05 23.6 5.77 18.4.5 12.05.5z\"></path></svg>WhatsApp us</a></div>\n</div></div></section><section class=\"pp-audience\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Who it is for</span>\n<h2>Who uses wellness center software.</h2></div>\n<ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Longevity, preventive health and executive wellness centres running multi-month programmes</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Functional and integrative medicine practices that prescribe supplements and protocols</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Wellness centres with doctors, nutritionists and health coaches sharing the same clients</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Centres selling family or membership plans that need renewals and billing handled cleanly</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Multi-centre wellness brands that want one client record across locations</span></li></ul></div></section><section class=\"pp-problem\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>The problem</span>\n<h2>Why generic clinic software does not fit a wellness center.</h2></div>\n<div class=\"pp-problem-grid\"><div class=\"pp-pain\"><div class=\"pp-pain-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z\"></path></svg></div><h3>Records live in five places</h3><p>Blood reports in a lab portal, protocols in a spreadsheet, prescriptions on letterhead, consent forms in a file and chats on a phone. Before each review someone spends half an hour stitching it together.</p></div><div class=\"pp-pain\"><div class=\"pp-pain-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM12 6v6l4 2\"></path></svg></div><h3>Follow-ups depend on memory</h3><p>Programmes run for weeks or months. Reminders for supplements, check-ins and review appointments are sent by hand, if at all, and clients drift away mid-programme.</p></div><div class=\"pp-pain\"><div class=\"pp-pain-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 3v18h18M7 15l4-5 4 3 6-8\"></path></svg></div><h3>No one can see if the programme worked</h3><p>Advice is given, but adherence is not tracked and biomarkers are not compared over time. The next consultation starts from scratch instead of from the last result.</p></div></div></div></section><section class=\"pp-features\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>What we build</span>\n<h2>What our wellness center management software does.</h2></div>\n<div class=\"grid two\"><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75\"></path></svg></span><h3>Client profiles and health records</h3><p>One record per client with history, goals, consultations, uploaded reports and consent. Family members can be linked under one account, so a household plan is managed in one place.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z\"></path></svg></span><h3>Protocols and prescriptions</h3><p>Build protocol templates for nutrition, supplements, therapies and lifestyle changes, assign them with dosage schedules and review dates, and print or share branded prescriptions in a couple of clicks.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 3v18h18M7 15l4-5 4 3 6-8\"></path></svg></span><h3>Biomarker tracking</h3><p>Log lab values and custom markers, see trends over months, and flag values outside target ranges. Longevity OS can auto-import results from Thyrocare, SRL Diagnostics, Metropolis and Dr Lal PathLabs.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z\"></path></svg></span><h3>WhatsApp reminders and follow-ups</h3><p>Automatic reminders for appointments, supplement schedules, check-ins and renewals. Messages are logged against the client so your team sees exactly what was sent and when.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6\"></path></svg></span><h3>Billing, packages and memberships</h3><p>Bill consultations, therapies, products and programme packages with GST. Track family subscriptions, instalments and renewals without a separate spreadsheet.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2 11l10-9 10 9M5 9v13h14V9M9 22v-8h6v8\"></path></svg></span><h3>Client app and portal</h3><p>Clients see their plan, prescriptions, upcoming appointments and progress on their phone, and log daily check-ins. Their entries flow back to the practitioner's dashboard.</p></article></div></div></section><section class=\"pp-steps\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>How it works</span>\n<h2>From first call to a running centre.</h2></div>\n<div class=\"pipeline\"><div><span>01</span><h3>Map your programmes</h3><p>We sit with your practitioners and front desk to list your programmes, protocols, forms and billing rules. This decides whether Longevity OS fits as is or a custom build is better.</p></div><div><span>02</span><h3>Configure or build</h3><p>For Longevity OS we set up protocol templates, lab integrations and roles. For a custom platform we design the screens and client app around your workflow and show you working builds every week.</p></div><div><span>03</span><h3>Import and train</h3><p>We import existing client records and reports, then train doctors, nutritionists and front-desk staff on their own screens.</p></div><div><span>04</span><h3>Go live and refine</h3><p>You run real clients through the system from day one. We adjust templates, reminders and reports based on what your team actually uses.</p></div></div></div></section><section class=\"pp-pricing\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Pricing</span>\n<h2>Wellness center software cost.</h2></div><div class=\"pp-pricing-grid\"><div class=\"pricing-tier\"><h3>Longevity OS</h3><div class=\"tier-meta\"><strong>₹40,000/month per clinic</strong><span>Go live in under 3 weeks</span></div><p>Our ready platform for preventive health and longevity clinics.</p><ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Unlimited client records</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Biomarker tracking and trending</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Treatment protocol management</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Lab integration setup (up to 2 labs)</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Client wellness portal</span></li></ul></div><div class=\"pricing-tier\"><h3>Focused custom platform</h3><div class=\"tier-meta\"><strong>₹5–15 Lakhs</strong><span>4–8 weeks</span></div><p>A web platform built around your programmes and billing.</p><ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Client records and consultations</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Protocols and prescriptions</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Billing and packages</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>WhatsApp reminders</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Staff roles and reports</span></li></ul></div><div class=\"pricing-tier\"><h3>Platform with client app</h3><div class=\"tier-meta\"><strong>₹15–50 Lakhs</strong><span>8–16 weeks</span></div><p>Staff platform plus a branded client app for multi-centre brands.</p><ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Everything in the focused build</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Client mobile app</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Family and membership plans</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Multi-centre reporting</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Lab and device integrations</span></li></ul></div></div><p style=\"margin-top:20px;color:var(--muted);font-size:.92rem\">Longevity OS is billed per clinic per month, with multi-clinic discounts for 3 or more clinics. GST extra. Custom build ranges follow our published <a href=\"/guides/custom-software-development-cost-india/\">custom software cost bands</a>.</p></div></section><section class=\"pp-compare\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Comparison</span>\n<h2>Velozity vs generic clinic software.</h2></div>\n<div style=\"overflow-x:auto\"><table class=\"compare-table\"><thead><tr><th>Feature</th><th>Velozity</th><th>Typical alternatives</th></tr></thead><tbody><tr><td>Built for</td><td><strong>Long programmes, protocols and follow-ups</strong></td><td>One-off appointments</td></tr><tr><td>Biomarker trends</td><td><strong>Tracked over months with target ranges</strong></td><td>PDF reports stored as attachments</td></tr><tr><td>Reminders</td><td><strong>Automatic WhatsApp reminders logged per client</strong></td><td>Manual messages from staff phones</td></tr><tr><td>Memberships and family plans</td><td><strong>Built in</strong></td><td>Spreadsheet on the side</td></tr><tr><td>Client app</td><td><strong>Plan, prescriptions and check-ins</strong></td><td>Usually none</td></tr><tr><td>Data protection</td><td><strong>Consent management, role-based access, Indian data centres</strong></td><td>Varies</td></tr></tbody></table></div></div></section><section class=\"pp-results\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Proof</span>\n<h2>A platform we already run, and builds we already ship.</h2></div>\n<div class=\"article-callout\"><h3>Longevity OS is our own product.</h3><p><a href=\"/products/longevity-os/\">Longevity OS</a> already handles client timelines, biomarker trends, protocol templates, wellness plans and lab imports for preventive health clinics. We have also built a custom wellness platform with client records, protocols, prescriptions, billing, compliance logs, family subscriptions, WhatsApp messaging and a client-facing app. We do not name private clients, but we are happy to walk you through the screens on a call.</p>\n<a class=\"text-link\" href=\"/products/longevity-os/\">See Longevity OS <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></section><section class=\"pp-faq\"><div class=\"wrap\"><div class=\"faq-grid\"><div><span class=\"eyebrow\"><i></i>FAQ</span>\n<h2>Wellness center management software — FAQs.</h2></div>\n<div class=\"faq-list\"><details><summary>What is wellness center management software?<span>+</span></summary><p>Software that runs a wellness centre's day-to-day work: client records, consultations, protocols, prescriptions, reminders, billing and memberships. Good wellness software also tracks whether programmes are working, through biomarkers and client check-ins.</p></details><details><summary>How much does it cost?<span>+</span></summary><p>Longevity OS is ₹40,000 per month per clinic, GST extra. A custom platform built around your own programmes typically costs ₹5–15 Lakhs for a focused web platform, or ₹15–50 Lakhs with a client mobile app and multi-centre features.</p></details><details><summary>Should we use Longevity OS or a custom build?<span>+</span></summary><p>If you run a preventive health or longevity clinic with lab-driven protocols, Longevity OS usually fits and goes live in under three weeks. If your programmes, packages or client experience are unusual, or you want a branded app, a custom build is usually the better choice. We will tell you which after one conversation.</p></details><details><summary>Can it send WhatsApp reminders?<span>+</span></summary><p>Yes. Appointment, supplement, check-in and renewal reminders go out on WhatsApp automatically, and every message is logged against the client.</p></details><details><summary>Does it connect to diagnostic labs?<span>+</span></summary><p>Longevity OS integrates with Thyrocare, SRL Diagnostics, Metropolis and Dr Lal PathLabs. Results from other labs can be uploaded as PDF or entered manually.</p></details><details><summary>How is client data protected?<span>+</span></summary><p>Data is encrypted, access is role-based, consent is recorded per client, and every change to a record is logged. Longevity OS follows DPDP Act guidelines and is hosted in Indian data centres.</p></details><details><summary>Is it suitable for spas or gyms?<span>+</span></summary><p>It is designed for centres where practitioners prescribe and track programmes. A spa or gym that mainly needs booking and memberships may be better served by a simpler tool, and we will say so.</p></details></div></div></div></section><section class=\"pp-guides\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Related</span>\n<h2>Explore more.</h2></div><div class=\"grid two\"><a class=\"card\" href=\"/products/longevity-os/\"><h3>Longevity OS</h3><p>Our platform for longevity and preventive health clinics.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Longevity OS</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card\" href=\"/solutions/clinic-management/\"><h3>Clinic management software</h3><p>For general clinics and single-doctor practices.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Clinic management software</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card\" href=\"/solutions/hospital-management/\"><h3>Hospital management software</h3><p>OPD, IPD, pharmacy, billing and AI agents for hospitals.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Hospital management software</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card\" href=\"/services/mobile-app-development/\"><h3>Mobile app development</h3><p>Branded client apps for iOS and Android.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Mobile app development</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a></div></div></section><section class=\"cta-section dark\"><div class=\"wrap cta-grid\"><div><span class=\"eyebrow\"><i></i>A conversation is a good place to start</span>\n<h2>Your programmes, on one platform. <br><span>Your clients, never forgotten.</span></h2>\n<p>Tell us how your centre runs today. We will show you Longevity OS or sketch a custom build, whichever fits.<br>Call us: <a href=\"tel:+918072064524\" style=\"color:#fff\">+91 80720 64524</a></p>\n<div class=\"actions\"><a class=\"btn light\" href=\"/contact/\">Talk to our team <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a>\n<a class=\"btn ghost\" href=\"/inquiry/?interest=Wellness%20Center%20Management%20Software\">Send a project brief <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div>\n</div></section>"
+}

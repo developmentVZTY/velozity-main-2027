@@ -1,0 +1,131 @@
+{
+ "route": "/case-studies/kmf-nandini/",
+ "template": "page",
+ "meta": {
+  "title": "KMF Nandini Case Study: Website, CMS & MIS | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/case-studies/kmf-nandini/",
+  "tags": {
+   "viewport": "width=device-width,initial-scale=1",
+   "description": "KMF Nandini case study: how Velozity Global builds and runs the bilingual website, AI CMS and MIS platform for Karnataka’s largest dairy co-operative.",
+   "theme-color": "#faf9f5",
+   "og:title": "KMF Nandini Case Study: Website, CMS & MIS | Velozity Global",
+   "og:description": "KMF Nandini case study: how Velozity Global builds and runs the bilingual website, AI CMS and MIS platform for Karnataka’s largest dairy co-operative.",
+   "og:type": "article",
+   "og:url": "https://www.velozityglobal.com/case-studies/kmf-nandini/",
+   "og:site_name": "Velozity Global Solutions",
+   "robots": "index, follow",
+   "og:image": "https://www.velozityglobal.com/assets/brand/og-default.png",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "KMF Nandini Case Study: Website, CMS & MIS | Velozity Global",
+   "twitter:description": "KMF Nandini case study: how Velozity Global builds and runs the bilingual website, AI CMS and MIS platform for Karnataka’s largest dairy co-operative.",
+   "twitter:image": "https://www.velozityglobal.com/assets/brand/og-default.png"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "headline": "We build and run the digital platform behind KMF Nandini",
+   "datePublished": "2026-09-30",
+   "author": {
+    "@type": "Organization",
+    "name": "Velozity Global Solutions",
+    "url": "https://www.velozityglobal.com"
+   },
+   "about": {
+    "@type": "Organization",
+    "name": "Karnataka Milk Federation",
+    "url": "https://kmfnandini.coop"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Velozity Global Solutions",
+    "url": "https://www.velozityglobal.com",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://www.velozityglobal.com/assets/brand/logo-dark.webp"
+    }
+   },
+   "url": "https://www.velozityglobal.com/case-studies/kmf-nandini/",
+   "description": "KMF Nandini case study: how Velozity Global builds and runs the bilingual website, AI CMS and MIS platform for Karnataka’s largest dairy co-operative."
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Case Studies",
+     "item": "https://www.velozityglobal.com/case-studies/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "KMF Nandini"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Can you build a similar site for our milk union or co-operative?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The platform we built for KMF is designed around the way federations and co-operatives work: bilingual content, tenders and notifications, recruitment sections, and a CMS your own team can operate. We can adapt the same architecture for other dairy unions, agricultural co-operatives, or state-level federations."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do you support Kannada, Tamil, Hindi and other languages?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The KMF Nandini website runs in English and Kannada. Our CMS and development approach supports any Indian language, including Tamil, Hindi, Telugu, and Malayalam, with proper Unicode rendering, font support, and separate content workflows per language."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can our staff update content without developers?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. KMF's team publishes notices, tenders, product updates, and news in both English and Kannada through a Custom AI CMS platform dashboard. No code changes or developer involvement needed for day-to-day content updates."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do you provide MIS and dashboards?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. We build and maintain the KMF-MIS platform alongside the public website. We design management information systems with role-based access, reporting dashboards, and data workflows tailored to how your organisation operates."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do you handle security and data privacy?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We follow secure development practices including access controls, encrypted data transfer, regular updates, and monitoring. For government and co-operative clients we work within DPDP Act requirements and can support on-premise or private cloud hosting where needed."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do you work with government procurement (GeM / tenders)?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We work with government bodies and co-operatives on technology projects. For procurement through GeM or state tender processes, please contact us to discuss your requirements and we can confirm the applicable registration and compliance details."
+     }
+    }
+   ]
+  }
+ ],
+ "html": "<!-- Hero -->\n<section class=\"page-hero\"><div class=\"wrap\"><div class=\"breadcrumbs\"><a href=\"/\">Home</a><span>/</span><a href=\"/case-studies/\">Case Studies</a><span>/</span><span aria-current=\"page\">KMF Nandini</span></div>\n<span class=\"eyebrow\"><i></i>Case study · Government &amp; co-operatives</span>\n<h1>We build and run the digital platform behind <br><span class=\"kmf-flip hero-accent\" aria-label=\"KMF Nandini\">KMF Nandini</span></h1>\n<p>Karnataka's largest dairy co-operative trusts Velozity Global with its bilingual website, content management system and KMF-MIS platform.</p>\n<div class=\"actions\" style=\"margin-top:28px\">\n<a class=\"btn\" href=\"/contact/\" data-track=\"case_study_cta_click\" data-cta=\"book_call\">Book a call<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a>\n<a class=\"btn secondary\" href=\"https://wa.me/918072064524?text=Hi%2C%20I%20visited%20the%20KMF%20Nandini%20case%20study.%20I%E2%80%99d%20like%20to%20discuss%20a%20project.\" target=\"_blank\" rel=\"noopener\" data-track=\"case_study_cta_click\" data-cta=\"whatsapp\">WhatsApp us<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a>\n</div>\n</div></section>\n\n<!-- About the client -->\n<section class=\"section wrap\">\n<div class=\"section-heading\">\n<span class=\"eyebrow\"><i></i>The client</span>\n<h2>Karnataka Milk Federation (KMF)</h2>\n</div>\n<div class=\"kmf-client-block\">\n<div>\n<p style=\"font-size:1rem;line-height:1.7;color:var(--muted);margin:0\">KMF, known by its brand Nandini, is Karnataka's apex dairy co-operative body. It coordinates 16 member milk unions and over 15,000 village dairy co-operative societies, serving 27 lakh+ farmer members. At peak capacity, KMF handles about 1 crore litres of milk per day. The public website at <a href=\"https://kmfnandini.coop/\" target=\"_blank\" rel=\"noopener\">kmfnandini.coop</a> serves in English and Kannada.</p>\n<p class=\"source-note\">Source: ICRA credit report, October 2025.</p>\n</div>\n<img src=\"/assets/clients/nandini.webp\" alt=\"Nandini - KMF brand logo\" width=\"160\" height=\"160\">\n</div>\n</section>\n\n<!-- What we handle -->\n<section class=\"section wrap cream-dark\" style=\"border-radius:16px;padding:40px\">\n<div class=\"section-heading\">\n<span class=\"eyebrow\"><i></i>What we handle</span>\n<h2>Three platforms, one team</h2>\n</div>\n<div class=\"platform-cards\">\n<div class=\"platform-card\">\n<h3>Public website</h3>\n<p>Bilingual (English and Kannada), 80+ pages covering products, milk unions, notifications and tenders, careers, and contact. Built on Next.js and hosted on Vercel.</p>\n</div>\n<div class=\"platform-card\">\n<h3>Content management (Custom AI CMS platform)</h3>\n<p>KMF's team publishes notices, tenders, products, and news in both languages themselves, with no developer needed. A structured CMS that puts content control in the hands of the organisation.</p>\n</div>\n<div class=\"platform-card\">\n<h3>KMF-MIS platform</h3>\n<p>An internal CMS tool used by KMF's central office and all 16 member milk unions for sharing real-time operational data, generating automated weekly and monthly reports, and coordinating across the federation.</p>\n</div>\n</div>\n<p style=\"color:var(--muted);font-size:.95rem;margin-top:8px\"><strong>Plus:</strong> \"Ask Nandini\" AI chatbot, backup and data redundancy, automated reporting workflows, ongoing maintenance, monitoring, and analytics.</p>\n</section>\n\n<!-- Challenges and what we did -->\n<section class=\"section wrap\">\n<div class=\"section-heading\">\n<span class=\"eyebrow\"><i></i>Challenges &amp; solutions</span>\n<h2>What was broken, and what we did about it</h2>\n</div>\n<div class=\"challenge-grid\">\n<div class=\"challenge-header\"><div>Challenge</div><div>What we delivered</div></div>\n<div class=\"challenge-row\"><div>No centralised data platform — 16 milk unions had no shared system for real-time operational data</div><div>Built and deployed the KMF-MIS platform: a shared internal CMS that connects all unions to a single source of real-time data, with role-based access and automated weekly and monthly reporting workflows</div></div>\n<div class=\"challenge-row\"><div>No backup, data redundancy, or disaster recovery in place across union systems</div><div>Implemented backup infrastructure, data redundancy, and a risk management framework to protect critical federation data across all unions</div></div>\n<div class=\"challenge-row\"><div>The existing website had no proper landing pages — visitors landed on generic pages with no clear path</div><div>Designed and built targeted landing pages with a \"What brings you here?\" intent guide that routes each visitor to jobs, products, dealership, farmer, or tender pages</div></div>\n<div class=\"challenge-row\"><div>Analytics was broken — GA4 showed only a \"404\" title for every page; no event tracking</div><div>Rebuilt page-level tracking with proper bilingual titles and descriptions, and configured GA4 event tracking for leads, downloads, calls, and WhatsApp clicks</div></div>\n<div class=\"challenge-row\"><div>Broken links, dead-end URLs, and fake paths that silently returned the homepage</div><div>Proper 404 handling, URL redirects, working Bulk Order enquiry forms, and a dedicated Careers page with fake-recruitment warnings and union-level recruitment links</div></div>\n<div class=\"challenge-row\"><div>No real-time reporting — KMF central office had to manually compile data from all 16 unions</div><div>Automated data aggregation with scheduled report generation, giving KMF central office weekly and monthly operational reports from all unions without manual effort</div></div>\n</div>\n</section>\n\n<!-- Results -->\n<section class=\"section wrap\">\n<div class=\"section-heading\">\n<span class=\"eyebrow\"><i></i>Results</span>\n<h2>The numbers so far</h2>\n</div>\n<div class=\"metric-tiles\">\n<div class=\"metric-tile\"><strong>5,000+</strong><span>Daily visitors</span></div>\n<div class=\"metric-tile\"><strong>90%</strong><span>Visitors guided by intent popup</span></div>\n<div class=\"metric-tile\"><strong>500+</strong><span>Leads / enquiries per month</span></div>\n<div class=\"metric-tile\"><strong>99.9%</strong><span>Uptime</span></div>\n<div class=\"metric-tile\"><strong>2</strong><span>Languages (English &amp; Kannada)</span></div>\n<div class=\"metric-tile\"><strong>16</strong><span>Milk unions represented</span></div>\n</div>\n</section>\n\n<section class=\"section wrap\" id=\"testimonial\">\n<blockquote style=\"max-width:680px;margin:0 auto;text-align:center;font-size:1.2rem;line-height:1.7;color:var(--ink)\">\n<p>“Velozity Global has transformed how we communicate with the public and how our unions share data internally. The bilingual website, the MIS platform, and the automated reporting have brought a level of efficiency and transparency we did not have before. Their team understands the needs of a large co-operative and delivers reliably.”</p>\n<footer style=\"margin-top:1.5rem;font-size:.95rem;color:var(--muted)\">— KMF Nandini leadership</footer>\n</blockquote>\n</section>\n\n<!-- Built for government -->\n<section class=\"section wrap\">\n<div class=\"section-heading\">\n<span class=\"eyebrow\"><i></i>Why us</span>\n<h2>Built for government &amp; co-operatives</h2>\n</div>\n<ul class=\"why-us-list\">\n<li>Bilingual and regional-language sites</li>\n<li>A CMS your own team can run</li>\n<li>MIS and dashboards</li>\n<li>Recruitment and tender sections</li>\n<li>Security and data privacy (DPDP)</li>\n<li>Uptime monitoring</li>\n<li>Training and support</li>\n</ul>\n</section>\n\n<!-- Ask Nandini AI -->\n<section class=\"section wrap cream-dark\" style=\"border-radius:16px;padding:40px\">\n<div class=\"section-heading\">\n<span class=\"eyebrow\"><i></i>What's next</span>\n<h2>\"Ask Nandini\" — AI assistant</h2>\n</div>\n<p style=\"max-width:720px;font-size:1.05rem;line-height:1.7;color:var(--muted)\">We built Ask Nandini, a multilingual AI-powered chatbot that helps visitors find information from KMF's own data. Whether a farmer wants to know about milk procurement, a job seeker is looking for recruitment updates, or a buyer needs product details, Ask Nandini answers instantly in the visitor's language — reducing the load on KMF's helplines and improving the visitor experience across the website.</p>\n</section>\n\n<!-- FAQ -->\n<section class=\"section wrap\">\n<div class=\"section-heading\">\n<span class=\"eyebrow\"><i></i>FAQ</span>\n<h2>Common questions</h2>\n</div>\n<div class=\"faq-list\">\n<details><summary>Can you build a similar site for our milk union or co-operative?</summary><div class=\"faq-answer\">Yes. The platform we built for KMF is designed around the way federations and co-operatives work: bilingual content, tenders and notifications, recruitment sections, and a CMS your own team can operate. We can adapt the same architecture for other dairy unions, agricultural co-operatives, or state-level federations.</div></details>\n<details><summary>Do you support Kannada, Tamil, Hindi and other languages?</summary><div class=\"faq-answer\">Yes. The KMF Nandini website runs in English and Kannada. Our CMS and development approach supports any Indian language, including Tamil, Hindi, Telugu, and Malayalam, with proper Unicode rendering, font support, and separate content workflows per language.</div></details>\n<details><summary>Can our staff update content without developers?</summary><div class=\"faq-answer\">Yes. KMF's team publishes notices, tenders, product updates, and news in both English and Kannada through a Custom AI CMS platform dashboard. No code changes or developer involvement needed for day-to-day content updates.</div></details>\n<details><summary>Do you provide MIS and dashboards?</summary><div class=\"faq-answer\">Yes. We build and maintain the KMF-MIS platform alongside the public website. We design management information systems with role-based access, reporting dashboards, and data workflows tailored to how your organisation operates.</div></details>\n<details><summary>How do you handle security and data privacy?</summary><div class=\"faq-answer\">We follow secure development practices including access controls, encrypted data transfer, regular updates, and monitoring. For government and co-operative clients we work within DPDP Act requirements and can support on-premise or private cloud hosting where needed.</div></details>\n<!-- TODO: Confirm GeM/empanelment status before making specific claims -->\n<details><summary>Do you work with government procurement (GeM / tenders)?</summary><div class=\"faq-answer\">We work with government bodies and co-operatives on technology projects. For procurement through GeM or state tender processes, please contact us to discuss your requirements and we can confirm the applicable registration and compliance details.</div></details>\n</div>\n</section>\n\n<!-- Final CTA -->\n<section class=\"cta-band\">\n<div class=\"wrap\">\n<h2>Running a co-operative, federation or government body? <br>Let's talk.</h2>\n<p>We build bilingual websites, content management systems, and MIS platforms for organisations like yours.</p>\n<div class=\"actions\">\n<a data-track=\"case_study_cta_click\" class=\"btn light\" href=\"/contact/\" data-cta=\"book_call\">Book a call<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a>\n<a data-track=\"case_study_cta_click\" class=\"btn ghost\" href=\"https://wa.me/918072064524?text=Hi%2C%20I%20saw%20the%20KMF%20case%20study.%20I%E2%80%99d%20like%20to%20discuss%20a%20project.\" target=\"_blank\" rel=\"noopener\" data-cta=\"whatsapp\">WhatsApp us<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a>\n<a data-track=\"case_study_cta_click\" class=\"btn ghost\" href=\"tel:+918072064524\" data-cta=\"phone\">+91 80720 64524<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M22 16.92v3a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.86 19.86 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.81.36 1.6.68 2.36a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.76.32 1.55.55 2.36.68A2 2 0 0 1 22 16.92z\"></path></svg></a>\n</div>\n</div>\n</section>"
+}

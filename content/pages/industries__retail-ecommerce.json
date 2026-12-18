@@ -1,0 +1,61 @@
+{
+ "route": "/industries/retail-ecommerce/",
+ "template": "page",
+ "meta": {
+  "title": "E-Commerce & Retail Software Development | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/industries/retail-ecommerce/",
+  "tags": {
+   "viewport": "width=device-width,initial-scale=1",
+   "description": "Custom e-commerce platforms, retail CRM, inventory management, and AI-powered product recommendations for online and offline retailers.",
+   "theme-color": "#faf9f5",
+   "og:title": "E-Commerce & Retail Software Development | Velozity Global",
+   "og:description": "Custom e-commerce platforms, retail CRM, inventory management, and AI-powered product recommendations for online and offline retailers.",
+   "og:type": "website",
+   "og:url": "https://www.velozityglobal.com/industries/retail-ecommerce/",
+   "robots": "index, follow",
+   "og:site_name": "Velozity Global Solutions",
+   "og:image": "https://www.velozityglobal.com/assets/brand/og-default.png",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "E-Commerce & Retail Software Development | Velozity Global",
+   "twitter:description": "Custom e-commerce platforms, retail CRM, inventory management, and AI-powered product recommendations for online and offline retailers.",
+   "twitter:image": "https://www.velozityglobal.com/assets/brand/og-default.png"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "WebPage",
+   "name": "E-Commerce & Retail Software Development",
+   "description": "Custom e-commerce platforms, retail CRM, inventory management, and AI-powered product recommendations for online and offline retailers.",
+   "url": "https://www.velozityglobal.com/industries/retail-ecommerce/",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Velozity Global"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Industries",
+     "item": "https://www.velozityglobal.com/industries/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "E-Commerce & Retail Software Development"
+    }
+   ]
+  }
+ ],
+ "html": "<section class=\"page-hero\"><div class=\"wrap\"><div class=\"breadcrumbs\"><a href=\"/\">Home</a><span>/</span><a href=\"/industries/\">Industries</a><span>/</span><span aria-current=\"page\">Retail &amp; E-Commerce</span></div><span class=\"eyebrow\"><i></i>AI for Retail</span><h1>E-commerce and retail software development. <br><span>Retail that runs itself.</span></h1><p>E-commerce platforms, inventory management, customer engagement, and AI-powered recommendations for online and offline retail businesses.</p><div class=\"actions\"><a class=\"btn\" href=\"/contact/\">Talk to our team<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn secondary\" href=\"/case-studies/\">See our work<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></section>\n<section class=\"section wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Use cases</span><h2>What we build <br><span>for retail.</span></h2></div><ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Custom e-commerce platform development</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Inventory and catalog management</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Customer loyalty and engagement programs</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>AI product recommendations and search</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Order management and fulfillment automation</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Multi-channel selling and marketplace integration</span></li></ul></section>\n<section class=\"section cream-dark\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Products for Retail</span><h2>Purpose-built tools for your industry.</h2></div><div class=\"grid two\"><a class=\"card \" href=\"/products/jewelcrm/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l2.7 6.3L21 12l-6.3 2.7L12 21l-2.7-6.3L3 12l6.3-2.7L12 3z\"></path></svg></span><h3>JewelCRM</h3><p>Purpose-built CRM for jewellery retailers and wholesalers. Customer management, inventory tracking, order processing, and automated follow-ups.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: JewelCRM</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a></div></div></section>\n<section class=\"section dark\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Services</span><h2>The engineering behind the solution.</h2></div><div class=\"grid two\"><a class=\"card \" href=\"/services/ai-development/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l2.7 6.3L21 12l-6.3 2.7L12 21l-2.7-6.3L3 12l6.3-2.7L12 3z\"></path></svg></span><h3>AI Development</h3><p>Custom AI agents, chatbots, document processing, and intelligent automation built around your business logic and data.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: AI Development</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card \" href=\"/services/ui-ux-design/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 4h6v6H4zM14 14h6v6h-6zM7 10v7h7M14 7h6M17 4v6\"></path></svg></span><h3>UI/UX Design</h3><p>User research, interface design, prototyping, and design systems for web and mobile products that convert and retain users.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: UI/UX Design</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a></div></div></section>\n<section class=\"section wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Case Studies</span><h2>Real results in retail &amp; e-commerce.</h2></div><div class=\"grid three\"><a class=\"resource-card\" href=\"/case-studies/jewelcrm-retail-chain/\"><div class=\"resource-art\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 3v18h18M7 15l4-5 4 3 6-8\"></path></svg><span>Retail - Jewellery</span><div class=\"art-line\"></div></div><div class=\"resource-content\"><span class=\"small-label\">Retail - Jewellery · India</span><h3>How a jewellery retail chain increased repeat sales by 40% with JewelCRM</h3><p>A multi-store jewellery retail chain was losing repeat customers because follow-ups were manual, inconsi...</p><span class=\"card-link\">Read case study <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></div></a></div></section>\n<section class=\"section wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Solutions</span><h2>Purpose-built for your industry.</h2></div><div class=\"grid two\"><a class=\"card\" href=\"/solutions/retail-pos/\"><h3>Retail Billing Software India</h3><span class=\"card-link\">Explore<span class=\"sr-only\">: Retail Billing Software India</span></span></a><a class=\"card\" href=\"/jewellery-crm-software/\"><h3>Jewellery CRM Software</h3><span class=\"card-link\">Explore<span class=\"sr-only\">: Jewellery CRM Software</span></span></a><a class=\"card\" href=\"/solutions/rfid/\"><h3>RFID Inventory Management System</h3><span class=\"card-link\">Explore<span class=\"sr-only\">: RFID Inventory Management System</span></span></a></div></section><section class=\"cta-section dark\"><div class=\"wrap cta-grid\"><div><span class=\"eyebrow\"><i></i>A conversation is a good place to start</span><h2>A smarter next chapter <br><span>for retail.</span></h2><p>Tell us what could work better.<br>We’ll help you find the intelligent way forward.</p><div class=\"actions\"><a class=\"btn light\" href=\"/contact/\">Talk to our team<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn ghost\" href=\"/contact/\">Send a project brief<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></div></section>"
+}

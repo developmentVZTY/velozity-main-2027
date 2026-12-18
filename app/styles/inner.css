@@ -1,0 +1,5 @@
+/* Everything the imported pages need on top of globals.css; loaded only on those routes. */
+@layer theme, base, legacy, components, utilities;
+@import "./content-base.css" layer(legacy);
+@import "./content.css" layer(components);
+@import "./guide.css" layer(components);

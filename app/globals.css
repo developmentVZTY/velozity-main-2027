@@ -1,0 +1,115 @@
+@layer theme, base, legacy, components, utilities;
+@import "tailwindcss";
+
+/* Design tokens, measured from the reference site (1440px and 390px). */
+@theme {
+  --font-sans: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
+
+  --color-royal: #1746ea;
+  --color-royal-deep: #1d4ed8;
+  --color-royal-soft: #8fa9ff;
+  --color-navy: #01083d;
+  --color-night: #06070a;
+  --color-coal: #292929;
+  --color-ink: #23272e;
+  --color-slate: #5b6475;
+  /* Reference grey is #969696; darkened just enough to pass WCAG AA on white. */
+  --color-muted: #757575;
+  --color-line: #e6eaf2;
+  --color-mist: #f6f7fb;
+  --color-ice: #f7f8ff;
+  --color-sky: #e5edff;
+
+  --shadow-float: 0 20px 40px rgb(23 70 234 / 0.08);
+  --shadow-card: 0 10px 30px rgb(0 0 0 / 0.05);
+
+  --breakpoint-nav: 1200px;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 88px; -webkit-text-size-adjust: 100%; }
+  body { font-family: var(--font-sans); color: var(--color-ink); background: #fff; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-rendering: optimizeLegibility; }
+  h1, h2, h3, h4 { text-wrap: balance; }
+  button { cursor: pointer; }
+  :focus-visible { outline: 2px solid var(--color-royal); outline-offset: 3px; border-radius: 4px; }
+  .on-dark :focus-visible, .on-dark:focus-visible { outline-color: #fff; }
+  ::selection { background: var(--color-royal); color: #fff; }
+}
+
+@layer components {
+  /* Widths: 1232 default, 1280 for image grids, 1216 and 1120 for inset sections. */
+  .container-x { width: 100%; max-width: 1264px; margin-inline: auto; padding-inline: 16px; }
+  .container-wide { width: 100%; max-width: 1312px; margin-inline: auto; padding-inline: 16px; }
+  .container-inset { width: 100%; max-width: 1152px; margin-inline: auto; padding-inline: 16px; }
+  .section-y { padding-block: 48px; }
+
+  .type-hero { font-size: 32px; line-height: 1.12; font-weight: 600; letter-spacing: -0.03em; }
+  .type-section { font-size: 24px; line-height: 1.2; font-weight: 600; }
+  .type-lead { font-size: 14px; line-height: 1.6; letter-spacing: -0.015em; }
+
+  .pill { display: inline-flex; align-items: center; gap: 8px; min-height: 32px; padding: 4px 16px; border-radius: 100px; border: 1px solid rgb(23 70 234 / 0.2); background: #fff; color: var(--color-royal); font-size: 13px; line-height: 1.5; font-weight: 700; text-transform: uppercase; }
+  .pill-on-dark { background: transparent; border-color: rgb(255 255 255 / 0.3); color: #fff; }
+
+  .btn-base { display: inline-flex; align-items: center; justify-content: center; gap: 8px; border-radius: 8px; white-space: nowrap; transition: background-color .25s, color .25s, border-color .25s, box-shadow .25s; }
+  .btn-arrow { transition: transform .25s; }
+  .btn-base:hover .btn-arrow, .card-hover:hover .btn-arrow { transform: translate(2px, -2px); }
+
+  @media (min-width: 640px) {
+    .container-x, .container-wide, .container-inset { padding-inline: 24px; }
+    .container-x { max-width: 1280px; } .container-wide { max-width: 1328px; } .container-inset { max-width: 1168px; }
+  }
+  @media (min-width: 768px) {
+    .section-y { padding-block: 80px; }
+    .type-hero { font-size: 44px; }
+    .type-section { font-size: 32px; }
+    .type-lead { font-size: 18px; }
+    .pill { font-size: 14px; }
+  }
+  @media (min-width: 1280px) { .type-hero { font-size: 52px; } }
+}
+
+/* Entrances. Hidden state only applies once scripting is confirmed, so content
+   is never invisible without JavaScript. */
+.js [data-reveal] { opacity: 0; transform: translateY(20px); transition: opacity .7s cubic-bezier(.2,.7,.2,1), transform .7s cubic-bezier(.2,.7,.2,1); transition-delay: var(--reveal-delay, 0ms); }
+.js [data-reveal].is-in { opacity: 1; transform: none; }
+
+@keyframes marquee { to { transform: translate3d(-50%, 0, 0); } }
+.marquee { display: flex; overflow: hidden; }
+.marquee-track { display: flex; flex-shrink: 0; width: max-content; animation: marquee var(--marquee-duration, 40s) linear infinite; }
+.marquee-reverse .marquee-track { animation-direction: reverse; }
+.marquee:hover .marquee-track, .marquee:focus-within .marquee-track { animation-play-state: paused; }
+.fade-x { mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+
+@keyframes border-run { to { --run: 360deg; } }
+@property --run { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+.border-run { background: conic-gradient(from var(--run), rgb(23 70 234 / .22) 0 62%, #1746ea 82%, rgb(23 70 234 / .22) 100%); animation: border-run 6s linear infinite; }
+
+@keyframes scan { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(112px); } }
+@keyframes fill { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes draw { to { stroke-dashoffset: 0; } }
+@keyframes fade-up { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.fade-up { animation: fade-up .45s cubic-bezier(.2,.7,.2,1) both; animation-delay: var(--d, 0ms); }
+@keyframes ribbon { to { transform: translateX(-160px); } }
+@keyframes pane { from { transform: translateY(10px); } to { transform: translateY(-6px); } }
+
+/* Full-bleed carousels: slides line up with the page container at rest. */
+.carousel { position: relative; display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; --gutter: max(16px, calc((100vw - 1232px) / 2)); padding-inline: var(--gutter); scroll-padding-inline: var(--gutter); }
+.carousel::-webkit-scrollbar { display: none; }
+.carousel-center { padding-inline: max(16px, calc(50vw - 150px)); }
+@media (min-width: 768px) { .carousel-center { padding-inline: calc(50vw - 228px); } }
+
+.cta-surface { background: radial-gradient(60% 90% at 100% 100%, rgb(1 8 61 / .55), transparent), url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44'%3E%3Cpath d='M22 18v8M18 22h8' stroke='%23fff' stroke-opacity='.16'/%3E%3C/svg%3E"), var(--color-royal); }
+
+.faq::details-content { height: 0; overflow: clip; transition: height .3s ease, content-visibility .3s allow-discrete; interpolate-size: allow-keywords; }
+.faq[open]::details-content { height: auto; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+  .marquee { overflow-x: auto; }
+  .marquee-track { animation: none; }
+  .js [data-reveal] { opacity: 1; transform: none; }
+}
+
+@keyframes wall { to { transform: translate3d(0, -50%, 0); } }
+.wall-column { height: max-content; animation: wall 60s linear infinite; }

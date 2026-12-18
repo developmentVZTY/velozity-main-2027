@@ -1,0 +1,39 @@
+{
+ "route": "/terms/",
+ "template": "page",
+ "meta": {
+  "title": "Website Terms of Use | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/terms/",
+  "tags": {
+   "viewport": "width=device-width,initial-scale=1",
+   "description": "Information about the website, illustrative previews, and project scope.",
+   "robots": "index, follow",
+   "theme-color": "#faf9f5",
+   "og:title": "Website terms | Velozity Global",
+   "og:description": "Information about the website, illustrative previews, and project scope.",
+   "og:type": "website",
+   "og:url": "https://www.velozityglobal.com/terms/",
+   "og:site_name": "Velozity Global Solutions",
+   "og:image": "https://www.velozityglobal.com/assets/brand/og-default.png",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Website terms | Velozity Global",
+   "twitter:description": "Information about the website, illustrative previews, and project scope.",
+   "twitter:image": "https://www.velozityglobal.com/assets/brand/og-default.png"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "WebPage",
+   "name": "Website terms",
+   "description": "Information about the website, illustrative previews, and project scope.",
+   "url": "https://www.velozityglobal.com/terms/",
+   "dateModified": "2026-09-22",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Velozity Global Solutions"
+   }
+  }
+ ],
+ "html": "<section class=\"page-hero\"><div class=\"wrap\"><span class=\"eyebrow\"><i></i>Legal</span><h1>Terms of Use</h1><p>The terms governing your use of the Velozity Global Solutions website and services.</p></div></section><section class=\"section wrap narrow prose section-topless\">\n<p><strong>Effective date:</strong> 1 January 2026<br><strong>Last updated:</strong> 2026-09-22</p>\n<p>These Terms of Use (\"Terms\") govern your access to and use of the website <a href=\"/\">www.velozityglobal.com</a> (the \"Website\") operated by Velozity Global Solutions India Private Limited (\"Velozity\", \"we\", \"us\", or \"our\"). By accessing or using the Website, you agree to be bound by these Terms. If you do not agree, you must not use the Website.</p>\n\n<h2>1. About the Website</h2>\n<p>The Website provides information about Velozity's AI products, hardware appliances, software platforms, and engineering services. Content on the Website — including service descriptions, product specifications, case studies, solution blueprints, and pricing indications — is provided for informational purposes only and does not constitute a binding offer, warranty, or guarantee of performance.</p>\n\n<h2>2. No Contractual Obligation</h2>\n<p>Nothing on the Website creates a binding contract for the development, delivery, hosting, support, or licensing of any product or service. All project engagements are governed by separate written agreements that specify scope, deliverables, timelines, fees, intellectual property ownership, confidentiality, and liability terms.</p>\n\n<h2>3. Illustrative Content</h2>\n<p>The Website contains interactive demonstrations, dashboard previews, agent simulations, workflow illustrations, and sample data. These are illustrative examples designed to communicate capabilities and are not:</p>\n<ul><li>Live AI products or production systems</li><li>Completed client case studies (unless explicitly stated)</li><li>Guarantees of specific results, accuracy, or performance</li><li>Representations of actual business data or metrics</li></ul>\n<p>Actual results depend on project scope, data quality, system integrations, operating environment, and other factors specific to each engagement.</p>\n\n<h2>4. Intellectual Property</h2>\n<p>All content on the Website — including text, graphics, logos, icons, images, software, design elements, and the underlying code — is the property of Velozity Global Solutions India Private Limited or its licensors and is protected by applicable intellectual property laws. You may not:</p>\n<ul><li>Reproduce, distribute, modify, or create derivative works from any Website content without prior written consent</li><li>Use our trademarks, logos, or brand elements without authorisation</li><li>Reverse engineer, decompile, or disassemble any software or technology accessible through the Website</li><li>Scrape, crawl, or systematically extract content from the Website for commercial purposes</li></ul>\n\n<h2>5. Third-Party References</h2>\n<p>The Website references third-party technology platforms, tools, and services (including but not limited to AWS, Anthropic, OpenAI, NVIDIA, MongoDB, ElevenLabs, and CrowdStrike). These references indicate technologies that may be used in project delivery and do not imply:</p>\n<ul><li>A formal partnership, joint venture, or certification unless explicitly stated</li><li>Endorsement by the referenced company</li><li>Guaranteed availability or inclusion in any specific project</li></ul>\n\n<h2>6. Hardware Products</h2>\n<p>Hardware product listings, specifications, and images on the Website are subject to change without notice. All hardware purchases are governed by separate purchase agreements that include warranty terms, delivery conditions, return policies, and support arrangements. Product availability may vary by region.</p>\n\n<h2>7. User Conduct</h2>\n<p>When using the Website, you agree not to:</p>\n<ul><li>Use the Website for any unlawful purpose or in violation of any applicable laws</li><li>Attempt to gain unauthorised access to any systems, networks, or data</li><li>Interfere with or disrupt the Website's infrastructure or security features</li><li>Submit false, misleading, or fraudulent information through any forms</li><li>Use automated tools to access the Website in a manner that imposes unreasonable load</li></ul>\n\n<h2>8. Limitation of Liability</h2>\n<p>To the maximum extent permitted by applicable law:</p>\n<ul><li>The Website and its content are provided \"as is\" and \"as available\" without warranties of any kind, whether express, implied, statutory, or otherwise</li><li>Velozity shall not be liable for any indirect, incidental, special, consequential, or punitive damages arising from your use of or inability to use the Website</li><li>Our total liability for any claim related to the Website shall not exceed the amount you paid to us (if any) in the twelve months preceding the claim</li></ul>\n\n<h2>9. Indemnification</h2>\n<p>You agree to indemnify, defend, and hold harmless Velozity, its directors, officers, employees, and agents from any claims, liabilities, damages, losses, or expenses (including legal fees) arising from your use of the Website or violation of these Terms.</p>\n\n<h2>10. Governing Law and Jurisdiction</h2>\n<p>These Terms are governed by and construed in accordance with the laws of India. Any disputes arising from or related to these Terms or the Website shall be subject to the exclusive jurisdiction of the courts in Chennai, Tamil Nadu, India.</p>\n\n<h2>11. Modifications</h2>\n<p>We reserve the right to modify these Terms at any time. Changes will be posted on this page with an updated date. Your continued use of the Website after any modification constitutes acceptance of the revised Terms.</p>\n\n<h2>12. Severability</h2>\n<p>If any provision of these Terms is found to be unenforceable or invalid, that provision shall be limited or eliminated to the minimum extent necessary, and the remaining provisions shall continue in full force and effect.</p>\n\n<h2>13. Contact</h2>\n<p>For questions about these Terms, contact us at:</p>\n<p><strong>Velozity Global Solutions India Private Limited</strong><br>No.43, Padmanaba Nagar, Choolaimedu<br>Chennai, Tamil Nadu 600094, India<br>Email: <a href=\"mailto:contact@velozityglobal.com\">contact@velozityglobal.com</a><br>Phone: <a href=\"tel:+918072064524\">+91 80720 64524</a></p>\n</section>"
+}

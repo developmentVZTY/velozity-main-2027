@@ -1,0 +1,38 @@
+{
+ "route": "/case-studies/",
+ "template": "page",
+ "meta": {
+  "title": "AI & Software Case Studies | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/case-studies/",
+  "tags": {
+   "viewport": "width=device-width,initial-scale=1",
+   "description": "AI and software case studies from Velozity Global: AI receptionist, construction automation, jewellery CRM and the KMF Nandini digital platform, with results.",
+   "theme-color": "#faf9f5",
+   "og:title": "AI & Software Case Studies | Velozity Global",
+   "og:description": "AI and software case studies from Velozity Global: AI receptionist, construction automation, jewellery CRM and the KMF Nandini digital platform, with results.",
+   "og:type": "website",
+   "og:url": "https://www.velozityglobal.com/case-studies/",
+   "robots": "index, follow",
+   "og:site_name": "Velozity Global Solutions",
+   "og:image": "https://www.velozityglobal.com/assets/brand/og-default.png",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "AI & Software Case Studies | Velozity Global",
+   "twitter:description": "AI and software case studies from Velozity Global: AI receptionist, construction automation, jewellery CRM and the KMF Nandini digital platform, with results.",
+   "twitter:image": "https://www.velozityglobal.com/assets/brand/og-default.png"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "WebPage",
+   "name": "Case Studies",
+   "description": "AI and software case studies from Velozity Global: AI receptionist, construction automation, jewellery CRM and the KMF Nandini digital platform, with results.",
+   "url": "https://www.velozityglobal.com/case-studies/",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Velozity Global"
+   }
+  }
+ ],
+ "html": "<section class=\"page-hero\"><div class=\"wrap\"><span class=\"eyebrow\"><i></i>Case Studies</span><h1>AI and software case studies. <br><span>Real projects. Measurable results.</span></h1><p>See how businesses use our products and services to solve real problems.</p></div></section><section class=\"section wrap section-topless\"><div class=\"grid three\"><a class=\"resource-card\" href=\"/case-studies/kmf-nandini/\"><div class=\"resource-art\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 3v18h18M7 15l4-5 4 3 6-8\"></path></svg><span>Government &amp; Co-operatives</span><div class=\"art-line\"></div></div><div class=\"resource-content\"><span class=\"small-label\">Government &amp; Co-operatives · Karnataka, India</span><h3>We build and run the digital platform behind KMF Nandini</h3><p>Bilingual website, Strapi CMS, and KMF-MIS platform for Karnataka's largest dairy co-operative with 16 milk unions and ...</p><span class=\"card-link\">Read case study <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></div></a><a class=\"resource-card\" href=\"/case-studies/jewelcrm-retail-chain/\"><div class=\"resource-art\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 3v18h18M7 15l4-5 4 3 6-8\"></path></svg><span>Retail - Jewellery</span><div class=\"art-line\"></div></div><div class=\"resource-content\"><span class=\"small-label\">Retail - Jewellery · India</span><h3>How a jewellery retail chain increased repeat sales by 40% with JewelCRM</h3><p>A multi-store jewellery retail chain was losing repeat customers because follow-ups were manual, inconsi...</p><span class=\"card-link\">Read case study <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></div></a><a class=\"resource-card\" href=\"/case-studies/ai-receptionist-healthcare/\"><div class=\"resource-art\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 3v18h18M7 15l4-5 4 3 6-8\"></path></svg><span>Healthcare</span><div class=\"art-line\"></div></div><div class=\"resource-content\"><span class=\"small-label\">Healthcare · UAE</span><h3>How a multi-specialty clinic reduced missed appointments by 55% with AI Receptionist</h3><p>A multi-specialty clinic in the UAE was losing patients due to unanswered calls during peak hours and after busin...</p><span class=\"card-link\">Read case study <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></div></a><a class=\"resource-card\" href=\"/case-studies/construction-project-automation/\"><div class=\"resource-art\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 3v18h18M7 15l4-5 4 3 6-8\"></path></svg><span>Construction</span><div class=\"art-line\"></div></div><div class=\"resource-content\"><span class=\"small-label\">Construction · India</span><h3>How a construction firm cut estimation time by 70% with QuotationBox and SiteTrack</h3><p>A mid-sized construction company managing multiple active sites was spending 2-3 days preparing each Bill of Qua...</p><span class=\"card-link\">Read case study <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></div></a></div></section><section class=\"cta-section dark\"><div class=\"wrap cta-grid\"><div><span class=\"eyebrow\"><i></i>A conversation is a good place to start</span><h2>Your next big idea. <br><span>Let’s make it work.</span></h2><p>Tell us what could work better.<br>We’ll help you find the intelligent way forward.</p><div class=\"actions\"><a data-track=\"case_study_cta_click\" class=\"btn light\" href=\"/contact/\">Talk to our team<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a data-track=\"case_study_cta_click\" class=\"btn ghost\" href=\"/contact/\">Send a project brief<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></div></section>"
+}

@@ -1,0 +1,115 @@
+{
+ "route": "/studio/guides/instagram-carousel-template/",
+ "template": "guide",
+ "meta": {
+  "title": "Instagram Carousel Template: Our Setup | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/studio/guides/instagram-carousel-template/",
+  "tags": {
+   "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+   "description": "Build an Instagram carousel template your whole team can use: the exact sizes, grid, type scale and slide types we set up in Figma and Canva for brands.",
+   "robots": "index, follow, max-image-preview:large",
+   "og:type": "article",
+   "og:site_name": "Velozity Global",
+   "og:title": "How to Build an Instagram Carousel Template in Figma or Canva (Our Studio Setup)",
+   "og:description": "Build an Instagram carousel template your whole team can use: the exact sizes, grid, type scale and slide types we set up in Figma and Canva for brands.",
+   "og:url": "https://www.velozityglobal.com/studio/guides/instagram-carousel-template/",
+   "og:image": "https://www.velozityglobal.com/studio/assets/og/instagram-carousel-template.jpg",
+   "og:image:width": "1200",
+   "og:image:height": "630",
+   "og:image:alt": "How to Build an Instagram Carousel Template in Figma or Canva (Our Studio Setup)",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "How to Build an Instagram Carousel Template in Figma or Canva (Our Studio Setup)",
+   "twitter:description": "Build an Instagram carousel template your whole team can use: the exact sizes, grid, type scale and slide types we set up in Figma and Canva for brands.",
+   "twitter:image": "https://www.velozityglobal.com/studio/assets/og/instagram-carousel-template.jpg",
+   "theme-color": "#0A0A0B"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "BlogPosting",
+   "headline": "How to Build an Instagram Carousel Template in Figma or Canva (Our Studio Setup)",
+   "description": "Build an Instagram carousel template your whole team can use: the exact sizes, grid, type scale and slide types we set up in Figma and Canva for brands.",
+   "datePublished": "2026-12-15",
+   "dateModified": "2026-12-15",
+   "mainEntityOfPage": "https://www.velozityglobal.com/studio/guides/instagram-carousel-template/",
+   "keywords": "instagram carousel template",
+   "image": "https://www.velozityglobal.com/studio/assets/og/instagram-carousel-template.jpg",
+   "author": {
+    "@type": "Organization",
+    "name": "Velozity Global"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Velozity Global",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://www.velozityglobal.com/studio/assets/brand/velozity-icon-512.png"
+    }
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/studio/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://www.velozityglobal.com/studio/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "How to Build an Instagram Carousel Template in Figma or Canva (Our Studio Setup)",
+     "item": "https://www.velozityglobal.com/studio/guides/instagram-carousel-template/"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What size is an Instagram carousel template?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Most brands now design at 1080 × 1350 px (4:5) or 1080 × 1440 px (3:4). Both are portrait and fill more of the feed than square. Pick one and keep every slide in the carousel the same size, because the first slide sets the shape for the rest."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is Figma or Canva better for carousel templates?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Figma gives designers more control and better systems, so it suits brands with an in-house or agency designer. Canva is easier for non-designers and quicker to hand over. Plenty of brands use both: the master system in Figma, a simplified working version in Canva."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How many slides should a carousel template include?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Five core slide types cover most needs: cover, text, visual, list and CTA. You'll duplicate and rearrange them to make carousels of any length. Adding too many types makes the template harder to use and the feed less consistent."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I use a free template for my brand's carousels?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You can, as a starting point. Swap in your fonts and colours, adjust the margins and type sizes to suit your real copy, and check the template's licence terms. A free template used as-is will look like everyone else's feed who downloaded it too."
+     }
+    }
+   ]
+  }
+ ],
+ "html": "<header class=\"wrap post-head\">\n      <div class=\"post-head__inner\">\n        <ol class=\"crumbs\"><li><a href=\"/studio/\">Home</a></li><li><a href=\"/studio/guides/\">Guides</a></li><li>Carousels</li></ol>\n        <span class=\"chip-cat\">Carousels</span>\n        <h1 class=\"post-title\">How to Build an Instagram Carousel Template in Figma or Canva (Our Studio Setup)</h1>\n        <p class=\"post-dek\">Downloadable templates look great until you add your own words. Here's the template spec we build for brands, and how to recreate it in Figma or Canva in an afternoon.</p>\n        <div class=\"post-meta\">\n          <span class=\"post-meta__by\"><img src=\"/studio/assets/brand/velozity-icon-512.png\" alt=\"\" width=\"34\" height=\"34\">Velozity Global Studio</span>\n          <span>Updated 15 December 2026</span>\n          <span>7 min read</span>\n        </div>\n      </div>\n      <div class=\"post-hero\">\n        <div class=\"post-hero__bg\" style=\"background-image:url('../../assets/work/full/emerald-noir-01.webp')\"></div>\n        <img src=\"/studio/assets/work/full/emerald-noir-01.webp\" alt=\"The Tools We Love · Cover for UpDraft Agency\" width=\"736\" height=\"920\" loading=\"lazy\">\n        <span class=\"post-hero__label\">A carousel cover built from a five-slide-type template, the same frame carried through every page</span>\n      </div>\n    </header>\n    <div class=\"wrap post-layout\">\n      <nav class=\"toc\" aria-label=\"On this page\">\n        <p class=\"toc__title\">On this page</p>\n        <ol><li><a href=\"#the-instagram-carousel-template-spec\">The Instagram carousel template spec</a></li><li><a href=\"#the-five-slide-types-you-actually-need\">The five slide types you actually need</a></li><li><a href=\"#building-it-in-figma\">Building it in Figma</a></li><li><a href=\"#building-it-in-canva\">Building it in Canva</a></li><li><a href=\"#stress-test-the-template-before-rolling-it-out\">Stress-test the template before rolling it out</a></li><li><a href=\"#keeping-the-template-alive\">Keeping the template alive</a></li><li><a href=\"#frequently-asked-questions\">Frequently asked questions</a></li></ol>\n        <div class=\"toc__progress\" aria-hidden=\"true\"><i></i></div>\n      </nav>\n      <article class=\"prose\" id=\"article\">\n        \n        <p>Here's the problem with most free carousel templates: they're designed around placeholder text that's exactly the right length. Paste in your real headline, which is twice as long, and the whole layout falls over.</p>\n<p>A good <strong>Instagram carousel template</strong> isn't a pretty set of slides. It's a set of rules: a grid, a type scale, a handful of slide types and some guardrails, so anyone on your team can make a new carousel that looks like your brand without starting from scratch.</p>\n<p>This is the setup our designers use when we build templates for clients. You can recreate it yourself in Figma or Canva. We've written it as a spec rather than a download, because a template built on your fonts and colours will always beat a generic one.</p>\n<h2 id=\"the-instagram-carousel-template-spec\">The Instagram carousel template spec</h2>\n<p>Start with the boring decisions. They're the ones that make everything else easy.</p>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>Setting</th>\n<th>Our default</th>\n<th>Why</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Canvas</td>\n<td>1080 × 1350 px (4:5) or 1080 × 1440 px (3:4)</td>\n<td>Portrait fills more of the feed. Instagram's profile grid <a href=\"https://www.kapwing.com/resources/instagrams-new-grid-layout-size-and-dimensions-2025/\">now previews posts in a taller 3:4 crop</a>, so check your cover there</td>\n</tr>\n<tr>\n<td>Outer margin</td>\n<td>80–96 px</td>\n<td>Keeps text clear of the edges and the page indicator</td>\n</tr>\n<tr>\n<td>Grid</td>\n<td>6 columns, 24 px gutters</td>\n<td>Flexible enough for text, image and split layouts</td>\n</tr>\n<tr>\n<td>Safe area for the cover headline</td>\n<td>Central zone, away from top and bottom</td>\n<td>Protects the headline if the grid crops the cover</td>\n</tr>\n<tr>\n<td>Headline size</td>\n<td>72–110 px</td>\n<td>Readable on the profile grid as a thumbnail</td>\n</tr>\n<tr>\n<td>Body size</td>\n<td>32–40 px</td>\n<td>Readable on a phone without zooming</td>\n</tr>\n<tr>\n<td>Max words per slide</td>\n<td>Around 30</td>\n<td>If it's more, it's two slides</td>\n</tr>\n<tr>\n<td>Colours</td>\n<td>1 background, 1 text, 1 accent, 1 alternate background</td>\n<td>Enough variety to pace a carousel, not enough to get messy</td>\n</tr>\n<tr>\n<td>Page indicator</td>\n<td>Small, same corner every slide</td>\n<td>Tells people there's more and how much</td>\n</tr>\n</tbody>\n</table></div>\n<p>Pick one canvas size and stick with it. Mixing 4:5 and 3:4 in the same feed makes your grid look uneven.</p>\n<h2 id=\"the-five-slide-types-you-actually-need\">The five slide types you actually need</h2>\n<p>Most brand carousels can be built from five slide types. More than that and people start picking at random.</p>\n<ol>\n<li><strong>Cover.</strong> Big headline, optional subhead, a visual cue that there's more. Logo small or absent.</li>\n<li><strong>Text slide.</strong> A headline and two or three lines of body. The workhorse.</li>\n<li><strong>Visual slide.</strong> A product shot, photo or diagram with a short caption.</li>\n<li><strong>List or step slide.</strong> A numbered item with a short explanation. Use it for routines, how-tos and checklists.</li>\n<li><strong>CTA slide.</strong> A different background colour, one action, your handle. It should look different from everything before it.</li>\n</ol>\n<p>Optional extras, if your content needs them: a quote slide, a comparison slide and a data slide with a chart.</p>\n<figure class=\"media\"><div class=\"media__frame\"><img src=\"/studio/assets/work/full/emerald-noir-05.webp\" alt=\"Zapier, n8n, Cursor &amp; Claude for UpDraft Agency\" width=\"736\" height=\"920\" loading=\"lazy\"></div><figcaption><strong>A list-style content slide.</strong> The same margins, footer and type scale as the cover, so the carousel reads as one piece.</figcaption></figure>\n<h2 id=\"building-it-in-figma\">Building it in Figma</h2>\n<p>Figma is our default because it handles systems well and it's easy to keep everything consistent across dozens of carousels.</p>\n<ol>\n<li><strong>Set up styles first.</strong> Create colour styles and text styles (cover headline, slide headline, body, caption, footer) before you design a single slide.</li>\n<li><strong>Build a layout grid</strong> on a 1080 px-wide frame using the columns and margins above, and save it as a grid style.</li>\n<li><strong>Make each slide type a component.</strong> Use auto layout inside each component so text boxes grow and push other elements down rather than overlapping them.</li>\n<li><strong>Add variants</strong> for light and dark backgrounds, and for \"with image\" and \"without image\".</li>\n<li><strong>Build the footer as its own component</strong>: handle, page number, a small arrow. Nest it in every slide type.</li>\n<li><strong>Lay out a carousel as a horizontal row of frames</strong> with no gap between them. That lets you design elements that bleed from one slide into the next, a trick that encourages swiping.</li>\n<li><strong>Publish it as a library</strong> so your team pulls from the same source and updates flow through.</li>\n</ol>\n<p>Export each frame as PNG at 1x (it's already 1080 px wide) or JPG at high quality. Name frames 01, 02, 03 so they upload in order.</p>\n<h2 id=\"building-it-in-canva\">Building it in Canva</h2>\n<p>Canva is the better choice if non-designers on your team will make most carousels. It's less precise, but much easier to hand over.</p>\n<ol>\n<li><strong>Set up a Brand Kit</strong> with your fonts, colours and logo, if your plan includes it. This is what stops people picking random fonts.</li>\n<li><strong>Create a custom-size design</strong> at your chosen canvas size, and add one page per slide type.</li>\n<li><strong>Lock the structural elements</strong> (margins, footer, background shapes) so people can't nudge them by accident.</li>\n<li><strong>Use clearly named placeholder text</strong> like \"Headline: max 8 words\" instead of lorem ipsum. It quietly teaches the rules.</li>\n<li><strong>Save it as a template</strong> and share it with the team, so every new carousel starts from a copy.</li>\n<li><strong>For bleed effects</strong>, design a wide canvas and split it into slides afterwards with a separate tool, or keep cross-slide elements simple.</li>\n</ol>\n<p>Download as PNG for best text sharpness. If you're also posting to LinkedIn, download the same design as a PDF; our guide to <a href=\"/studio/guides/linkedin-carousel-design/\">LinkedIn carousel design</a> covers the specs there.</p>\n<aside class=\"cta-inline\"><div><p class=\"cta-inline__t\">Want this made for your brand?</p><p class=\"cta-inline__s\">Tell us what you're launching. You'll get ideas, a timeline and a quote within one business day.</p></div><a class=\"btn\" href=\"/studio/#contact\" data-open-brief=\"\">Get a quote <span class=\"btn__arrow\" aria-hidden=\"true\">→</span></a></aside>\n<h2 id=\"stress-test-the-template-before-rolling-it-out\">Stress-test the template before rolling it out</h2>\n<p>Before anyone uses it for real, try to break it:</p>\n<ul>\n<li><strong>The long-headline test.</strong> Paste in the longest headline you'd realistically write. Does it still fit at a readable size?</li>\n<li><strong>The no-image test.</strong> Does the visual slide still work without a great photo?</li>\n<li><strong>The grid test.</strong> Upload a test carousel to a private or archive account and check the cover on the profile grid.</li>\n<li><strong>The phone test.</strong> View every slide on an actual phone at arm's length. If you squint, the body text is too small.</li>\n<li><strong>The new-person test.</strong> Hand it to someone who didn't build it and ask them to make a carousel. Watch where they get stuck.</li>\n</ul>\n<h2 id=\"keeping-the-template-alive\">Keeping the template alive</h2>\n<p>Templates drift. Six months in, someone's added a new font, the accent colour has three shades and the footer has moved. A few habits help:</p>\n<ul>\n<li>Keep one owner for the template file.</li>\n<li>Review it quarterly, and add new slide types only when a real post needs one.</li>\n<li>Write a one-page usage guide. If you don't have social rules in your brand guidelines, this is a good time to add them.</li>\n<li>Keep the feed in mind. A template that looks great as a single post can still make your grid feel repetitive. Our piece on Instagram feed design covers how to pace it.</li>\n</ul>\n<p>If you're planning a recurring educational series, there's a more detailed system in our guide to building an educational carousel series. And if you'd rather skip the setup, our team builds carousel templates in Figma or Canva for brands, designed around your identity and handed over with the source files.</p>\n<h2 id=\"frequently-asked-questions\">Frequently asked questions</h2><div class=\"faq\"><details><summary>What size is an Instagram carousel template?</summary><div class=\"faq__a\"><p>Most brands now design at 1080 × 1350 px (4:5) or 1080 × 1440 px (3:4). Both are portrait and fill more of the feed than square. Pick one and keep every slide in the carousel the same size, because the first slide sets the shape for the rest.</p></div></details><details><summary>Is Figma or Canva better for carousel templates?</summary><div class=\"faq__a\"><p>Figma gives designers more control and better systems, so it suits brands with an in-house or agency designer. Canva is easier for non-designers and quicker to hand over. Plenty of brands use both: the master system in Figma, a simplified working version in Canva.</p></div></details><details><summary>How many slides should a carousel template include?</summary><div class=\"faq__a\"><p>Five core slide types cover most needs: cover, text, visual, list and CTA. You'll duplicate and rearrange them to make carousels of any length. Adding too many types makes the template harder to use and the feed less consistent.</p></div></details><details><summary>Can I use a free template for my brand's carousels?</summary><div class=\"faq__a\"><p>You can, as a starting point. Swap in your fonts and colours, adjust the margins and type sizes to suit your real copy, and check the template's licence terms. A free template used as-is will look like everyone else's feed who downloaded it too.</p></div></details></div>\n        <div class=\"author\"><img src=\"/studio/assets/brand/velozity-icon-512.png\" alt=\"\" width=\"54\" height=\"54\"><p><b>Written by the Velozity Global studio</b>Designers, editors and AI video producers who make launch videos, product ads, carousels and brand identities for brands that move fast.</p></div>\n      </article>\n      <aside class=\"side-cta\" aria-label=\"Work with us\">\n        <span class=\"chip-cat\">Work with us</span>\n        <h3>Get AI video and design made for your brand</h3>\n        <p>Launch videos, AI product films, carousels and brand identities, made by hand, with AI, or both.</p>\n        <ul><li>Reply within one business day</li><li>Ideas, timeline and a quote</li><li>AI and non-AI production</li></ul>\n        <a class=\"btn btn--accent\" href=\"/studio/#contact\" data-open-brief=\"\">Start a project <span class=\"btn__arrow\" aria-hidden=\"true\">→</span></a>\n      </aside>\n    </div>\n    <section class=\"related\" aria-labelledby=\"rel-title\">\n      <div class=\"wrap\">\n        <div class=\"related__head\"><h2 id=\"rel-title\">Keep reading</h2><a class=\"btn btn--ghost btn--sm\" href=\"/studio/guides/\">All guides</a></div>\n        <div class=\"post-cards\"><a class=\"post-card\" href=\"/studio/guides/carousel-design-service/\" data-cat=\"Carousels\" data-text=\"should you outsource carousel design? costs and what to expect thinking about a carousel design service? what outsourcing costs, what drives the price, what a good studio delivers and when you should keep it in-house. carousel design service carousels\">\n        <div class=\"post-card__img\"><img src=\"/studio/assets/work/thumb/fintech-green-01.webp\" alt=\"\" width=\"480\" height=\"640\" loading=\"lazy\"></div>\n        <div class=\"post-card__body\">\n          <span class=\"post-card__cat\">Carousels</span>\n          <h3>Should You Outsource Carousel Design? Costs and What to Expect</h3>\n          <p>Thinking about a carousel design service? What outsourcing costs, what drives the price, what a good studio delivers and when you should keep it in-house.</p>\n          <span class=\"post-card__meta\">6 min read</span>\n        </div>\n      </a><a class=\"post-card\" href=\"/studio/guides/carousel-posts-that-convert/\" data-cat=\"Carousels\" data-text=\"anatomy of a carousel that converts: hook, story, cta slide how carousel posts that convert are built, slide by slide: the hook, the second-slide reframe, the story in the middle, the proof and a cta slide people act on. carousel posts that convert carousels\">\n        <div class=\"post-card__img\"><img src=\"/studio/assets/work/thumb/athletic-pulse-11.webp\" alt=\"\" width=\"480\" height=\"600\" loading=\"lazy\"></div>\n        <div class=\"post-card__body\">\n          <span class=\"post-card__cat\">Carousels</span>\n          <h3>Anatomy of a Carousel That Converts: Hook, Story, CTA Slide</h3>\n          <p>How carousel posts that convert are built, slide by slide: the hook, the second-slide reframe, the story in the middle, the proof and a CTA slide people act on.</p>\n          <span class=\"post-card__meta\">7 min read</span>\n        </div>\n      </a><a class=\"post-card\" href=\"/studio/guides/instagram-carousel-ideas-for-brands/\" data-cat=\"Carousels\" data-text=\"30 instagram carousel ideas for brands that get saves and sales 30 instagram carousel ideas for brands, sorted by the job they do: earning saves, getting sent to friends, building trust and selling. with slide counts. instagram carousel ideas for brands carousels\">\n        <div class=\"post-card__img\"><img src=\"/studio/assets/work/thumb/amber-fragrance-01.webp\" alt=\"\" width=\"480\" height=\"640\" loading=\"lazy\"></div>\n        <div class=\"post-card__body\">\n          <span class=\"post-card__cat\">Carousels</span>\n          <h3>30 Instagram Carousel Ideas for Brands That Get Saves and Sales</h3>\n          <p>30 Instagram carousel ideas for brands, sorted by the job they do: earning saves, getting sent to friends, building trust and selling. With slide counts.</p>\n          <span class=\"post-card__meta\">8 min read</span>\n        </div>\n      </a></div>\n      </div>\n    </section>\n    <section class=\"end-cta\">\n      <div class=\"wrap\">\n        <h2>Ready to <em>launch</em> something people actually watch?</h2>\n        <p>AI video, videography and design for launches, products and feeds. Tell us what you're building.</p>\n        <a class=\"btn btn--accent\" href=\"/studio/#contact\" data-open-brief=\"\">Start a project <span class=\"btn__arrow\" aria-hidden=\"true\">→</span></a>\n      </div>\n    </section>"
+}

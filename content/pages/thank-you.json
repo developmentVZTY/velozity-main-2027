@@ -1,0 +1,39 @@
+{
+ "route": "/thank-you/",
+ "template": "page",
+ "meta": {
+  "title": "Thank You | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/thank-you/",
+  "tags": {
+   "viewport": "width=device-width,initial-scale=1",
+   "description": "Thank you for contacting Velozity Global. Your enquiry has been received and our team will get back to you shortly with next steps for your project.",
+   "robots": "noindex, nofollow",
+   "theme-color": "#faf9f5",
+   "og:title": "Thank you | Velozity Global",
+   "og:description": "Thank you for contacting Velozity Global. Your enquiry has been received and our team will get back to you shortly with next steps for your project.",
+   "og:type": "website",
+   "og:url": "https://www.velozityglobal.com/thank-you/",
+   "og:site_name": "Velozity Global Solutions",
+   "og:image": "https://www.velozityglobal.com/assets/brand/og-default.png",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Thank you | Velozity Global",
+   "twitter:description": "Thank you for contacting Velozity Global. Your enquiry has been received and our team will get back to you shortly with next steps for your project.",
+   "twitter:image": "https://www.velozityglobal.com/assets/brand/og-default.png"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "WebPage",
+   "name": "Thank you",
+   "description": "Thank you for contacting Velozity Global. Your enquiry has been received and our team will get back to you shortly with next steps for your project.",
+   "url": "https://www.velozityglobal.com/thank-you/",
+   "dateModified": "2026-09-22",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Velozity Global Solutions"
+   }
+  }
+ ],
+ "html": "<section class=\"section wrap narrow\" style=\"text-align:center;padding-top:120px\"><h1>Thank you</h1><p style=\"font-size:17px;color:#5b6475;margin:20px 0 32px\">Your enquiry has been received. We'll be in touch within one business day.</p><a class=\"btn\" href=\"/\">Back to home<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn secondary\" href=\"/services/\">Explore our services<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></section>"
+}

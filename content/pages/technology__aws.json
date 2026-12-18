@@ -1,0 +1,62 @@
+{
+ "route": "/technology/aws/",
+ "template": "page",
+ "meta": {
+  "title": "AWS Consulting Services in India | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/technology/aws/",
+  "tags": {
+   "viewport": "width=device-width,initial-scale=1",
+   "description": "AWS consulting and cloud engineering services in India: architecture, data, application modernisation and ongoing operating support for workloads on AWS.",
+   "robots": "index, follow",
+   "theme-color": "#faf9f5",
+   "og:title": "AWS engineering | Velozity Global",
+   "og:description": "AWS consulting and cloud engineering services in India: architecture, data, application modernisation and ongoing operating support for workloads on AWS.",
+   "og:type": "website",
+   "og:url": "https://www.velozityglobal.com/technology/aws/",
+   "og:site_name": "Velozity Global Solutions",
+   "og:image": "https://www.velozityglobal.com/assets/brand/og-default.png",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "AWS engineering | Velozity Global",
+   "twitter:description": "AWS consulting and cloud engineering services in India: architecture, data, application modernisation and ongoing operating support for workloads on AWS.",
+   "twitter:image": "https://www.velozityglobal.com/assets/brand/og-default.png"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "WebPage",
+   "name": "AWS engineering",
+   "description": "AWS consulting and cloud engineering services in India: architecture, data, application modernisation and ongoing operating support for workloads on AWS.",
+   "url": "https://www.velozityglobal.com/technology/aws/",
+   "dateModified": "2026-09-22",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Velozity Global Solutions"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Technology",
+     "item": "https://www.velozityglobal.com/technology/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "AWS Consulting Services in India"
+    }
+   ]
+  }
+ ],
+ "html": "<section class=\"page-hero\"><div class=\"wrap\"><div class=\"breadcrumbs\"><a href=\"/\">Home</a><span>/</span><a href=\"/technology/\">Technology</a><span>/</span><span aria-current=\"page\">AWS</span></div><span class=\"eyebrow\"><i></i>Building with AWS</span><h1>AWS consulting and cloud engineering. <br><span>Your cloud foundation. Built around your workload.</span></h1><p>Architecture, data, application modernization, and operating support for organizations building on AWS.</p><div class=\"actions\"><a class=\"btn\" href=\"/contact/\">Talk to our team<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn secondary\" href=\"/use-cases/\">Explore use cases<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></section><section class=\"section wrap section-topless\"><p class=\"fit-note\">These pages describe technology capabilities, not vendor partnership status or certifications.</p><div class=\"grid three\"><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 18a5 5 0 0 1-1-10 7 7 0 0 1 13-1 5.5 5.5 0 0 1 0 11H6z\"></path></svg></span><h3>Cloud and data foundations</h3><p>Plan environments, identity, networking, data pipelines, and workload boundaries.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 18a5 5 0 0 1-1-10 7 7 0 0 1 13-1 5.5 5.5 0 0 1 0 11H6z\"></path></svg></span><h3>AI application delivery</h3><p>Connect model services, knowledge, and business tools in an application your team can operate.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 18a5 5 0 0 1-1-10 7 7 0 0 1 13-1 5.5 5.5 0 0 1 0 11H6z\"></path></svg></span><h3>Managed operations</h3><p>Establish observability, maintenance, recovery, and resource review routines.</p></article></div></section><section class=\"section dark\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>The surrounding engineering</span><h2>Bring the complete workflow together.</h2></div><div class=\"grid three\"><a class=\"card \" href=\"/services/cloud-transformation/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 18a5 5 0 0 1-1-10 7 7 0 0 1 13-1 5.5 5.5 0 0 1 0 11H6z\"></path></svg></span><h3>Cloud transformation</h3><p>Build infrastructure for what comes next.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Cloud transformation</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card \" href=\"/services/data-engineering/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 6c0-4 16-4 16 0s-16 4-16 0zM4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0\"></path></svg></span><h3>Data engineering &amp; analytics</h3><p>Give intelligence a dependable foundation.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Data engineering &amp; analytics</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card \" href=\"/services/managed-cloud-operations/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 3h18v7H3zM3 14h18v7H3zM7 6h1M7 17h1\"></path></svg></span><h3>Managed cloud operations</h3><p>A steadier foundation for your team.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Managed cloud operations</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a></div></div></section><section class=\"cta-section dark\"><div class=\"wrap cta-grid\"><div><span class=\"eyebrow\"><i></i>A conversation is a good place to start</span><h2>Your next big idea. <br><span>Let’s make it work.</span></h2><p>Tell us what could work better.<br>We'll help you find the intelligent way forward.</p><div class=\"actions\"><a class=\"btn light\" href=\"/contact/\">Talk to our team<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn ghost\" href=\"/inquiry/\">Send a project brief<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></div></section>"
+}

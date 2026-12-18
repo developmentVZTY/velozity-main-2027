@@ -1,0 +1,115 @@
+{
+ "route": "/studio/guides/social-media-management-packages/",
+ "template": "guide",
+ "meta": {
+  "title": "Social Media Management Packages | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/studio/guides/social-media-management-packages/",
+  "tags": {
+   "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+   "description": "Social media management packages are sold by post count. Here's what 8, 12 and 20 posts a month realistically include, what gets cut, and which tier fits you.",
+   "robots": "index, follow, max-image-preview:large",
+   "og:type": "article",
+   "og:site_name": "Velozity Global",
+   "og:title": "Social Media Management Packages and What 8, 12 or 20 Posts a Month Really Buy",
+   "og:description": "Social media management packages are sold by post count. Here's what 8, 12 and 20 posts a month realistically include, what gets cut, and which tier fits you.",
+   "og:url": "https://www.velozityglobal.com/studio/guides/social-media-management-packages/",
+   "og:image": "https://www.velozityglobal.com/studio/assets/og/social-media-management-packages.jpg",
+   "og:image:width": "1200",
+   "og:image:height": "630",
+   "og:image:alt": "Social Media Management Packages and What 8, 12 or 20 Posts a Month Really Buy",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Social Media Management Packages and What 8, 12 or 20 Posts a Month Really Buy",
+   "twitter:description": "Social media management packages are sold by post count. Here's what 8, 12 and 20 posts a month realistically include, what gets cut, and which tier fits you.",
+   "twitter:image": "https://www.velozityglobal.com/studio/assets/og/social-media-management-packages.jpg",
+   "theme-color": "#0A0A0B"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "BlogPosting",
+   "headline": "Social Media Management Packages and What 8, 12 or 20 Posts a Month Really Buy",
+   "description": "Social media management packages are sold by post count. Here's what 8, 12 and 20 posts a month realistically include, what gets cut, and which tier fits you.",
+   "datePublished": "2026-12-07",
+   "dateModified": "2026-12-07",
+   "mainEntityOfPage": "https://www.velozityglobal.com/studio/guides/social-media-management-packages/",
+   "keywords": "social media management packages",
+   "image": "https://www.velozityglobal.com/studio/assets/og/social-media-management-packages.jpg",
+   "author": {
+    "@type": "Organization",
+    "name": "Velozity Global"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Velozity Global",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://www.velozityglobal.com/studio/assets/brand/velozity-icon-512.png"
+    }
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/studio/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://www.velozityglobal.com/studio/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Social Media Management Packages and What 8, 12 or 20 Posts a Month Really Buy",
+     "item": "https://www.velozityglobal.com/studio/guides/social-media-management-packages/"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Are 8 posts a month enough?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "For keeping a profile current and trustworthy, yes. For growing an audience or driving sales from organic social alone, it's usually too few, especially on video-first platforms. Many businesses start at 8 and step up once they know which formats work."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do stories count towards the post total?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It depends on the provider, which is why you should ask. Some packages include stories on top of feed posts, some count them inside the total, and some don't include them at all. Get it in writing."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I mix tiers, like more video and fewer static posts?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A good agency will let you. Post-count tiers are a convenient starting point, but swapping several static posts for a couple of extra Reels is a common and sensible change. Expect the price to reflect the extra production time."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long should I commit to a package?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Three months is a fair minimum to judge results. Many agencies ask for that as an initial term, then move to monthly rolling. Be cautious of long lock-ins without a clear exit clause."
+     }
+    }
+   ]
+  }
+ ],
+ "html": "<header class=\"wrap post-head\">\n      <div class=\"post-head__inner\">\n        <ol class=\"crumbs\"><li><a href=\"/studio/\">Home</a></li><li><a href=\"/studio/guides/\">Guides</a></li><li>Social Media</li></ol>\n        <span class=\"chip-cat\">Social Media</span>\n        <h1 class=\"post-title\">Social Media Management Packages and What 8, 12 or 20 Posts a Month Really Buy</h1>\n        <p class=\"post-dek\">Post count is the headline on almost every package, and it's the least useful number on the page. Here's how to read the tiers properly.</p>\n        <div class=\"post-meta\">\n          <span class=\"post-meta__by\"><img src=\"/studio/assets/brand/velozity-icon-512.png\" alt=\"\" width=\"34\" height=\"34\">Velozity Global Studio</span>\n          <span>Updated 7 December 2026</span>\n          <span>6 min read</span>\n        </div>\n      </div>\n      <div class=\"post-hero\">\n        <div class=\"post-hero__bg\" style=\"background-image:url('../../assets/work/full/fintech-green-01.webp')\"></div>\n        <img src=\"/studio/assets/work/full/fintech-green-01.webp\" alt=\"Social Media Design · Cover for Proofboard\" width=\"736\" height=\"981\" loading=\"lazy\">\n        <span class=\"post-hero__label\">Cover slide for a social media design series, built as the opening frame of a carousel</span>\n      </div>\n    </header>\n    <div class=\"wrap post-layout\">\n      <nav class=\"toc\" aria-label=\"On this page\">\n        <p class=\"toc__title\">On this page</p>\n        <ol><li><a href=\"#why-post-count-became-the-unit\">Why post count became the unit</a></li><li><a href=\"#8-posts-a-month-the-presence-package\">8 posts a month: the presence package</a></li><li><a href=\"#12-posts-a-month-the-working-package\">12 posts a month: the working package</a></li><li><a href=\"#20-posts-a-month-the-growth-package\">20 posts a month: the growth package</a></li><li><a href=\"#reading-the-tiers-side-by-side\">Reading the tiers side by side</a></li><li><a href=\"#what-a-package-should-always-include-whatever-the-tier\">What a package should always include, whatever the tier</a></li><li><a href=\"#how-to-choose-your-tier\">How to choose your tier</a></li><li><a href=\"#frequently-asked-questions\">Frequently asked questions</a></li></ol>\n        <div class=\"toc__progress\" aria-hidden=\"true\"><i></i></div>\n      </nav>\n      <article class=\"prose\" id=\"article\">\n        \n        <p>Almost every agency sells social media management packages the same way: a Starter tier with 8 posts a month, a Growth tier with 12, a Pro tier with 20 or so. It's a tidy way to compare, and it hides nearly everything that decides whether the package works.</p>\n<p>Twelve static quote graphics and twelve pieces that include four Reels and two carousels are both \"12 posts\". They are not the same job, they don't take the same hours, and they won't get the same results. So before you pick a tier, it helps to know what each one usually means once you open it up.</p>\n<h2 id=\"why-post-count-became-the-unit\">Why post count became the unit</h2>\n<p>Post count is easy to put on a pricing page and easy for a buyer to grasp. It also lets an agency standardise its workload. The problem is that it measures output, not effort or effect. A package should really be described in three numbers: how many pieces, what mix of formats, and how much human attention (replies, reporting, strategy) comes with them.</p>\n<p>When we put together a plan, we start from the mix, not the count. You'll see why as we go through the tiers.</p>\n<h2 id=\"8-posts-a-month-the-presence-package\">8 posts a month: the presence package</h2>\n<p>Eight posts is roughly two a week. That's enough to keep an account looking alive and current. It isn't enough to grow quickly through organic reach alone, especially on Instagram and TikTok, where frequent short video does most of the heavy lifting.</p>\n<p><strong>What it usually includes:</strong> a monthly content plan, eight designed posts, captions and hashtags, scheduling to one or two platforms, and a short monthly report.</p>\n<p><strong>What usually gets cut:</strong> video (or there's one Reel at most), community management beyond a quick daily check, and any real strategy work after the first month.</p>\n<p><strong>Who it suits:</strong> local service businesses where social is a trust signal rather than the main lead source. A dentist, an accountant, a boutique hotel. People check your profile before booking, and you want it to look current and professional. Eight good posts do that.</p>\n<p><strong>Who it doesn't suit:</strong> anyone who needs social to drive sales directly. Two posts a week won't feed a paid ads account or build an audience from scratch.</p>\n<h2 id=\"12-posts-a-month-the-working-package\">12 posts a month: the working package</h2>\n<p>Twelve posts, about three a week, is where most small businesses land, and it's the tier we'd usually point a growing brand towards first. It leaves enough room for a real format mix.</p>\n<p><strong>A sensible 12-post mix might look like:</strong></p>\n<ul>\n<li>4 short-form videos (Reels or TikToks)</li>\n<li>3 carousels</li>\n<li>5 single static posts (offers, testimonials, announcements)</li>\n</ul>\n<p><strong>What it usually includes:</strong> everything in the smaller tier, plus a couple of video edits, more structured planning, and community management on weekdays.</p>\n<p><strong>What to check:</strong> whether the videos are fully produced (filmed or generated, edited, captioned) or whether you're expected to supply finished clips and they just schedule them. Both are legitimate, but they're priced very differently. Our guide to monthly Reel editing packages goes deeper on how video volume changes a plan.</p>\n<p><strong>Who it suits:</strong> D2C brands, restaurants, gyms, coaches and B2B companies that want social to contribute to leads, not just look tidy.</p>\n<figure class=\"media\"><div class=\"media__frame\"><img src=\"/studio/assets/work/full/athletic-pulse-11.webp\" alt=\"Runner's Knee · Hook for Manu Camargo\" width=\"736\" height=\"920\" loading=\"lazy\"></div><figcaption><strong>Carousel hook slide.</strong> One slide from a five-part educational carousel, the format that does a lot of work inside a 12-post plan.</figcaption></figure>\n<h2 id=\"20-posts-a-month-the-growth-package\">20 posts a month: the growth package</h2>\n<p>Twenty posts is about five a week. At this level, social is a serious channel, and the package should behave like one.</p>\n<p><strong>What it usually includes:</strong> a full content calendar, a heavier video share, two or three platforms adapted properly rather than cross-posted, daily community management, monthly reporting with a strategy call, and often story content on top of the 20 feed posts.</p>\n<p><strong>What to check:</strong> quality per post. Twenty posts at the same price another agency charges for twelve should make you curious about where the hours went. Usually it's templated static content stretched to fill the count. That can be fine, as long as you know it.</p>\n<p><strong>Who it suits:</strong> brands running paid social alongside organic, multi-location businesses, and anyone in a category where volume of short video matters (food, beauty, fitness, consumer apps).</p>\n<h2 id=\"reading-the-tiers-side-by-side\">Reading the tiers side by side</h2>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th></th>\n<th>8 posts</th>\n<th>12 posts</th>\n<th>20 posts</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Rough cadence</td>\n<td>2 a week</td>\n<td>3 a week</td>\n<td>5 a week</td>\n</tr>\n<tr>\n<td>Typical video share</td>\n<td>none to 1</td>\n<td>around a third</td>\n<td>half or more</td>\n</tr>\n<tr>\n<td>Platforms</td>\n<td>1 to 2</td>\n<td>2</td>\n<td>2 to 3, adapted</td>\n</tr>\n<tr>\n<td>Community management</td>\n<td>light check-ins</td>\n<td>weekdays</td>\n<td>daily</td>\n</tr>\n<tr>\n<td>Strategy</td>\n<td>setup only</td>\n<td>monthly plan</td>\n<td>monthly plan plus review call</td>\n</tr>\n<tr>\n<td>Best for</td>\n<td>trust and presence</td>\n<td>steady growth</td>\n<td>social as a main channel</td>\n</tr>\n</tbody>\n</table></div>\n<p>These are typical shapes, not rules. A good provider will happily rearrange them for you.</p>\n<h2 id=\"what-a-package-should-always-include-whatever-the-tier\">What a package should always include, whatever the tier</h2>\n<p>Some things shouldn't be upsells. Whatever tier you pick, expect:</p>\n<ul>\n<li>A short onboarding: brand voice, goals, competitors and what's worked before</li>\n<li>Approval before anything goes live, with a clear turnaround for feedback</li>\n<li>Captions written for the platform, not pasted across all of them</li>\n<li>Basic monthly reporting that shows what performed and what changes next</li>\n<li>Your files: you should own the designs and exports you've paid for</li>\n</ul>\n<p>If a package is missing these, you're buying posts, not management. We've written a fuller checklist of what a social media retainer should include, with the red flags we'd watch for.</p>\n<div class=\"callout callout--tip\">\n<p>Ask any provider to show you one real month from a current plan at the tier you're considering: the calendar, the finished posts and the report. It tells you far more than the package description.</p>\n</div>\n<aside class=\"cta-inline\"><div><p class=\"cta-inline__t\">Want this made for your brand?</p><p class=\"cta-inline__s\">Tell us what you're launching. You'll get ideas, a timeline and a quote within one business day.</p></div><a class=\"btn\" href=\"/studio/#contact\" data-open-brief=\"\">Get a quote <span class=\"btn__arrow\" aria-hidden=\"true\">→</span></a></aside>\n<h2 id=\"how-to-choose-your-tier\">How to choose your tier</h2>\n<p>A few honest questions usually settle it:</p>\n<ol>\n<li><strong>What's social supposed to do for you?</strong> If it's reassurance for people who already found you, start at 8. If it should bring new customers, you'll probably need 12 or more.</li>\n<li><strong>Can you supply raw content?</strong> If you or your team can film clips each week, a smaller package with more editing goes further. If not, budget for production.</li>\n<li><strong>Are you running ads?</strong> Paid social burns through creative. If ads are on, a bigger content allocation is usually money well spent.</li>\n<li><strong>Who answers the DMs?</strong> If you'd rather do it yourself, put that budget into content instead.</li>\n</ol>\n<p>If you're also weighing up the total spend, our guide to <a href=\"/studio/guides/how-much-does-social-media-marketing-cost/\">how much social media marketing costs</a> has sourced market ranges for each tier of service.</p>\n<p>At Velozity we build packages around this kind of mix, with a stronger lean towards video, carousels and ad creative than most management agencies, because that's what our studio makes every day. If you'd like a plan shaped to your goals rather than a fixed tier, ask us for a proposal.</p>\n<h2 id=\"frequently-asked-questions\">Frequently asked questions</h2><div class=\"faq\"><details><summary>Are 8 posts a month enough?</summary><div class=\"faq__a\"><p>For keeping a profile current and trustworthy, yes. For growing an audience or driving sales from organic social alone, it's usually too few, especially on video-first platforms. Many businesses start at 8 and step up once they know which formats work.</p></div></details><details><summary>Do stories count towards the post total?</summary><div class=\"faq__a\"><p>It depends on the provider, which is why you should ask. Some packages include stories on top of feed posts, some count them inside the total, and some don't include them at all. Get it in writing.</p></div></details><details><summary>Can I mix tiers, like more video and fewer static posts?</summary><div class=\"faq__a\"><p>A good agency will let you. Post-count tiers are a convenient starting point, but swapping several static posts for a couple of extra Reels is a common and sensible change. Expect the price to reflect the extra production time.</p></div></details><details><summary>How long should I commit to a package?</summary><div class=\"faq__a\"><p>Three months is a fair minimum to judge results. Many agencies ask for that as an initial term, then move to monthly rolling. Be cautious of long lock-ins without a clear exit clause.</p></div></details></div>\n        <div class=\"author\"><img src=\"/studio/assets/brand/velozity-icon-512.png\" alt=\"\" width=\"54\" height=\"54\"><p><b>Written by the Velozity Global studio</b>Designers, editors and AI video producers who make launch videos, product ads, carousels and brand identities for brands that move fast.</p></div>\n      </article>\n      <aside class=\"side-cta\" aria-label=\"Work with us\">\n        <span class=\"chip-cat\">Work with us</span>\n        <h3>Get AI video and design made for your brand</h3>\n        <p>Launch videos, AI product films, carousels and brand identities, made by hand, with AI, or both.</p>\n        <ul><li>Reply within one business day</li><li>Ideas, timeline and a quote</li><li>AI and non-AI production</li></ul>\n        <a class=\"btn btn--accent\" href=\"/studio/#contact\" data-open-brief=\"\">Start a project <span class=\"btn__arrow\" aria-hidden=\"true\">→</span></a>\n      </aside>\n    </div>\n    <section class=\"related\" aria-labelledby=\"rel-title\">\n      <div class=\"wrap\">\n        <div class=\"related__head\"><h2 id=\"rel-title\">Keep reading</h2><a class=\"btn btn--ghost btn--sm\" href=\"/studio/guides/\">All guides</a></div>\n        <div class=\"post-cards\"><a class=\"post-card\" href=\"/studio/guides/social-media-agency-vs-freelancer-vs-in-house/\" data-cat=\"Social Media\" data-text=\"agency, freelancer or in-house social media? the cost and output math social media agency vs freelancer vs in-house, worked through with sourced salary and rate data, real workload hours and the hidden costs of each option. social media agency vs freelancer vs in-house social media\">\n        <div class=\"post-card__img\"><img src=\"/studio/assets/work/thumb/ember-campaigns-02.webp\" alt=\"\" width=\"480\" height=\"600\" loading=\"lazy\"></div>\n        <div class=\"post-card__body\">\n          <span class=\"post-card__cat\">Social Media</span>\n          <h3>Agency, Freelancer or In-House Social Media? The Cost and Output Math</h3>\n          <p>Social media agency vs freelancer vs in-house, worked through with sourced salary and rate data, real workload hours and the hidden costs of each option.</p>\n          <span class=\"post-card__meta\">8 min read</span>\n        </div>\n      </a><a class=\"post-card\" href=\"/studio/guides/how-much-does-social-media-marketing-cost/\" data-cat=\"Social Media\" data-text=\"how much does social media marketing cost in 2027? real numbers, broken down how much does social media marketing cost for a small business? sourced 2026 market ranges for management, content, ads and tools, plus what moves the price. how much does social media marketing cost social media\">\n        <div class=\"post-card__img\"><img src=\"/studio/assets/work/thumb/acid-lime-02.webp\" alt=\"\" width=\"480\" height=\"640\" loading=\"lazy\"></div>\n        <div class=\"post-card__body\">\n          <span class=\"post-card__cat\">Social Media</span>\n          <h3>How Much Does Social Media Marketing Cost in 2027? Real Numbers, Broken Down</h3>\n          <p>How much does social media marketing cost for a small business? Sourced 2026 market ranges for management, content, ads and tools, plus what moves the price.</p>\n          <span class=\"post-card__meta\">9 min read</span>\n        </div>\n      </a><a class=\"post-card\" href=\"/studio/guides/is-hiring-a-social-media-agency-worth-it/\" data-cat=\"Social Media\" data-text=\"is hiring a social media agency worth it for a small business? is hiring a social media agency worth it for a small business? an honest look at when it pays off, when it doesn't, and a cheaper middle path to try first. is hiring a social media agency worth it social media\">\n        <div class=\"post-card__img\"><img src=\"/studio/assets/work/thumb/fintech-green-06.webp\" alt=\"\" width=\"480\" height=\"600\" loading=\"lazy\"></div>\n        <div class=\"post-card__body\">\n          <span class=\"post-card__cat\">Social Media</span>\n          <h3>Is Hiring a Social Media Agency Worth It for a Small Business?</h3>\n          <p>Is hiring a social media agency worth it for a small business? An honest look at when it pays off, when it doesn't, and a cheaper middle path to try first.</p>\n          <span class=\"post-card__meta\">5 min read</span>\n        </div>\n      </a></div>\n      </div>\n    </section>\n    <section class=\"end-cta\">\n      <div class=\"wrap\">\n        <h2>Ready to <em>launch</em> something people actually watch?</h2>\n        <p>AI video, videography and design for launches, products and feeds. Tell us what you're building.</p>\n        <a class=\"btn btn--accent\" href=\"/studio/#contact\" data-open-brief=\"\">Start a project <span class=\"btn__arrow\" aria-hidden=\"true\">→</span></a>\n      </div>\n    </section>"
+}

@@ -1,0 +1,39 @@
+{
+ "route": "/technology/",
+ "template": "page",
+ "meta": {
+  "title": "Technology Ecosystem & AI Partners | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/technology/",
+  "tags": {
+   "viewport": "width=device-width,initial-scale=1",
+   "description": "Our technology ecosystem and AI partners: building with AWS, Anthropic Claude and OpenAI across applications, data, cloud infrastructure and AI operations.",
+   "robots": "index, follow",
+   "theme-color": "#faf9f5",
+   "og:title": "Technology ecosystem | Velozity Global",
+   "og:description": "Our technology ecosystem and AI partners: building with AWS, Anthropic Claude and OpenAI across applications, data, cloud infrastructure and AI operations.",
+   "og:type": "website",
+   "og:url": "https://www.velozityglobal.com/technology/",
+   "og:site_name": "Velozity Global Solutions",
+   "og:image": "https://www.velozityglobal.com/assets/brand/og-default.png",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Technology ecosystem | Velozity Global",
+   "twitter:description": "Our technology ecosystem and AI partners: building with AWS, Anthropic Claude and OpenAI across applications, data, cloud infrastructure and AI operations.",
+   "twitter:image": "https://www.velozityglobal.com/assets/brand/og-default.png"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "WebPage",
+   "name": "Technology ecosystem",
+   "description": "Our technology ecosystem and AI partners: building with AWS, Anthropic Claude and OpenAI across applications, data, cloud infrastructure and AI operations.",
+   "url": "https://www.velozityglobal.com/technology/",
+   "dateModified": "2026-09-22",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Velozity Global Solutions"
+   }
+  }
+ ],
+ "html": "<section class=\"page-hero\"><div class=\"wrap\"><span class=\"eyebrow\"><i></i>Technology ecosystem</span><h1>Technology ecosystem and AI partners. <br><span>The right tools. A connected architecture.</span></h1><p>We select and connect technologies around the needs of your project, with attention to ownership, access, and long-term operation.</p><div class=\"actions\"><a class=\"btn\" href=\"/contact/\">Talk to our team<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn secondary\" href=\"/use-cases/\">Explore use cases<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></section><section class=\"section wrap section-topless\"><div class=\"grid three\"><a class=\"card \" href=\"/technology/aws/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 18a5 5 0 0 1-1-10 7 7 0 0 1 13-1 5.5 5.5 0 0 1 0 11H6z\"></path></svg></span><h3>AWS</h3><p>Architecture, data, application modernization, and operating support for organizations building on AWS.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: AWS</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card \" href=\"/technology/anthropic/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l2.7 6.3L21 12l-6.3 2.7L12 21l-2.7-6.3L3 12l6.3-2.7L12 3z\"></path></svg></span><h3>Anthropic</h3><p>Build Claude-based assistants and agent experiences around your approved knowledge, tools, and evaluation requirements.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Anthropic</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card \" href=\"/technology/openai/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l2.7 6.3L21 12l-6.3 2.7L12 21l-2.7-6.3L3 12l6.3-2.7L12 3z\"></path></svg></span><h3>OpenAI</h3><p>Design OpenAI-based applications, assistants, and workflows with the product experience and engineering around them.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: OpenAI</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a></div><p class=\"fit-note\">Technology capabilities are described without claiming vendor partnership status or certifications.</p></section><section class=\"cta-section dark\"><div class=\"wrap cta-grid\"><div><span class=\"eyebrow\"><i></i>A conversation is a good place to start</span><h2>Your next big idea. <br><span>Let’s make it work.</span></h2><p>Tell us what could work better.<br>We'll help you find the intelligent way forward.</p><div class=\"actions\"><a class=\"btn light\" href=\"/contact/\">Talk to our team<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn ghost\" href=\"/inquiry/\">Send a project brief<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></div></section>"
+}

@@ -1,0 +1,190 @@
+{
+ "route": "/solutions/trainer-ops/",
+ "template": "page",
+ "meta": {
+  "title": "Placement Training Management Software | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/solutions/trainer-ops/",
+  "tags": {
+   "viewport": "width=device-width,initial-scale=1",
+   "description": "Placement training management software with a trainer daily report app: GPS attendance, session reports, batch progress, assessments and placements.",
+   "robots": "index, follow",
+   "theme-color": "#faf9f5",
+   "og:title": "Placement Training Management Software | Velozity Global",
+   "og:description": "Placement training management software with a trainer daily report app: GPS attendance, session reports, batch progress, assessments and placements.",
+   "og:type": "website",
+   "og:url": "https://www.velozityglobal.com/solutions/trainer-ops/",
+   "og:site_name": "Velozity Global Solutions",
+   "og:image": "https://www.velozityglobal.com/assets/brand/og-default.png",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Placement Training Management Software | Velozity Global",
+   "twitter:description": "Placement training management software with a trainer daily report app: GPS attendance, session reports, batch progress, assessments and placements.",
+   "twitter:image": "https://www.velozityglobal.com/assets/brand/og-default.png"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Solutions",
+     "item": "https://www.velozityglobal.com/solutions/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Trainer Ops"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "name": "Placement Training Management Software",
+   "description": "Placement training management software with a trainer daily report app: GPS attendance, session reports, batch progress, assessments and placements.",
+   "areaServed": [
+    {
+     "@type": "Country",
+     "name": "India"
+    },
+    {
+     "@type": "Country",
+     "name": "United Arab Emirates"
+    }
+   ],
+   "provider": {
+    "@type": "Organization",
+    "name": "Velozity Global Solutions",
+    "url": "https://www.velozityglobal.com/",
+    "telephone": "+91-80720-64524",
+    "address": [
+     {
+      "@type": "PostalAddress",
+      "streetAddress": "No.43, Padmanaba Nagar, Choolaimedu",
+      "addressLocality": "Chennai",
+      "addressRegion": "Tamil Nadu",
+      "postalCode": "600094",
+      "addressCountry": "IN"
+     },
+     {
+      "@type": "PostalAddress",
+      "streetAddress": "1205, Park Place Tower, Sheikh Zayed Road",
+      "addressLocality": "Dubai",
+      "addressCountry": "AE"
+     }
+    ],
+    "sameAs": [
+     "https://www.linkedin.com/company/velozityglobal/",
+     "https://clutch.co/profile/velozity-global-solutions-india",
+     "https://www.trustpilot.com/review/velozityglobal.com",
+     "https://www.crunchbase.com/organization/velozity-global-solutions",
+     "https://www.instagram.com/velozityglobalsolutions/"
+    ]
+   },
+   "url": "https://www.velozityglobal.com/solutions/trainer-ops/"
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is placement training management software?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Software for companies that deliver placement training in colleges. It tracks trainer attendance, daily sessions, batch progress, student assessments and placement outcomes, and gives head office, colleges and funders the reports they need."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What does the trainer daily report app capture?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Check-in location and time, topics covered, student attendance, photos and any issues, in a short form after each session. It works offline and syncs later."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How much does it cost?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It depends on scope. A focused trainer app and admin dashboard falls within our published custom software band of ₹5–15 Lakhs over 4–8 weeks. Adding assessments, placement tracking, college logins and integrations moves it towards the ₹15–50 Lakhs band."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can colleges see their own data?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Each college can have its own login showing only its students, sessions, assessments and placements, plus scheduled reports."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can we use our existing test platform?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Scores can be imported from your current assessment tool, or we can build tests into the platform."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it work on cheap Android phones?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The trainer app is designed for basic Android phones and patchy campus networks, following the same approach as our SiteTrack app."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long does it take to build?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A focused first version covering trainer check-in, daily reports and batch progress typically takes 4–8 weeks. Assessments, placement tracking and college logins can follow in a second phase, so trainers start using the app early."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can the app remind trainers to submit reports?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Trainers get a reminder if a session has no report by a set time, and coordinators see a list of missing reports each evening, so gaps are fixed the same day rather than at the end of the term."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can trainer payments be based on verified sessions?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Because every session has a verified check-in and a daily report, you can calculate trainer hours or session counts per college and month directly from the data, instead of from claims."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can we handle trainer leave and substitutions?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Leave requests, approvals and substitute assignments can be built in, so a college is never left without a trainer and head office sees every change in the schedule."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do we own the software?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "For a custom build, yes. You own the code and the data, and we can host and maintain it for you or hand it over to your team."
+     }
+    }
+   ]
+  }
+ ],
+ "html": "<section class=\"pp-hero\"><div class=\"wrap\"><div class=\"pp-hero-text\">\n<div class=\"breadcrumbs\"><a href=\"/\">Home</a><span>/</span><a href=\"/solutions/\">Solutions</a><span>/</span><span aria-current=\"page\">Trainer Ops</span></div>\n<span class=\"eyebrow\"><i></i>Solutions · Training &amp; placement</span>\n<h1>Placement training management software for trainers across colleges.</h1>\n<p class=\"pp-hero-outcome\">Placement training management software for companies that run aptitude, soft-skills and technical training inside colleges. Trainers check in at the campus, file a daily report from their phone, and head office sees attendance, batch progress, assessment scores and placements for every college on one dashboard. We build it around your programmes and deploy it for you, so your trainers use an app shaped like their actual day.</p>\n<div class=\"actions\"><a class=\"btn light\" href=\"/inquiry/?interest=Placement%20Training%20Management%20Software\">Get a quote <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a>\n<a class=\"btn ghost\" href=\"https://wa.me/918072064524?text=Hi%20Velozity,%20I%20am%20interested%20in%20Placement%20Training%20Management%20Software.\" target=\"_blank\" rel=\"noopener\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\" width=\"16\" height=\"16\" style=\"display:inline-block;vertical-align:middle;margin-right:6px\"><path d=\"M17.47 14.38c-.28-.14-1.65-.82-1.9-.91-.26-.1-.44-.14-.63.14-.19.28-.73.91-.89 1.1-.16.19-.33.21-.6.07-.28-.14-1.17-.43-2.23-1.37-.82-.74-1.38-1.65-1.54-1.93-.16-.28-.02-.43.12-.57.13-.13.28-.33.42-.5.14-.16.19-.28.28-.47.1-.19.05-.35-.02-.5-.07-.14-.63-1.52-.86-2.08-.23-.55-.46-.47-.63-.48h-.54c-.19 0-.5.07-.76.35-.26.28-1 .98-1 2.38s1.02 2.76 1.17 2.95c.14.19 2.01 3.07 4.88 4.3.68.3 1.21.47 1.63.6.68.22 1.3.19 1.79.12.55-.08 1.65-.67 1.88-1.33.23-.65.23-1.21.16-1.33-.07-.12-.26-.19-.54-.33zM12.05 21.5c-1.77 0-3.5-.48-5.02-1.38l-.36-.21-3.73.98.99-3.63-.24-.37A9.43 9.43 0 0 1 2.5 12.05C2.5 6.8 6.8 2.5 12.05 2.5c2.55 0 4.95 1 6.76 2.8a9.5 9.5 0 0 1 2.8 6.75c0 5.25-4.3 9.55-9.56 9.55zM12.05.5C5.7.5.5 5.7.5 12.05c0 2.05.54 4.05 1.56 5.82L.5 23.5l5.78-1.52a11.5 11.5 0 0 0 5.77 1.55C18.4 23.53 23.6 18.33 23.6 12.05 23.6 5.77 18.4.5 12.05.5z\"></path></svg>WhatsApp us</a></div>\n</div></div></section><section class=\"pp-audience\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Who it is for</span>\n<h2>Who this is for.</h2></div>\n<ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Placement training companies with trainers deployed across many colleges</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Skill development firms delivering government or CSR-funded programmes</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Colleges and universities running in-house placement cells with external trainers</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Corporate training vendors who must report session delivery to clients</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Edtech companies adding offline campus training to an online product</span></li></ul></div></section><section class=\"pp-problem\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>The problem</span>\n<h2>Why running trainers across colleges is so hard.</h2></div>\n<div class=\"pp-problem-grid\"><div class=\"pp-pain\"><div class=\"pp-pain-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM16 8l-3 5-5 3 3-5 5-3z\"></path></svg></div><h3>You cannot see who taught where</h3><p>Trainers are spread across colleges in different districts. Attendance is a WhatsApp message saying 'reached', and you find out about missed sessions only when the college complains, often weeks later and with an invoice already raised.</p></div><div class=\"pp-pain\"><div class=\"pp-pain-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z\"></path></svg></div><h3>Daily reports are inconsistent</h3><p>Each trainer reports in their own format, at their own time. Topics covered, student attendance and issues are buried in chats, so batch progress cannot be compared. When a trainer leaves, their batch history leaves with their phone.</p></div><div class=\"pp-pain\"><div class=\"pp-pain-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 3v18h18M7 15l4-5 4 3 6-8\"></path></svg></div><h3>Placement results are hard to prove</h3><p>Colleges and funders want assessment improvement and placement numbers. Compiling them from trainer sheets and placement emails takes days at the end of every term. Meanwhile, the next contract renewal depends on exactly those numbers.</p></div></div></div></section><section class=\"pp-features\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>What we build</span>\n<h2>What the trainer daily report app and dashboard include.</h2></div>\n<div class=\"grid two\"><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM16 8l-3 5-5 3 3-5 5-3z\"></path></svg></span><h3>GPS and selfie check-in</h3><p>Trainers check in at the college with GPS location, time and a selfie. Check-ins away from the campus are flagged, so you pay for sessions that actually happened.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z\"></path></svg></span><h3>Trainer daily report</h3><p>A short structured form after each session: topics covered against the syllabus, student attendance, photos and issues. It takes minutes on the phone and works offline.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 4h6v6H4zM14 14h6v6h-6zM7 10v7h7M14 7h6M17 4v6\"></path></svg></span><h3>Batch and syllabus progress</h3><p>See each batch's progress against its plan, by college, department and trainer. Batches falling behind are highlighted before the term runs out.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 3v18h18M7 15l4-5 4 3 6-8\"></path></svg></span><h3>Student assessments</h3><p>Run aptitude, coding and communication tests, or upload scores from your existing test platform, and track each student's improvement from the baseline.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75\"></path></svg></span><h3>Placement tracking</h3><p>Record placement drives, shortlists, offers and joining for each student. Report placements by college, batch and company without rebuilding spreadsheets.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2 11l10-9 10 9M5 9v13h14V9M9 22v-8h6v8\"></path></svg></span><h3>College and client reports</h3><p>Give each college's placement officer a login to see their own students, sessions and results. Scheduled PDF reports go out weekly or monthly.</p></article></div></div></section><section class=\"pp-steps\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>How it works</span>\n<h2>How we build and deploy it.</h2></div>\n<div class=\"pipeline\"><div><span>01</span><h3>Map your programmes</h3><p>We document your colleges, batch structure, syllabus, assessments and the reports your clients ask for.</p></div><div><span>02</span><h3>Build the first version</h3><p>A trainer app and an admin dashboard covering check-in, daily reports and batch progress, shown to you in working builds every week.</p></div><div><span>03</span><h3>Pilot with a few colleges</h3><p>A handful of trainers use it for a few weeks. We simplify any step that slows them down.</p></div><div><span>04</span><h3>Add assessments and placements</h3><p>Once daily reporting runs smoothly, we switch on assessments, placement tracking and college logins.</p></div></div></div></section><section class=\"pp-compare\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Comparison</span>\n<h2>Velozity vs WhatsApp and spreadsheets.</h2></div>\n<div style=\"overflow-x:auto\"><table class=\"compare-table\"><thead><tr><th>Feature</th><th>Velozity</th><th>Typical alternatives</th></tr></thead><tbody><tr><td>Trainer attendance</td><td><strong>GPS and selfie verified</strong></td><td>A 'reached' message</td></tr><tr><td>Daily reports</td><td><strong>Same structured form for every trainer</strong></td><td>Free text in chats</td></tr><tr><td>Batch progress</td><td><strong>Live against the syllabus plan</strong></td><td>Compiled at term end</td></tr><tr><td>Assessments</td><td><strong>Scores tracked per student over time</strong></td><td>Separate files per test</td></tr><tr><td>Placement reporting</td><td><strong>By college, batch and company, on demand</strong></td><td>Days of spreadsheet work</td></tr><tr><td>College visibility</td><td><strong>Own login and scheduled reports</strong></td><td>Emailed attachments</td></tr></tbody></table></div></div></section><section class=\"pp-results\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Proof</span>\n<h2>Patterns we have already shipped.</h2></div>\n<div class=\"article-callout\"><h3>Field reporting, verified attendance and dashboards.</h3><p>We have not productised this as a named product. It is a solution we build and deploy using patterns already proven in our own software. <a href=\"/products/sitetrack/\">SiteTrack</a> handles GPS-tagged daily reports, verified attendance and offline capture on basic Android phones. The <a href=\"/case-studies/kmf-nandini/\">KMF-MIS platform</a> consolidates data from many units into automated weekly and monthly reports. The trainer app reuses both, so you are not paying for the basics to be invented again.</p>\n<a class=\"text-link\" href=\"/products/sitetrack/\">See SiteTrack <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></section><section class=\"pp-faq\"><div class=\"wrap\"><div class=\"faq-grid\"><div><span class=\"eyebrow\"><i></i>FAQ</span>\n<h2>Placement training management software — FAQs.</h2></div>\n<div class=\"faq-list\"><details><summary>What is placement training management software?<span>+</span></summary><p>Software for companies that deliver placement training in colleges. It tracks trainer attendance, daily sessions, batch progress, student assessments and placement outcomes, and gives head office, colleges and funders the reports they need.</p></details><details><summary>What does the trainer daily report app capture?<span>+</span></summary><p>Check-in location and time, topics covered, student attendance, photos and any issues, in a short form after each session. It works offline and syncs later.</p></details><details><summary>How much does it cost?<span>+</span></summary><p>It depends on scope. A focused trainer app and admin dashboard falls within our published custom software band of ₹5–15 Lakhs over 4–8 weeks. Adding assessments, placement tracking, college logins and integrations moves it towards the ₹15–50 Lakhs band.</p></details><details><summary>Can colleges see their own data?<span>+</span></summary><p>Yes. Each college can have its own login showing only its students, sessions, assessments and placements, plus scheduled reports.</p></details><details><summary>Can we use our existing test platform?<span>+</span></summary><p>Yes. Scores can be imported from your current assessment tool, or we can build tests into the platform.</p></details><details><summary>Does it work on cheap Android phones?<span>+</span></summary><p>Yes. The trainer app is designed for basic Android phones and patchy campus networks, following the same approach as our SiteTrack app.</p></details><details><summary>How long does it take to build?<span>+</span></summary><p>A focused first version covering trainer check-in, daily reports and batch progress typically takes 4–8 weeks. Assessments, placement tracking and college logins can follow in a second phase, so trainers start using the app early.</p></details><details><summary>Can the app remind trainers to submit reports?<span>+</span></summary><p>Yes. Trainers get a reminder if a session has no report by a set time, and coordinators see a list of missing reports each evening, so gaps are fixed the same day rather than at the end of the term.</p></details><details><summary>Can trainer payments be based on verified sessions?<span>+</span></summary><p>Yes. Because every session has a verified check-in and a daily report, you can calculate trainer hours or session counts per college and month directly from the data, instead of from claims.</p></details><details><summary>Can we handle trainer leave and substitutions?<span>+</span></summary><p>Yes. Leave requests, approvals and substitute assignments can be built in, so a college is never left without a trainer and head office sees every change in the schedule.</p></details><details><summary>Do we own the software?<span>+</span></summary><p>For a custom build, yes. You own the code and the data, and we can host and maintain it for you or hand it over to your team.</p></details></div></div></div></section><section class=\"pp-guides\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Related</span>\n<h2>Explore more.</h2></div><div class=\"grid two\"><a class=\"card\" href=\"/products/sitetrack/\"><h3>SiteTrack</h3><p>GPS photos, attendance and offline daily reports.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: SiteTrack</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card\" href=\"/services/mobile-app-development/\"><h3>Mobile app development</h3><p>Custom Android and iOS apps for teams in the field.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Mobile app development</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card\" href=\"/solutions/field-sales/\"><h3>Field sales tracking app</h3><p>GPS visits, photo proof and follow-ups for sales reps.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Field sales tracking app</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card\" href=\"/guides/custom-software-development-cost-india/\"><h3>Custom software cost in India</h3><p>What bespoke software really costs, and why.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Custom software cost in India</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a></div></div></section><section class=\"cta-section dark\"><div class=\"wrap cta-grid\"><div><span class=\"eyebrow\"><i></i>A conversation is a good place to start</span>\n<h2>Every trainer, every college. <br><span>One dashboard.</span></h2>\n<p>Tell us how many trainers and colleges you manage. We will scope a first version you can pilot within weeks.<br>Call us: <a href=\"tel:+918072064524\" style=\"color:#fff\">+91 80720 64524</a></p>\n<div class=\"actions\"><a class=\"btn light\" href=\"/contact/\">Talk to our team <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a>\n<a class=\"btn ghost\" href=\"/inquiry/?interest=Placement%20Training%20Management%20Software\">Send a project brief <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div>\n</div></section>"
+}

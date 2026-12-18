@@ -1,0 +1,39 @@
+{
+ "route": "/contact/",
+ "template": "page",
+ "meta": {
+  "title": "Contact Velozity | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/contact/",
+  "tags": {
+   "viewport": "width=device-width,initial-scale=1",
+   "description": "Start a conversation with Velozity Global about your AI, automation or custom software project. Call, email or send a brief to our Chennai and Dubai teams.",
+   "robots": "index, follow",
+   "theme-color": "#faf9f5",
+   "og:title": "Contact Velozity | Velozity Global",
+   "og:description": "Start a conversation with Velozity Global about your AI, automation or custom software project. Call, email or send a brief to our Chennai and Dubai teams.",
+   "og:type": "website",
+   "og:url": "https://www.velozityglobal.com/contact/",
+   "og:site_name": "Velozity Global Solutions",
+   "og:image": "https://www.velozityglobal.com/assets/brand/og-default.png",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Contact Velozity | Velozity Global",
+   "twitter:description": "Start a conversation with Velozity Global about your AI, automation or custom software project. Call, email or send a brief to our Chennai and Dubai teams.",
+   "twitter:image": "https://www.velozityglobal.com/assets/brand/og-default.png"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "WebPage",
+   "name": "Contact Velozity",
+   "description": "Start a conversation with Velozity Global about your AI, automation or custom software project. Call, email or send a brief to our Chennai and Dubai teams.",
+   "url": "https://www.velozityglobal.com/contact/",
+   "dateModified": "2026-09-22",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Velozity Global Solutions"
+   }
+  }
+ ],
+ "html": "<div class=\"breadcrumbs wrap\"><a href=\"/\">Home</a><span>/</span><span aria-current=\"page\">Contact</span></div><section class=\"section wrap contact-layout\"><div class=\"contact-intro\"><span class=\"eyebrow\"><i></i>Let’s talk</span><h1>Good things start <br><span>with a conversation.</span></h1><p>Tell us where you want to go. We'll help you work out what to build, what to connect, and where to begin.</p><div class=\"contact-points\"><div><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM16 8l-3 5-5 3 3-5 5-3z\"></path></svg><span>Talk through the opportunity</span></div><div><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 6l-6 6 6 6M16 6l6 6-6 6M14 3l-4 18\"></path></svg><span>Explore a practical approach</span></div><div><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 4h6v6H4zM14 14h6v6h-6zM7 10v7h7M14 7h6M17 4v6\"></path></svg><span>Define a useful next step</span></div></div><div class=\"contact-direct\"><span class=\"small-label\">PREFER EMAIL?</span><a href=\"mailto:contact@velozityglobal.com\">contact@velozityglobal.com ↗</a><span class=\"small-label\">BASED IN CHENNAI. BUILDING GLOBALLY.</span><a href=\"tel:+918072064524\">+91 80720 64524</a></div></div><form class=\"contact-form\" data-contact-form=\"\" action=\"https://api.web3forms.com/submit\" method=\"POST\"><input type=\"hidden\" name=\"access_key\" value=\"626ec0e5-5fce-4f65-b2f0-27c77f22e935\"><h2>Tell us what you have in mind.</h2><div class=\"form-row\"><label>Your name<input name=\"name\" placeholder=\"Alex Morgan\" autocomplete=\"name\" required=\"\" maxlength=\"100\"></label><label>Work email<input name=\"email\" type=\"email\" placeholder=\"alex@company.com\" autocomplete=\"email\" required=\"\" maxlength=\"200\"></label></div><label>Company<input name=\"company\" placeholder=\"Your company\" autocomplete=\"organization\" required=\"\" maxlength=\"150\"></label><div class=\"form-row\"><label>I'm interested in<select name=\"interest\"><option>AI strategy &amp; consulting</option><option>Custom AI development</option><option>Voice &amp; conversational AI</option><option>Workflow automation</option><option>Data &amp; cloud</option><option>Product design &amp; engineering</option><option>Managed operations</option><option>Something else</option></select></label><label>Industry<select name=\"industry\"><option>Construction</option><option>Healthcare</option><option>Fintech</option><option>Banking</option><option>Real estate</option><option>Retail &amp; e-commerce</option><option>Contact centers</option><option>Manufacturing</option><option>Logistics</option><option>Technology &amp; SaaS</option><option>Other</option></select></label></div><label>What could work better?<textarea name=\"message\" rows=\"5\" placeholder=\"Tell us about the workflow, your idea, or the challenge you're solving.\" required=\"\" maxlength=\"3000\"></textarea></label><input type=\"hidden\" name=\"page_url\" value=\"\"><input type=\"hidden\" name=\"utm_source\" value=\"\"><input type=\"hidden\" name=\"utm_medium\" value=\"\"><input type=\"hidden\" name=\"utm_campaign\" value=\"\"><button class=\"btn\" type=\"submit\" data-track=\"cta_click\">Send my enquiry <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></button><p class=\"form-note\">Your enquiry will be sent directly to our team. We'll get back to you shortly.</p><p class=\"form-status\" role=\"status\"></p><p class=\"form-consent\">By submitting, you agree to our <a href=\"/privacy/\">privacy policy</a>. We'll use your details only to respond to this enquiry.</p></form></section>"
+}

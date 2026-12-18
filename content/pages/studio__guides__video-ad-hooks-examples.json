@@ -1,0 +1,115 @@
+{
+ "route": "/studio/guides/video-ad-hooks-examples/",
+ "template": "guide",
+ "meta": {
+  "title": "50 Video Ad Hook Examples, Sorted by Type | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/studio/guides/video-ad-hooks-examples/",
+  "tags": {
+   "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+   "description": "Fifty video ad hooks examples you can adapt today, grouped by type: visual, spoken, text, proof and offer, with notes on when each works and how to test them.",
+   "robots": "index, follow, max-image-preview:large",
+   "og:type": "article",
+   "og:site_name": "Velozity Global",
+   "og:title": "50 Video Ad Hooks That Stop the Scroll, Sorted by Type",
+   "og:description": "Fifty video ad hooks examples you can adapt today, grouped by type: visual, spoken, text, proof and offer, with notes on when each works and how to test them.",
+   "og:url": "https://www.velozityglobal.com/studio/guides/video-ad-hooks-examples/",
+   "og:image": "https://www.velozityglobal.com/studio/assets/og/video-ad-hooks-examples.jpg",
+   "og:image:width": "1200",
+   "og:image:height": "630",
+   "og:image:alt": "50 Video Ad Hooks That Stop the Scroll, Sorted by Type",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "50 Video Ad Hooks That Stop the Scroll, Sorted by Type",
+   "twitter:description": "Fifty video ad hooks examples you can adapt today, grouped by type: visual, spoken, text, proof and offer, with notes on when each works and how to test them.",
+   "twitter:image": "https://www.velozityglobal.com/studio/assets/og/video-ad-hooks-examples.jpg",
+   "theme-color": "#0A0A0B"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "BlogPosting",
+   "headline": "50 Video Ad Hooks That Stop the Scroll, Sorted by Type",
+   "description": "Fifty video ad hooks examples you can adapt today, grouped by type: visual, spoken, text, proof and offer, with notes on when each works and how to test them.",
+   "datePublished": "2026-12-07",
+   "dateModified": "2026-12-07",
+   "mainEntityOfPage": "https://www.velozityglobal.com/studio/guides/video-ad-hooks-examples/",
+   "keywords": "video ad hooks examples",
+   "image": "https://www.velozityglobal.com/studio/assets/og/video-ad-hooks-examples.jpg",
+   "author": {
+    "@type": "Organization",
+    "name": "Velozity Global"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Velozity Global",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://www.velozityglobal.com/studio/assets/brand/velozity-icon-512.png"
+    }
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/studio/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://www.velozityglobal.com/studio/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "50 Video Ad Hooks That Stop the Scroll, Sorted by Type",
+     "item": "https://www.velozityglobal.com/studio/guides/video-ad-hooks-examples/"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How long should a video ad hook be?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Roughly the first one to three seconds. That's where most viewers decide whether to keep watching, so the frame, sound and first words should all be working by then."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What's the difference between a hook and a headline?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A headline is usually just words. A video hook combines the first visual, the first sound, any on-screen text and the first spoken line. A great line over a boring frame is half a hook."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How many hooks should I test per ad?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We usually start with six to eight on one ad body, across a few different types. Fewer and you won't learn much. Many more and each one gets too little budget to judge fairly."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I reuse the same hook across TikTok, Reels and Shorts?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Often, yes, but adjust it. On-screen text needs to sit inside each platform's safe zone, and a hook that leans on a TikTok trend may feel out of place elsewhere. Test separately if the ad is running at real spend on more than one platform."
+     }
+    }
+   ]
+  }
+ ],
+ "html": "<header class=\"wrap post-head\">\n      <div class=\"post-head__inner\">\n        <ol class=\"crumbs\"><li><a href=\"/studio/\">Home</a></li><li><a href=\"/studio/guides/\">Guides</a></li><li>Viral Content</li></ol>\n        <span class=\"chip-cat\">Viral Content</span>\n        <h1 class=\"post-title\">50 Video Ad Hooks That Stop the Scroll, Sorted by Type</h1>\n        <p class=\"post-dek\">A swipe file of fifty openings for paid social video. Use them as starting points, not scripts, and test them against each other on the same ad body.</p>\n        <div class=\"post-meta\">\n          <span class=\"post-meta__by\"><img src=\"/studio/assets/brand/velozity-icon-512.png\" alt=\"\" width=\"34\" height=\"34\">Velozity Global Studio</span>\n          <span>Updated 7 December 2026</span>\n          <span>7 min read</span>\n        </div>\n      </div>\n      <div class=\"post-hero\">\n        <div class=\"post-hero__bg\" style=\"background-image:url('../../assets/video/posters/zsearch-mac-launch.webp')\"></div>\n        <video src=\"/studio/assets/video/zsearch-mac-launch.mp4\" poster=\"/studio/assets/video/posters/zsearch-mac-launch.webp\" muted=\"\" loop=\"\" playsinline=\"\" preload=\"metadata\" data-autoplay=\"\" width=\"720\" height=\"720\"></video>\n        <span class=\"post-hero__label\">A square SaaS ad whose first frame states the whole promise in five words</span>\n      </div>\n    </header>\n    <div class=\"wrap post-layout\">\n      <nav class=\"toc\" aria-label=\"On this page\">\n        <p class=\"toc__title\">On this page</p>\n        <ol><li><a href=\"#how-to-read-this-list\">How to read this list</a></li><li><a href=\"#visual-hooks-no-words-needed\">Visual hooks (no words needed)</a></li><li><a href=\"#spoken-hooks-call-out-the-viewer\">Spoken hooks: call out the viewer</a></li><li><a href=\"#spoken-hooks-curiosity-and-tension\">Spoken hooks: curiosity and tension</a></li><li><a href=\"#text-on-screen-hooks\">Text-on-screen hooks</a></li><li><a href=\"#proof-hooks\">Proof hooks</a></li><li><a href=\"#offer-and-urgency-hooks\">Offer and urgency hooks</a></li><li><a href=\"#pattern-break-hooks\">Pattern-break hooks</a></li><li><a href=\"#which-hook-types-fit-which-ads\">Which hook types fit which ads</a></li><li><a href=\"#how-we-test-hooks-without-wasting-budget\">How we test hooks without wasting budget</a></li><li><a href=\"#frequently-asked-questions\">Frequently asked questions</a></li></ol>\n        <div class=\"toc__progress\" aria-hidden=\"true\"><i></i></div>\n      </nav>\n      <article class=\"prose\" id=\"article\">\n        \n        <p>Fifty openings, below, grouped by how they grab attention. Most of these <strong>video ad hooks examples</strong> are written as fill-in templates, so swap in your product, your customer's words and your numbers.</p>\n<p>One thing first, because it changes how you'll use the list. A hook isn't only the first line someone says. It's the first frame, the first sound, the first words on screen, and the first line spoken, all landing within roughly a second or two. The best hooks line all four up. The weakest ones have a great line spoken over a dull frame of a logo.</p>\n<h2 id=\"how-to-read-this-list\">How to read this list</h2>\n<p>Each section covers one kind of hook. Next to some, we've added a note on where it works or where it backfires. Brackets mean \"put your thing here\".</p>\n<p>If you only take one idea away: <strong>test hooks on the same body.</strong> Keep the rest of the ad identical and swap only the first two seconds. That's the only way to know whether the hook did the work.</p>\n<h2 id=\"visual-hooks-no-words-needed\">Visual hooks (no words needed)</h2>\n<p>These work with the sound off, which is how a lot of feeds are scrolled.</p>\n<ol>\n<li><strong>The product doing something it shouldn't.</strong> A suitcase floating, a mug pouring upwards, a shoe walking on its own.</li>\n<li><strong>An extreme close-up</strong> that only makes sense a second later. Texture first, then the reveal.</li>\n<li><strong>Something being destroyed.</strong> Dropped, crushed, soaked, set on fire (safely) to prove durability.</li>\n<li><strong>A wrong-scale object.</strong> The product giant or tiny next to something familiar.</li>\n<li><strong>A hand slapping something down</strong> on a table, hard, with a sound hit.</li>\n<li><strong>A before frame</strong> so messy or broken that people want to see it fixed.</li>\n<li><strong>A satisfying motion:</strong> peeling film, a perfect pour, a lid clicking shut.</li>\n<li><strong>A face reacting</strong> before we see what they're reacting to.</li>\n<li><strong>Movement towards the camera.</strong> A product thrown at the lens, a person walking straight in.</li>\n<li><strong>A colour that doesn't belong in the feed.</strong> A full-frame saturated backdrop stops thumbs because everything else is beige.</li>\n</ol>\n<p>AI has made hooks 1, 4 and 10 far cheaper to produce. We use generated openers a lot and cut to real product footage after the first beat. Our list of <a href=\"/studio/guides/ai-generated-viral-videos-for-brands/\">AI-generated viral video formats</a> is full of openings in this family.</p>\n<h2 id=\"spoken-hooks-call-out-the-viewer\">Spoken hooks: call out the viewer</h2>\n<ol start=\"11\">\n<li>\"If you [specific situation], stop scrolling.\"</li>\n<li>\"This is for anyone who's ever [specific frustration].\"</li>\n<li>\"[Job title]s, you need to see this.\"</li>\n<li>\"If your [thing] does [annoying thing], watch this.\"</li>\n<li>\"You're probably [doing common thing] wrong.\"</li>\n</ol>\n<p>These work because they filter. The more specific the callout, the fewer people it grabs, and the more likely those few are to buy. \"Runners with flat feet\" beats \"runners\".</p>\n<h2 id=\"spoken-hooks-curiosity-and-tension\">Spoken hooks: curiosity and tension</h2>\n<ol start=\"16\">\n<li>\"I didn't believe this would work until…\"</li>\n<li>\"Nobody tells you this about [category].\"</li>\n<li>\"The reason your [thing] isn't working isn't what you think.\"</li>\n<li>\"I tried [competitor approach] for a month. Here's what happened.\"</li>\n<li>\"There's one thing every [result] has in common.\"</li>\n<li>\"This shouldn't be legal at this price.\" (Careful: use it only if the price really is surprising.)</li>\n<li>\"I'm going to show you something [industry] doesn't want you to see.\" (Overused. Only works if what follows is actually a revelation.)</li>\n<li>\"Wait for the end.\"</li>\n<li>\"Okay, I owe you an apology.\"</li>\n<li>\"Three things I wish I'd known before buying a [category].\"</li>\n</ol>\n<p><strong>A warning on curiosity hooks:</strong> they raise expectations. If the body doesn't pay them off quickly, people drop off and the platform reads that as a bad ad. Never write a curiosity hook you can't pay off within about five seconds.</p>\n<h2 id=\"text-on-screen-hooks\">Text-on-screen hooks</h2>\n<p>These sit over the first frame, often alongside a visual hook.</p>\n<ol start=\"26\">\n<li>\"POV: you finally found a [thing] that [benefit].\"</li>\n<li>\"Things that just make sense: [product].\"</li>\n<li>\"Day 1 vs day 30 of using [product].\" (Only with real footage. Don't fake results.)</li>\n<li>\"Rating every [category] I've tried.\"</li>\n<li>\"The [product] that [number] people are waiting for.\" (Only if the number's real.)</li>\n<li>\"Why is nobody talking about this?\"</li>\n<li>\"Me pretending I didn't spend [amount] on [thing].\"</li>\n<li>\"Unpopular opinion: [category belief] is wrong.\"</li>\n<li>\"Packing my [thing] for [occasion].\"</li>\n<li>\"Small business owners, steal this.\"</li>\n</ol>\n<p>Text hooks are also the cheapest to test. You can put five different lines over the same footage and run them all.</p>\n<aside class=\"cta-inline\"><div><p class=\"cta-inline__t\">Want this made for your brand?</p><p class=\"cta-inline__s\">Tell us what you're launching. You'll get ideas, a timeline and a quote within one business day.</p></div><a class=\"btn\" href=\"/studio/#contact\" data-open-brief=\"\">Get a quote <span class=\"btn__arrow\" aria-hidden=\"true\">→</span></a></aside>\n<h2 id=\"proof-hooks\">Proof hooks</h2>\n<ol start=\"36\">\n<li>\"[Number] five-star reviews and this is the one that got me.\" (Use a real review, quoted accurately.)</li>\n<li>A screen recording of a real order notification, sales dashboard or review, with sensitive details blurred.</li>\n<li>\"My [expert relative or job] made me try this.\"</li>\n<li>\"We sent this to [type of person] with no instructions. Here's what they said.\"</li>\n<li>A stitched or split-screen reaction to a real comment.</li>\n<li>\"Here's what happened after [time period] of using it.\" (Real results only.)</li>\n</ol>\n<p>Proof is where we see brands get into trouble. Never invent a review, a number or a result for a hook, even as a \"dramatisation\". It's dishonest, and ad platforms and consumer regulators take a dim view of it.</p>\n<h2 id=\"offer-and-urgency-hooks\">Offer and urgency hooks</h2>\n<ol start=\"42\">\n<li>\"Free [thing] with every order this week.\"</li>\n<li>\"We made a mistake and ordered too many. Help.\"</li>\n<li>\"This [product] is back, and it won't be for long.\"</li>\n<li>\"Under [price] and it replaces [three things].\"</li>\n<li>\"Buy one for you, one for the friend who keeps borrowing yours.\"</li>\n</ol>\n<p>These work best for retargeting, where people already know you. As a cold opening they tend to feel like a sales pitch from a stranger.</p>\n<h2 id=\"pattern-break-hooks\">Pattern-break hooks</h2>\n<ol start=\"47\">\n<li>Starting mid-sentence, as if the viewer walked in on a conversation.</li>\n<li>A deliberately \"bad\" opening: shaky phone footage, a dropped product, a blooper, then a cut to the polished ad.</li>\n<li>Silence. Then a loud sound on frame two.</li>\n<li>The ending first: show the result or the punchline, then \"Okay, let me explain.\"</li>\n</ol>\n<h2 id=\"which-hook-types-fit-which-ads\">Which hook types fit which ads</h2>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>Ad goal</th>\n<th>Strongest hook types</th>\n<th>Usually weaker</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Cold prospecting</td>\n<td>Visual, callout, curiosity</td>\n<td>Offer and urgency</td>\n</tr>\n<tr>\n<td>Retargeting</td>\n<td>Offer, proof</td>\n<td>Broad curiosity</td>\n</tr>\n<tr>\n<td>New product launch</td>\n<td>Visual, pattern-break, trailer-style text</td>\n<td>Proof (you don't have any yet)</td>\n</tr>\n<tr>\n<td>Considered purchase</td>\n<td>Callout, proof, \"three things I wish I knew\"</td>\n<td>Pure spectacle</td>\n</tr>\n<tr>\n<td>App or SaaS</td>\n<td>Text-on-screen, problem callout, screen-recorded proof</td>\n<td>Destruction or scale gags</td>\n</tr>\n</tbody>\n</table></div>\n<h2 id=\"how-we-test-hooks-without-wasting-budget\">How we test hooks without wasting budget</h2>\n<p>Here's the routine we run for brands buying video ads:</p>\n<ol>\n<li>Lock one strong ad body: product, demo, proof, CTA.</li>\n<li>Write six to eight hooks across at least three types from this list.</li>\n<li>Produce each as the first two to three seconds only, and stitch onto the same body.</li>\n<li>Run them together, with the same audience and budget split.</li>\n<li>Compare how many people stay past the first few seconds and how many click, not just cost per result on day one.</li>\n<li>Keep the top two, write four new challengers in the same style as the winner, and repeat.</li>\n</ol>\n<p>That cycle is the core of any decent Meta creative testing framework. When winners start to slip, it's usually the hook wearing out before the body does, which is why fresh openings are the cheapest fix for creative fatigue.</p>\n<p>If you'd like hooks written, produced and tested for you, that's part of our ad video work, with filmed footage, AI, or both.</p>\n<h2 id=\"frequently-asked-questions\">Frequently asked questions</h2><div class=\"faq\"><details><summary>How long should a video ad hook be?</summary><div class=\"faq__a\"><p>Roughly the first one to three seconds. That's where most viewers decide whether to keep watching, so the frame, sound and first words should all be working by then.</p></div></details><details><summary>What's the difference between a hook and a headline?</summary><div class=\"faq__a\"><p>A headline is usually just words. A video hook combines the first visual, the first sound, any on-screen text and the first spoken line. A great line over a boring frame is half a hook.</p></div></details><details><summary>How many hooks should I test per ad?</summary><div class=\"faq__a\"><p>We usually start with six to eight on one ad body, across a few different types. Fewer and you won't learn much. Many more and each one gets too little budget to judge fairly.</p></div></details><details><summary>Can I reuse the same hook across TikTok, Reels and Shorts?</summary><div class=\"faq__a\"><p>Often, yes, but adjust it. On-screen text needs to sit inside each platform's safe zone, and a hook that leans on a TikTok trend may feel out of place elsewhere. Test separately if the ad is running at real spend on more than one platform.</p></div></details></div>\n        <div class=\"author\"><img src=\"/studio/assets/brand/velozity-icon-512.png\" alt=\"\" width=\"54\" height=\"54\"><p><b>Written by the Velozity Global studio</b>Designers, editors and AI video producers who make launch videos, product ads, carousels and brand identities for brands that move fast.</p></div>\n      </article>\n      <aside class=\"side-cta\" aria-label=\"Work with us\">\n        <span class=\"chip-cat\">Work with us</span>\n        <h3>Get AI video and design made for your brand</h3>\n        <p>Launch videos, AI product films, carousels and brand identities, made by hand, with AI, or both.</p>\n        <ul><li>Reply within one business day</li><li>Ideas, timeline and a quote</li><li>AI and non-AI production</li></ul>\n        <a class=\"btn btn--accent\" href=\"/studio/#contact\" data-open-brief=\"\">Start a project <span class=\"btn__arrow\" aria-hidden=\"true\">→</span></a>\n      </aside>\n    </div>\n    <section class=\"related\" aria-labelledby=\"rel-title\">\n      <div class=\"wrap\">\n        <div class=\"related__head\"><h2 id=\"rel-title\">Keep reading</h2><a class=\"btn btn--ghost btn--sm\" href=\"/studio/guides/\">All guides</a></div>\n        <div class=\"post-cards\"><a class=\"post-card\" href=\"/studio/guides/viral-short-form-video-agency/\" data-cat=\"Viral Content\" data-text=\"what does a viral short-form video agency actually cost? hiring a viral short form video agency for reels, tiktok and shorts? what the monthly fee covers, sourced price bands, red flags and how to brief one properly. viral short form video agency viral content\">\n        <div class=\"post-card__img\"><img src=\"/studio/assets/video/posters/brand-square-they-built-stories.webp\" alt=\"\" width=\"480\" height=\"853\" loading=\"lazy\"></div>\n        <div class=\"post-card__body\">\n          <span class=\"post-card__cat\">Viral Content</span>\n          <h3>What Does a Viral Short-Form Video Agency Actually Cost?</h3>\n          <p>Hiring a viral short form video agency for Reels, TikTok and Shorts? What the monthly fee covers, sourced price bands, red flags and how to brief one properly.</p>\n          <span class=\"post-card__meta\">7 min read</span>\n        </div>\n      </a><a class=\"post-card\" href=\"/studio/guides/ai-generated-viral-videos-for-brands/\" data-cat=\"Viral Content\" data-text=\"15 ai-generated viral video formats brands can actually use in 2027 fifteen ai-generated viral video formats for brands, why each one travels, the brand risk in each, and how a social team can make them without the slop. ai generated viral videos for brands viral content\">\n        <div class=\"post-card__img\"><img src=\"/studio/assets/video/posters/sprite-kraken-product-film.webp\" alt=\"\" width=\"480\" height=\"853\" loading=\"lazy\"></div>\n        <div class=\"post-card__body\">\n          <span class=\"post-card__cat\">Viral Content</span>\n          <h3>15 AI-Generated Viral Video Formats Brands Can Actually Use in 2027</h3>\n          <p>Fifteen AI-generated viral video formats for brands, why each one travels, the brand risk in each, and how a social team can make them without the slop.</p>\n          <span class=\"post-card__meta\">9 min read</span>\n        </div>\n      </a><a class=\"post-card\" href=\"/studio/guides/social-media-agency-vs-freelancer-vs-in-house/\" data-cat=\"Social Media\" data-text=\"agency, freelancer or in-house social media? the cost and output math social media agency vs freelancer vs in-house, worked through with sourced salary and rate data, real workload hours and the hidden costs of each option. social media agency vs freelancer vs in-house social media\">\n        <div class=\"post-card__img\"><img src=\"/studio/assets/work/thumb/ember-campaigns-02.webp\" alt=\"\" width=\"480\" height=\"600\" loading=\"lazy\"></div>\n        <div class=\"post-card__body\">\n          <span class=\"post-card__cat\">Social Media</span>\n          <h3>Agency, Freelancer or In-House Social Media? The Cost and Output Math</h3>\n          <p>Social media agency vs freelancer vs in-house, worked through with sourced salary and rate data, real workload hours and the hidden costs of each option.</p>\n          <span class=\"post-card__meta\">8 min read</span>\n        </div>\n      </a></div>\n      </div>\n    </section>\n    <section class=\"end-cta\">\n      <div class=\"wrap\">\n        <h2>Ready to <em>launch</em> something people actually watch?</h2>\n        <p>AI video, videography and design for launches, products and feeds. Tell us what you're building.</p>\n        <a class=\"btn btn--accent\" href=\"/studio/#contact\" data-open-brief=\"\">Start a project <span class=\"btn__arrow\" aria-hidden=\"true\">→</span></a>\n      </div>\n    </section>"
+}

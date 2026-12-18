@@ -1,0 +1,158 @@
+{
+ "route": "/services/computer-vision/",
+ "template": "page",
+ "meta": {
+  "title": "Computer Vision Development Company India | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/services/computer-vision/",
+  "tags": {
+   "viewport": "width=device-width,initial-scale=1",
+   "description": "Computer vision development in India: PPE detection, people counting, ANPR, fire alerts and custom inspection models on your existing CCTV. From ₹5 Lakhs.",
+   "robots": "index, follow",
+   "theme-color": "#faf9f5",
+   "og:title": "Computer Vision Development Company India | Velozity Global",
+   "og:description": "Computer vision development in India: PPE detection, people counting, ANPR, fire alerts and custom inspection models on your existing CCTV. From ₹5 Lakhs.",
+   "og:type": "website",
+   "og:url": "https://www.velozityglobal.com/services/computer-vision/",
+   "og:site_name": "Velozity Global Solutions",
+   "og:image": "https://www.velozityglobal.com/assets/brand/og-default.png",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Computer Vision Development Company India | Velozity Global",
+   "twitter:description": "Computer vision development in India: PPE detection, people counting, ANPR, fire alerts and custom inspection models on your existing CCTV. From ₹5 Lakhs.",
+   "twitter:image": "https://www.velozityglobal.com/assets/brand/og-default.png"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Services",
+     "item": "https://www.velozityglobal.com/services/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Computer Vision"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "name": "Computer Vision Development",
+   "description": "Computer vision development in India: PPE detection, people counting, ANPR, fire alerts and custom inspection models on your existing CCTV. From ₹5 Lakhs.",
+   "areaServed": [
+    {
+     "@type": "Country",
+     "name": "India"
+    },
+    {
+     "@type": "Country",
+     "name": "United Arab Emirates"
+    }
+   ],
+   "provider": {
+    "@type": "Organization",
+    "name": "Velozity Global Solutions",
+    "url": "https://www.velozityglobal.com/",
+    "telephone": "+91-80720-64524",
+    "address": [
+     {
+      "@type": "PostalAddress",
+      "streetAddress": "No.43, Padmanaba Nagar, Choolaimedu",
+      "addressLocality": "Chennai",
+      "addressRegion": "Tamil Nadu",
+      "postalCode": "600094",
+      "addressCountry": "IN"
+     },
+     {
+      "@type": "PostalAddress",
+      "streetAddress": "1205, Park Place Tower, Sheikh Zayed Road",
+      "addressLocality": "Dubai",
+      "addressCountry": "AE"
+     }
+    ],
+    "sameAs": [
+     "https://www.linkedin.com/company/velozityglobal/",
+     "https://clutch.co/profile/velozity-global-solutions-india",
+     "https://www.trustpilot.com/review/velozityglobal.com",
+     "https://www.crunchbase.com/organization/velozity-global-solutions",
+     "https://www.instagram.com/velozityglobalsolutions/"
+    ]
+   },
+   "url": "https://www.velozityglobal.com/services/computer-vision/"
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Do we need new cameras for computer vision?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Usually not. Any IP camera that streams over RTSP or ONVIF can be used, including Hikvision, Dahua, CP Plus, Bosch and Axis. During the site survey we check resolution and angles and tell you if any camera needs to move or be replaced."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How much does computer vision development cost in India?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Packaged analytics on up to 16 cameras costs ₹5–10 Lakhs including the Edge AI Box. Full safety and analytics on up to 32 cameras costs ₹12–25 Lakhs. Custom-trained vision systems cost ₹20–50 Lakhs depending on data and integration."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can you build a custom model for our specific defect or object?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. We collect images from your line or site, label them, train and validate a model, then deploy it on the edge. The quality of your sample images matters more than anything else, so we start with a small data collection exercise."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does the system need internet?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Processing runs locally on the Edge AI Box, so detection works offline. Internet is only needed for remote dashboard access and WhatsApp alerts."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is PPE detection accurate in dusty or dark factory conditions?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Models are tuned on your own footage, including low light and infrared, before go-live. We review detections with your safety team during the pilot and adjust sensitivity until alerts are reliable enough to act on."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can the alerts connect to our existing systems?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Alerts can go to WhatsApp, SMS, email, a PA system, a siren or a webhook, and detections can be pushed to your ERP, access control or EHS software."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Where is the video stored?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "On your premises. With edge processing, video does not leave your site unless you choose to send specific clips to a cloud dashboard."
+     }
+    }
+   ]
+  }
+ ],
+ "html": "<section class=\"pp-hero\"><div class=\"wrap\"><div class=\"pp-hero-text\">\n<div class=\"breadcrumbs\"><a href=\"/\">Home</a><span>/</span><a href=\"/services/\">Services</a><span>/</span><span aria-current=\"page\">Computer Vision</span></div>\n<span class=\"eyebrow\"><i></i>Services · Computer Vision</span>\n<h1>Computer vision development company in India.</h1>\n<p class=\"pp-hero-outcome\">Velozity is a computer vision development company in India that puts AI on the cameras you already own. We build and run <a href=\"/products/cctv-os/\">CCTV OS</a>, the <a href=\"/hardware/factory-safety-detector/\">factory safety detector</a> and the <a href=\"/hardware/edge-ai-box/\">Edge AI Box</a> — so PPE detection, people counting, intrusion alerts and custom inspection models come from a team that ships vision systems into factories, warehouses and stores, not from a research lab.</p>\n<div class=\"actions\"><a class=\"btn light\" href=\"/inquiry/?interest=Computer%20Vision%20Development\">Get a quote <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a>\n<a class=\"btn ghost\" href=\"https://wa.me/918072064524?text=Hi%20Velozity,%20I%20am%20interested%20in%20Computer%20Vision%20Development.\" target=\"_blank\" rel=\"noopener\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\" width=\"16\" height=\"16\" style=\"display:inline-block;vertical-align:middle;margin-right:6px\"><path d=\"M17.47 14.38c-.28-.14-1.65-.82-1.9-.91-.26-.1-.44-.14-.63.14-.19.28-.73.91-.89 1.1-.16.19-.33.21-.6.07-.28-.14-1.17-.43-2.23-1.37-.82-.74-1.38-1.65-1.54-1.93-.16-.28-.02-.43.12-.57.13-.13.28-.33.42-.5.14-.16.19-.28.28-.47.1-.19.05-.35-.02-.5-.07-.14-.63-1.52-.86-2.08-.23-.55-.46-.47-.63-.48h-.54c-.19 0-.5.07-.76.35-.26.28-1 .98-1 2.38s1.02 2.76 1.17 2.95c.14.19 2.01 3.07 4.88 4.3.68.3 1.21.47 1.63.6.68.22 1.3.19 1.79.12.55-.08 1.65-.67 1.88-1.33.23-.65.23-1.21.16-1.33-.07-.12-.26-.19-.54-.33zM12.05 21.5c-1.77 0-3.5-.48-5.02-1.38l-.36-.21-3.73.98.99-3.63-.24-.37A9.43 9.43 0 0 1 2.5 12.05C2.5 6.8 6.8 2.5 12.05 2.5c2.55 0 4.95 1 6.76 2.8a9.5 9.5 0 0 1 2.8 6.75c0 5.25-4.3 9.55-9.56 9.55zM12.05.5C5.7.5.5 5.7.5 12.05c0 2.05.54 4.05 1.56 5.82L.5 23.5l5.78-1.52a11.5 11.5 0 0 0 5.77 1.55C18.4 23.53 23.6 18.33 23.6 12.05 23.6 5.77 18.4.5 12.05.5z\"></path></svg>WhatsApp us</a></div>\n</div></div></section><section class=\"pp-audience\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Who it is for</span>\n<h2>Who hires a computer vision development company.</h2></div>\n<ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Factories that need PPE, restricted-zone and forklift-proximity monitoring with evidence for safety audits</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Retail chains that want footfall, dwell time and heatmaps from the cameras already above the shop floor</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Warehouses and logistics yards that need intrusion alerts, vehicle logs and number plate recognition</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Manufacturers looking for visual quality inspection on the line — defects, missing parts, wrong labels</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Product companies that need a custom vision model built into their own app or device</span></li></ul></div></section><section class=\"pp-problem\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>The problem</span>\n<h2>Why camera systems fail to deliver.</h2></div>\n<div class=\"pp-problem-grid\"><div class=\"pp-pain\"><div class=\"pp-pain-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z\"></path></svg></div><h3>Cameras that only record</h3><p>Most CCTV footage is watched after something has gone wrong. A guard watching dozens of feeds cannot catch a missing helmet or a person in a restricted zone as it happens.</p></div><div class=\"pp-pain\"><div class=\"pp-pain-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 18a5 5 0 0 1-1-10 7 7 0 0 1 13-1 5.5 5.5 0 0 1 0 11H6z\"></path></svg></div><h3>Cloud analytics that do not fit Indian sites</h3><p>Streaming many camera feeds to the cloud needs upload bandwidth most factories and warehouses do not have, adds per-camera monthly fees, and sends sensitive footage off the premises.</p></div><div class=\"pp-pain\"><div class=\"pp-pain-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M10 18a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM16 16l6 6\"></path></svg></div><h3>Models that work in the demo, not on site</h3><p>A model trained on clean stock images struggles with dust, glare, night-time infrared and odd camera angles. Without tuning on your own footage, false alarms pile up and people stop trusting the alerts.</p></div></div></div></section><section class=\"pp-features\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>What we build</span>\n<h2>Computer vision we build and deploy.</h2></div>\n<div class=\"grid two\"><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l8 3v6c0 5-8 10-8 10S4 17 4 12V6l8-3zM8 12l3 3 5-6\"></path></svg></span><h3>PPE and safety compliance</h3><p>Detection of hard hats, safety vests, goggles, gloves and safety shoes, plus restricted-zone intrusion and pedestrian proximity to forklifts. Each violation is logged with a screenshot for EHS records.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75\"></path></svg></span><h3>People counting and footfall</h3><p>Entries, exits and occupancy by zone, with hourly trends, heatmaps and dwell time. Compare stores or floors on one dashboard and plan staffing on real numbers.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 2L3 14h9l-1 10 10-12h-9l1-10z\"></path></svg></span><h3>Fire, smoke and spill detection</h3><p>Visual detection of flames, smoke and liquid spills in large open spaces where ceiling smoke detectors react slowly. Alerts go to the right person within seconds.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2 5h12v13H2zM14 10h5l3 5v3h-8M7 22a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM18 22a3 3 0 1 0 0-6 3 3 0 0 0 0 6z\"></path></svg></span><h3>Vehicles and ANPR</h3><p>Automatic number plate recognition for gate access, parking and yard management, with entry and exit logs created automatically instead of in a register.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M10 18a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM16 16l6 6\"></path></svg></span><h3>Custom inspection models</h3><p>Models trained on your own images for quality inspection, queue length, counting parts on a conveyor or any visual pattern your business cares about. We collect, label and validate on your footage.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 3h18v7H3zM3 14h18v7H3zM7 6h1M7 17h1\"></path></svg></span><h3>Edge deployment on site</h3><p>Models run on our Edge AI Box with NVIDIA Jetson or RTX GPUs, connected to your existing IP cameras over RTSP. Works without internet; alerts reach WhatsApp, SMS, email or a siren.</p></article></div></div></section><section class=\"pp-steps\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>How it works</span>\n<h2>From camera feeds to useful alerts.</h2></div>\n<div class=\"pipeline\"><div><span>01</span><h3>Site survey</h3><p>We check camera models, resolution, angles, lighting and network, and confirm RTSP compatibility. You learn which cameras will work and where coverage is missing.</p></div><div><span>02</span><h3>Configure or train</h3><p>Pre-built models for PPE, counting, intrusion and fire are configured with zones and rules. Custom models are trained and validated on footage from your own site.</p></div><div><span>03</span><h3>Tune on live feeds</h3><p>We run the system on your live cameras, review detections with your team and adjust sensitivity until false alarms are rare enough to trust.</p></div><div><span>04</span><h3>Go live and report</h3><p>Alerts flow to supervisors, and daily, weekly and monthly reports are generated automatically. We monitor and retrain as conditions change.</p></div></div></div></section><section class=\"pp-pricing\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Pricing</span>\n<h2>Computer vision development cost.</h2></div><div class=\"pp-pricing-grid\"><div class=\"pricing-tier\"><h3>Packaged Analytics</h3><div class=\"tier-meta\"><strong>₹5–10 Lakhs</strong><span>Up to 16 cameras</span></div><p>People counting, intrusion detection and alerts on your existing cameras.</p><ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Edge AI Box hardware</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>People counting</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Intrusion detection</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>WhatsApp and email alerts</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Analytics dashboard</span></li></ul></div><div class=\"pricing-tier\"><h3>Safety + Analytics</h3><div class=\"tier-meta\"><strong>₹12–25 Lakhs</strong><span>Up to 32 cameras</span></div><p>Full safety monitoring for factories and sites, with vehicle tracking.</p><ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>PPE and safety compliance</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Fire and smoke detection</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>ANPR and vehicle logs</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Custom zone rules</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Monthly safety reports</span></li></ul></div><div class=\"pricing-tier\"><h3>Custom Vision System</h3><div class=\"tier-meta\"><strong>₹20–50 Lakhs</strong><span>10–20 weeks</span></div><p>Custom-trained models for inspection or your own product.</p><ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Data collection and labelling</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Custom model training</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Integration with ERP or access control</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Multi-site management</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Support SLA and retraining</span></li></ul></div></div><p style=\"margin-top:20px;color:var(--muted);font-size:.92rem\">Edge AI Box hardware on its own starts from ₹50,000 for up to 8 cameras. Enterprise and multi-site deployments are quoted after a site survey. See our <a href=\"/guides/ai-development-cost-in-india/\">AI development cost guide</a> for how vision projects are priced.</p></div></section><section class=\"pp-compare\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Comparison</span>\n<h2>Velozity computer vision vs typical video analytics.</h2></div>\n<div style=\"overflow-x:auto\"><table class=\"compare-table\"><thead><tr><th>Feature</th><th>Velozity</th><th>Typical alternatives</th></tr></thead><tbody><tr><td>Cameras</td><td><strong>Works with existing RTSP IP cameras — Hikvision, Dahua, CP Plus and others</strong></td><td>Proprietary cameras often required</td></tr><tr><td>Processing</td><td><strong>On site on an Edge AI Box</strong></td><td>Cloud upload of every feed</td></tr><tr><td>Monthly fees</td><td><strong>None for edge processing after purchase</strong></td><td>Per-camera subscription</td></tr><tr><td>Safety detections</td><td><strong>PPE, zones, forklift proximity, fire, smoke, spills</strong></td><td>Motion detection only</td></tr><tr><td>Custom models</td><td><strong>Trained on your own footage</strong></td><td>Fixed detection categories</td></tr><tr><td>Data privacy</td><td><strong>Video stays on your premises</strong></td><td>Footage leaves your site</td></tr></tbody></table></div></div></section><section class=\"pp-results\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Proof</span>\n<h2>Vision products we build and run.</h2></div>\n<div class=\"article-callout\"><h3>CCTV OS, the factory safety detector and the Edge AI Box</h3><p><a href=\"/products/cctv-os/\">CCTV OS</a> adds people counting, intrusion detection, fire and smoke alerts and crowd analytics to existing cameras, with escalation when nobody acknowledges an alert. The <a href=\"/hardware/factory-safety-detector/\">factory safety detector</a> logs every PPE and zone violation with evidence for audits. Both run on our <a href=\"/edge-ai-box-cctv/\">Edge AI Box</a> on site. When we build a custom vision system for you, it uses the same pipeline and the same engineers.</p>\n<a class=\"text-link\" href=\"/ai-cctv-analytics-india/\">See AI CCTV analytics <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></section><section class=\"pp-faq\"><div class=\"wrap\"><div class=\"faq-grid\"><div><span class=\"eyebrow\"><i></i>FAQ</span>\n<h2>Computer vision development company India — FAQs.</h2></div>\n<div class=\"faq-list\"><details><summary>Do we need new cameras for computer vision?<span>+</span></summary><p>Usually not. Any IP camera that streams over RTSP or ONVIF can be used, including Hikvision, Dahua, CP Plus, Bosch and Axis. During the site survey we check resolution and angles and tell you if any camera needs to move or be replaced.</p></details><details><summary>How much does computer vision development cost in India?<span>+</span></summary><p>Packaged analytics on up to 16 cameras costs ₹5–10 Lakhs including the Edge AI Box. Full safety and analytics on up to 32 cameras costs ₹12–25 Lakhs. Custom-trained vision systems cost ₹20–50 Lakhs depending on data and integration.</p></details><details><summary>Can you build a custom model for our specific defect or object?<span>+</span></summary><p>Yes. We collect images from your line or site, label them, train and validate a model, then deploy it on the edge. The quality of your sample images matters more than anything else, so we start with a small data collection exercise.</p></details><details><summary>Does the system need internet?<span>+</span></summary><p>No. Processing runs locally on the Edge AI Box, so detection works offline. Internet is only needed for remote dashboard access and WhatsApp alerts.</p></details><details><summary>Is PPE detection accurate in dusty or dark factory conditions?<span>+</span></summary><p>Models are tuned on your own footage, including low light and infrared, before go-live. We review detections with your safety team during the pilot and adjust sensitivity until alerts are reliable enough to act on.</p></details><details><summary>Can the alerts connect to our existing systems?<span>+</span></summary><p>Yes. Alerts can go to WhatsApp, SMS, email, a PA system, a siren or a webhook, and detections can be pushed to your ERP, access control or EHS software.</p></details><details><summary>Where is the video stored?<span>+</span></summary><p>On your premises. With edge processing, video does not leave your site unless you choose to send specific clips to a cloud dashboard.</p></details></div></div></div></section><section class=\"pp-guides\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Related</span>\n<h2>Explore more.</h2></div><div class=\"grid two\"><a class=\"card\" href=\"/ai-cctv-analytics-india/\"><h3>AI CCTV analytics India</h3><p>People counting, PPE and intrusion on existing cameras.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: AI CCTV analytics India</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card\" href=\"/hardware/factory-safety-detector/\"><h3>Factory safety detector</h3><p>PPE, zone and spill monitoring for manufacturers.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Factory safety detector</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card\" href=\"/edge-ai-box-cctv/\"><h3>Edge AI Box for CCTV</h3><p>On-site GPU processing for 8–32 cameras.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Edge AI Box for CCTV</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card\" href=\"/blog/ai-use-cases-for-manufacturing-india/\"><h3>AI use cases for manufacturing</h3><p>Where AI pays off on Indian factory floors.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: AI use cases for manufacturing</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a></div></div></section><section class=\"cta-section dark\"><div class=\"wrap cta-grid\"><div><span class=\"eyebrow\"><i></i>A conversation is a good place to start</span>\n<h2>Your cameras already see everything. <br><span>Let them tell you what matters.</span></h2>\n<p>Tell us how many cameras you have and what you want to detect. We will plan a site survey and an honest scope.<br>Call us: <a href=\"tel:+918072064524\" style=\"color:#fff\">+91 80720 64524</a></p>\n<div class=\"actions\"><a class=\"btn light\" href=\"/contact/\">Talk to our team <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a>\n<a class=\"btn ghost\" href=\"/inquiry/?interest=Computer%20Vision%20Development\">Send a project brief <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div>\n</div></section>"
+}

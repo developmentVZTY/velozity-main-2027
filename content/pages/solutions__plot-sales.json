@@ -1,0 +1,158 @@
+{
+ "route": "/solutions/plot-sales/",
+ "template": "page",
+ "meta": {
+  "title": "Plot Booking Software for Layout Projects | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/solutions/plot-sales/",
+  "tags": {
+   "viewport": "width=device-width,initial-scale=1",
+   "description": "Plot booking software with an interactive layout map, live plot availability, holds, token payments and channel partner links. Built in Chennai, from ₹5 Lakhs.",
+   "robots": "index, follow",
+   "theme-color": "#faf9f5",
+   "og:title": "Plot Booking Software for Layout Projects | Velozity Global",
+   "og:description": "Plot booking software with an interactive layout map, live plot availability, holds, token payments and channel partner links. Built in Chennai, from ₹5 Lakhs.",
+   "og:type": "website",
+   "og:url": "https://www.velozityglobal.com/solutions/plot-sales/",
+   "og:site_name": "Velozity Global Solutions",
+   "og:image": "https://www.velozityglobal.com/assets/brand/og-default.png",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Plot Booking Software for Layout Projects | Velozity Global",
+   "twitter:description": "Plot booking software with an interactive layout map, live plot availability, holds, token payments and channel partner links. Built in Chennai, from ₹5 Lakhs.",
+   "twitter:image": "https://www.velozityglobal.com/assets/brand/og-default.png"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Solutions",
+     "item": "https://www.velozityglobal.com/solutions/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Plot Sales"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "name": "Plot Booking Software Development",
+   "description": "Plot booking software with an interactive layout map, live plot availability, holds, token payments and channel partner links. Built in Chennai, from ₹5 Lakhs.",
+   "areaServed": [
+    {
+     "@type": "Country",
+     "name": "India"
+    },
+    {
+     "@type": "Country",
+     "name": "United Arab Emirates"
+    }
+   ],
+   "provider": {
+    "@type": "Organization",
+    "name": "Velozity Global Solutions",
+    "url": "https://www.velozityglobal.com/",
+    "telephone": "+91-80720-64524",
+    "address": [
+     {
+      "@type": "PostalAddress",
+      "streetAddress": "No.43, Padmanaba Nagar, Choolaimedu",
+      "addressLocality": "Chennai",
+      "addressRegion": "Tamil Nadu",
+      "postalCode": "600094",
+      "addressCountry": "IN"
+     },
+     {
+      "@type": "PostalAddress",
+      "streetAddress": "1205, Park Place Tower, Sheikh Zayed Road",
+      "addressLocality": "Dubai",
+      "addressCountry": "AE"
+     }
+    ],
+    "sameAs": [
+     "https://www.linkedin.com/company/velozityglobal/",
+     "https://clutch.co/profile/velozity-global-solutions-india",
+     "https://www.trustpilot.com/review/velozityglobal.com",
+     "https://www.crunchbase.com/organization/velozity-global-solutions",
+     "https://www.instagram.com/velozityglobalsolutions/"
+    ]
+   },
+   "url": "https://www.velozityglobal.com/solutions/plot-sales/"
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is plot booking software?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Plot booking software manages the inventory of a plotted layout: which plots are available, held, booked or sold, at what price, and for which buyer. Ours shows that inventory on an interactive layout map so buyers and sales staff can pick plots visually, and it handles holds, bookings and partner leads."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How much does plot booking software cost?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A layout map with live inventory for one project typically costs ₹5–12 Lakhs. A full workflow with holds, partners and lead management is ₹12–30 Lakhs, and a multi-project platform with 360 tours is ₹30–60 Lakhs. We quote a fixed price after seeing your layout."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can buyers book a plot online?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Buyers can enquire, request a hold and, if you choose, pay a token amount online through a payment gateway. The legal booking, agreement and registration still happen offline with your team, as they do today."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do you stop two people booking the same plot?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The database allows only one active hold per plot. If two sales executives try to hold the same plot at the same moment, one succeeds and the other is told it is taken. Further requests go on a waitlist."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can we hide prices from the public?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. You can show prices, hide them behind 'price on request', or show them only to logged-in sales staff and selected partners. Booked and sold plots can be shown separately or merged as 'sold'."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "We already have a CRM. Do we need to replace it?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The plot module can push enquiries and status changes to your CRM through webhooks or an API, or work with RealEstate OS if you use it. We do not ask you to move your lead history."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can it handle multiple phases and blocks?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Plots are grouped by phase and block, filters work across them, and you can release a new phase without touching the sold inventory of earlier ones."
+     }
+    }
+   ]
+  }
+ ],
+ "html": "<section class=\"pp-hero\"><div class=\"wrap\"><div class=\"pp-hero-text\">\n<div class=\"breadcrumbs\"><a href=\"/\">Home</a><span>/</span><a href=\"/solutions/\">Solutions</a><span>/</span><span aria-current=\"page\">Plot Sales</span></div>\n<span class=\"eyebrow\"><i></i>Solutions · Real Estate</span>\n<h1>Plot booking software for layout developers.</h1>\n<p class=\"pp-hero-outcome\">Plot booking software should stop two sales executives from promising the same corner plot to two families. Velozity builds an interactive layout map where every plot is clickable and coloured by live status, with holds that expire on their own, optional token payments and tracked links for channel partners. It connects to <a href=\"/products/realestate-os/\">RealEstate OS</a> or the CRM you already use.</p>\n<div class=\"actions\"><a class=\"btn light\" href=\"/inquiry/?interest=Plot%20Booking%20Software\">Get a quote <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a>\n<a class=\"btn ghost\" href=\"https://wa.me/918072064524?text=Hi%20Velozity,%20I%20am%20interested%20in%20Plot%20Booking%20Software.\" target=\"_blank\" rel=\"noopener\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\" width=\"16\" height=\"16\" style=\"display:inline-block;vertical-align:middle;margin-right:6px\"><path d=\"M17.47 14.38c-.28-.14-1.65-.82-1.9-.91-.26-.1-.44-.14-.63.14-.19.28-.73.91-.89 1.1-.16.19-.33.21-.6.07-.28-.14-1.17-.43-2.23-1.37-.82-.74-1.38-1.65-1.54-1.93-.16-.28-.02-.43.12-.57.13-.13.28-.33.42-.5.14-.16.19-.28.28-.47.1-.19.05-.35-.02-.5-.07-.14-.63-1.52-.86-2.08-.23-.55-.46-.47-.63-.48h-.54c-.19 0-.5.07-.76.35-.26.28-1 .98-1 2.38s1.02 2.76 1.17 2.95c.14.19 2.01 3.07 4.88 4.3.68.3 1.21.47 1.63.6.68.22 1.3.19 1.79.12.55-.08 1.65-.67 1.88-1.33.23-.65.23-1.21.16-1.33-.07-.12-.26-.19-.54-.33zM12.05 21.5c-1.77 0-3.5-.48-5.02-1.38l-.36-.21-3.73.98.99-3.63-.24-.37A9.43 9.43 0 0 1 2.5 12.05C2.5 6.8 6.8 2.5 12.05 2.5c2.55 0 4.95 1 6.76 2.8a9.5 9.5 0 0 1 2.8 6.75c0 5.25-4.3 9.55-9.56 9.55zM12.05.5C5.7.5.5 5.7.5 12.05c0 2.05.54 4.05 1.56 5.82L.5 23.5l5.78-1.52a11.5 11.5 0 0 0 5.77 1.55C18.4 23.53 23.6 18.33 23.6 12.05 23.6 5.77 18.4.5 12.05.5z\"></path></svg>WhatsApp us</a></div>\n</div></div></section><section class=\"pp-audience\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Who it is for</span>\n<h2>Who uses plot booking software.</h2></div>\n<ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Developers selling DTCP- or CMDA-approved plotted layouts with 100 to 1,000+ plots</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Sales managers who control pricing, premiums and holds across several phases</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Sales teams tired of checking a shared Excel sheet before every buyer call</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Developers who sell heavily through brokers and channel partners and need clean attribution</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Landowners and joint-venture partners who need a reserved share of plots kept off the market</span></li></ul></div></section><section class=\"pp-problem\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>The problem</span>\n<h2>Why plot sales go wrong on spreadsheets.</h2></div>\n<div class=\"pp-problem-grid\"><div class=\"pp-pain\"><div class=\"pp-pain-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z\"></path></svg></div><h3>The Excel sheet is always one call behind</h3><p>Status lives in a spreadsheet that one person updates when they remember. Meanwhile a sales executive tells a buyer Plot 45 is free, a partner shares the same plot with their client, and somebody has an awkward phone call to make.</p></div><div class=\"pp-pain\"><div class=\"pp-pain-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75\"></path></svg></div><h3>Holds that never end</h3><p>A plot is 'kept aside' for a customer who said they would pay next week. Three weeks later it is still held, nobody remembers why, and genuine buyers were turned away.</p></div><div class=\"pp-pain\"><div class=\"pp-pain-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20.6 11.1l-8.7-8.7A2 2 0 0 0 10.5 2H4a2 2 0 0 0-2 2v6.5a2 2 0 0 0 .6 1.4l8.7 8.7a2 2 0 0 0 2.8 0l6.5-6.5a2 2 0 0 0 0-2.8zM7 7h.01\"></path></svg></div><h3>Broker leads you cannot trace</h3><p>Channel partners send buyers, the buyer walks in directly, and two people claim the commission. Without tracked links and a record of who introduced whom, every disputed booking costs you money or goodwill.</p></div></div></div></section><section class=\"pp-features\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>What we build</span>\n<h2>What our plot booking software does.</h2></div>\n<div class=\"grid two\"><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 4h6v6H4zM14 14h6v6h-6zM7 10v7h7M14 7h6M17 4v6\"></path></svg></span><h3>Interactive layout map</h3><p>Your approved master plan becomes a zoomable vector map where every plot is a shape with its number. Buyers and sales staff can pick plots on the map, on a 360 aerial view, or from a filterable list.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z\"></path></svg></span><h3>Live plot availability</h3><p>Plots are coloured by status: available, on hold, blocked, booked or sold. When a manager changes a status, every open screen updates within seconds, and live counters show how many plots are left in each phase.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 11V7a7 7 0 0 1 14 0v4M3 11h18v11H3z\"></path></svg></span><h3>Holds that expire automatically</h3><p>A sales executive can hold a plot for a named customer for a set time, 48 hours by default. Only one active hold per plot is allowed; the next request joins a waitlist and is notified when the hold expires.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6\"></path></svg></span><h3>Booking and token payment</h3><p>Record the booking advance against the plot, or let buyers pay a token online through a payment gateway such as Razorpay to secure a hold. Pricing rules handle base rate per sq.ft and premiums for corner, park-facing or east-facing plots.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75\"></path></svg></span><h3>Channel partner links</h3><p>Partners get their own logins and tracked share links, see only their leads, and can be shown or hidden prices. Every enquiry records which partner it came from, so commission disputes end before they start.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l8 3v6c0 5-8 10-8 10S4 17 4 12V6l8-3zM8 12l3 3 5-6\"></path></svg></span><h3>Audit trail and reports</h3><p>Every status and price change is logged with who, when and why. Reports show inventory by status and value, sales velocity, leads by source and plot, and each executive's performance.</p></article></div></div></section><section class=\"pp-steps\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>How it works</span>\n<h2>How we set up plot booking software for your layout.</h2></div>\n<div class=\"pipeline\"><div><span>01</span><h3>Import the layout and plot schedule</h3><p>You send the DWG, DXF or high-resolution PDF of the approved layout and the plot schedule with area, dimensions and facing. We convert it into a clickable map.</p></div><div><span>02</span><h3>Configure pricing and rules</h3><p>We set the base rate, premiums, hold duration, maximum holds per executive and who can approve what, so the software follows your sales policy, not ours.</p></div><div><span>03</span><h3>Pilot with your sales team</h3><p>Your team runs real enquiries through the system for a week or two with us on hand. We fix what gets in their way before you announce it to partners.</p></div><div><span>04</span><h3>Go live and add projects</h3><p>Buyers and partners get links, and the inventory becomes the single source of truth. New phases and projects are added from the admin console.</p></div></div></div></section><section class=\"pp-pricing\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Pricing</span>\n<h2>Plot booking software cost.</h2></div><div class=\"pp-pricing-grid\"><div class=\"pricing-tier\"><h3>Layout map + inventory</h3><div class=\"tier-meta\"><strong>₹5–12 Lakhs</strong><span>4–6 weeks</span></div><p>For one project that needs a clickable map and live status for its sales team.</p><ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Interactive 2D layout map</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Live plot status and filters</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Inventory admin with Excel import</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Enquiry form with plot pre-filled</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>WhatsApp alerts to sales</span></li></ul></div><div class=\"pricing-tier\"><h3>Full sales workflow</h3><div class=\"tier-meta\"><strong>₹12–30 Lakhs</strong><span>8–12 weeks</span></div><p>Holds, bookings, partners and leads in one system.</p><ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Everything in Layout map</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Holds with expiry and waitlist</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Pricing rules and premiums</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Channel partner portal</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Lead mini-CRM and reports</span></li></ul></div><div class=\"pricing-tier\"><h3>Immersive multi-project platform</h3><div class=\"tier-meta\"><strong>₹30–60 Lakhs</strong><span>12–16 weeks</span></div><p>For developers running several layouts who want 360 tours tied to inventory.</p><ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Everything in Full workflow</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Drone + CGI 360 aerial tour</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Plot outlines inside the 360 view</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Token payment gateway</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Multiple projects and brands</span></li></ul></div></div><p style=\"margin-top:20px;color:var(--muted);font-size:.92rem\">Indicative ranges. If you already use RealEstate OS (from ₹25,000/month) for leads, the plot module plugs into it rather than duplicating a CRM.</p></div></section><section class=\"pp-compare\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Comparison</span>\n<h2>Velozity vs spreadsheets and generic real estate CRMs.</h2></div>\n<div style=\"overflow-x:auto\"><table class=\"compare-table\"><thead><tr><th>Feature</th><th>Velozity</th><th>Typical alternatives</th></tr></thead><tbody><tr><td>Plot selection</td><td><strong>Clickable layout map and 360 aerial view</strong></td><td>Plot numbers in a spreadsheet</td></tr><tr><td>Double booking</td><td><strong>Prevented by the database, one hold per plot</strong></td><td>Depends on someone checking first</td></tr><tr><td>Hold expiry</td><td><strong>Automatic, with waitlist notification</strong></td><td>Manual, often forgotten</td></tr><tr><td>Channel partners</td><td><strong>Tracked links and partner-only views</strong></td><td>Shared PDFs and WhatsApp forwards</td></tr><tr><td>Premium pricing</td><td><strong>Corner, park-facing and facing premiums calculated</strong></td><td>Calculated by hand per quote</td></tr><tr><td>Audit trail</td><td><strong>Every status and price change logged</strong></td><td>Overwritten cells</td></tr></tbody></table></div></div></section><section class=\"pp-results\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Proof</span>\n<h2>Built by people who build real estate software.</h2></div>\n<div class=\"article-callout\"><h3>Plot inventory, leads and follow-up in one place.</h3><p>We have scoped an immersive plot sales platform in detail for a plotted-layout developer in Tamil Nadu: a clickable master plan, live five-state plot status, holds with expiry and partner-tagged links. It sits alongside <a href=\"/products/realestate-os/\">RealEstate OS</a>, our CRM that captures leads from 99acres, MagicBricks, Housing.com and ads and follows up on WhatsApp, and <a href=\"/services/real-estate-ai-agent/\">Aurelle</a>, which answers buyer enquiries on chat and by phone and books site visits.</p>\n<a class=\"text-link\" href=\"/products/realestate-os/\">See RealEstate OS <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></section><section class=\"pp-faq\"><div class=\"wrap\"><div class=\"faq-grid\"><div><span class=\"eyebrow\"><i></i>FAQ</span>\n<h2>Plot booking software — FAQs.</h2></div>\n<div class=\"faq-list\"><details><summary>What is plot booking software?<span>+</span></summary><p>Plot booking software manages the inventory of a plotted layout: which plots are available, held, booked or sold, at what price, and for which buyer. Ours shows that inventory on an interactive layout map so buyers and sales staff can pick plots visually, and it handles holds, bookings and partner leads.</p></details><details><summary>How much does plot booking software cost?<span>+</span></summary><p>A layout map with live inventory for one project typically costs ₹5–12 Lakhs. A full workflow with holds, partners and lead management is ₹12–30 Lakhs, and a multi-project platform with 360 tours is ₹30–60 Lakhs. We quote a fixed price after seeing your layout.</p></details><details><summary>Can buyers book a plot online?<span>+</span></summary><p>Buyers can enquire, request a hold and, if you choose, pay a token amount online through a payment gateway. The legal booking, agreement and registration still happen offline with your team, as they do today.</p></details><details><summary>How do you stop two people booking the same plot?<span>+</span></summary><p>The database allows only one active hold per plot. If two sales executives try to hold the same plot at the same moment, one succeeds and the other is told it is taken. Further requests go on a waitlist.</p></details><details><summary>Can we hide prices from the public?<span>+</span></summary><p>Yes. You can show prices, hide them behind 'price on request', or show them only to logged-in sales staff and selected partners. Booked and sold plots can be shown separately or merged as 'sold'.</p></details><details><summary>We already have a CRM. Do we need to replace it?<span>+</span></summary><p>No. The plot module can push enquiries and status changes to your CRM through webhooks or an API, or work with RealEstate OS if you use it. We do not ask you to move your lead history.</p></details><details><summary>Can it handle multiple phases and blocks?<span>+</span></summary><p>Yes. Plots are grouped by phase and block, filters work across them, and you can release a new phase without touching the sold inventory of earlier ones.</p></details></div></div></div></section><section class=\"pp-guides\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Related</span>\n<h2>Explore more.</h2></div><div class=\"grid two\"><a class=\"card\" href=\"/solutions/virtual-tours/\"><h3>360 virtual tours for real estate</h3><p>Drone + CGI aerials with clickable plots.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: 360 virtual tours for real estate</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card\" href=\"/solutions/real-estate/\"><h3>Real estate CRM software</h3><p>RERA mapping and channel partner management.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Real estate CRM software</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card\" href=\"/real-estate-lead-management-software/\"><h3>Real estate lead management</h3><p>Portal leads, AI scoring and telecaller assignment.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Real estate lead management</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card\" href=\"/services/real-estate-ai-agent/\"><h3>Aurelle real estate AI agent</h3><p>Answers enquiries and books site visits 24/7.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Aurelle real estate AI agent</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a></div></div></section><section class=\"cta-section dark\"><div class=\"wrap cta-grid\"><div><span class=\"eyebrow\"><i></i>A conversation is a good place to start</span>\n<h2>One map. Every plot. <br><span>Always up to date.</span></h2>\n<p>Send us your layout and plot schedule. We will show you what your project looks like as a live, clickable map and give you a fixed quote.<br>Call us: <a href=\"tel:+918072064524\" style=\"color:#fff\">+91 80720 64524</a></p>\n<div class=\"actions\"><a class=\"btn light\" href=\"/contact/\">Talk to our team <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a>\n<a class=\"btn ghost\" href=\"/inquiry/?interest=Plot%20Booking%20Software\">Send a project brief <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div>\n</div></section>"
+}

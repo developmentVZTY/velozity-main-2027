@@ -1,0 +1,39 @@
+{
+ "route": "/resources/",
+ "template": "page",
+ "meta": {
+  "title": "AI & Software Resources | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/resources/",
+  "tags": {
+   "viewport": "width=device-width,initial-scale=1",
+   "description": "AI and software resources from Velozity Global: AI use cases, cost guides, engineering insights, technology partners and answers to frequent questions.",
+   "robots": "index, follow",
+   "theme-color": "#faf9f5",
+   "og:title": "Resources | Velozity Global",
+   "og:description": "AI and software resources from Velozity Global: AI use cases, cost guides, engineering insights, technology partners and answers to frequent questions.",
+   "og:type": "website",
+   "og:url": "https://www.velozityglobal.com/resources/",
+   "og:site_name": "Velozity Global Solutions",
+   "og:image": "https://www.velozityglobal.com/assets/brand/og-default.png",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Resources | Velozity Global",
+   "twitter:description": "AI and software resources from Velozity Global: AI use cases, cost guides, engineering insights, technology partners and answers to frequent questions.",
+   "twitter:image": "https://www.velozityglobal.com/assets/brand/og-default.png"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "WebPage",
+   "name": "Resources",
+   "description": "AI and software resources from Velozity Global: AI use cases, cost guides, engineering insights, technology partners and answers to frequent questions.",
+   "url": "https://www.velozityglobal.com/resources/",
+   "dateModified": "2026-09-22",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Velozity Global Solutions"
+   }
+  }
+ ],
+ "html": "<section class=\"page-hero\"><div class=\"wrap\"><span class=\"eyebrow\"><i></i>The knowledge hub</span><h1>AI and software resources. <br><span>Explore what’s possible. Understand what it takes.</span></h1><p>Practical resources to help you think through your next AI capability.</p></div></section><section class=\"section wrap section-topless\"><div class=\"grid two\"><a class=\"card \" href=\"/use-cases/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 4h6v6H4zM14 14h6v6h-6zM7 10v7h7M14 7h6M17 4v6\"></path></svg></span><h3>AI use cases</h3><p>Sixteen solution blueprints across real business workflows.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: AI use cases</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card \" href=\"/insights/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M10 18a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM16 16l6 6\"></path></svg></span><h3>Insights</h3><p>Seven perspectives on building and operating useful AI.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Insights</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card \" href=\"/technology/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 18a5 5 0 0 1-1-10 7 7 0 0 1 13-1 5.5 5.5 0 0 1 0 11H6z\"></path></svg></span><h3>Technology ecosystem</h3><p>The platforms and engineering capabilities we bring together.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Technology ecosystem</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card \" href=\"/faqs/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM16 8l-3 5-5 3 3-5 5-3z\"></path></svg></span><h3>FAQs</h3><p>Answers about starting, building, and operating a project.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: FAQs</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a></div></section><section class=\"cta-section dark\"><div class=\"wrap cta-grid\"><div><span class=\"eyebrow\"><i></i>A conversation is a good place to start</span><h2>Your next big idea. <br><span>Let’s make it work.</span></h2><p>Tell us what could work better.<br>We'll help you find the intelligent way forward.</p><div class=\"actions\"><a class=\"btn light\" href=\"/contact/\">Talk to our team<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn ghost\" href=\"/inquiry/\">Send a project brief<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></div></section>"
+}

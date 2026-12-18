@@ -1,0 +1,115 @@
+{
+ "route": "/studio/guides/brand-identity-design-cost/",
+ "template": "guide",
+ "meta": {
+  "title": "Brand Identity Design Cost by Budget | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/studio/guides/brand-identity-design-cost/",
+  "tags": {
+   "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+   "description": "Brand identity design cost by deliverable: what's in the folder at each budget, from marketplace packs to full studio systems, with sourced price ranges.",
+   "robots": "index, follow, max-image-preview:large",
+   "og:type": "article",
+   "og:site_name": "Velozity Global",
+   "og:title": "Brand Identity Design Cost and What You Actually Get at Each Budget",
+   "og:description": "Brand identity design cost by deliverable: what's in the folder at each budget, from marketplace packs to full studio systems, with sourced price ranges.",
+   "og:url": "https://www.velozityglobal.com/studio/guides/brand-identity-design-cost/",
+   "og:image": "https://www.velozityglobal.com/studio/assets/og/brand-identity-design-cost.jpg",
+   "og:image:width": "1200",
+   "og:image:height": "630",
+   "og:image:alt": "Brand Identity Design Cost and What You Actually Get at Each Budget",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Brand Identity Design Cost and What You Actually Get at Each Budget",
+   "twitter:description": "Brand identity design cost by deliverable: what's in the folder at each budget, from marketplace packs to full studio systems, with sourced price ranges.",
+   "twitter:image": "https://www.velozityglobal.com/studio/assets/og/brand-identity-design-cost.jpg",
+   "theme-color": "#0A0A0B"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "BlogPosting",
+   "headline": "Brand Identity Design Cost and What You Actually Get at Each Budget",
+   "description": "Brand identity design cost by deliverable: what's in the folder at each budget, from marketplace packs to full studio systems, with sourced price ranges.",
+   "datePublished": "2026-12-07",
+   "dateModified": "2026-12-07",
+   "mainEntityOfPage": "https://www.velozityglobal.com/studio/guides/brand-identity-design-cost/",
+   "keywords": "brand identity design cost",
+   "image": "https://www.velozityglobal.com/studio/assets/og/brand-identity-design-cost.jpg",
+   "author": {
+    "@type": "Organization",
+    "name": "Velozity Global"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Velozity Global",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://www.velozityglobal.com/studio/assets/brand/velozity-icon-512.png"
+    }
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/studio/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://www.velozityglobal.com/studio/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Brand Identity Design Cost and What You Actually Get at Each Budget",
+     "item": "https://www.velozityglobal.com/studio/guides/brand-identity-design-cost/"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Why is a brand identity more expensive than a logo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Because a logo is one element and an identity is the set of rules around it: colour, type, imagery, layouts and templates. Each element takes design time, and the rules take testing across real applications. That's what makes your marketing look like one company."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I buy a logo now and the identity later?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, and it's often sensible. Just make sure you own the vector source files so a future designer can build around the mark, or redraw it if needed. Expect a later identity project to suggest refining the logo too."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do brand identity packages include the website?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Rarely in full. Many include web direction, such as a homepage concept or UI styles, but the site design and build are separate projects. Ask for the split in writing."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I know if a quote is fair?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Compare it against the deliverables list, the number of rounds and the seniority of the people doing the work, not against another quote's total. Public references like Clutch's agency data and marketplace package prices help you see where it sits."
+     }
+    }
+   ]
+  }
+ ],
+ "html": "<header class=\"wrap post-head\">\n      <div class=\"post-head__inner\">\n        <ol class=\"crumbs\"><li><a href=\"/studio/\">Home</a></li><li><a href=\"/studio/guides/\">Guides</a></li><li>Branding</li></ol>\n        <span class=\"chip-cat\">Branding</span>\n        <h1 class=\"post-title\">Brand Identity Design Cost and What You Actually Get at Each Budget</h1>\n        <p class=\"post-dek\">Two quotes for \"a brand identity\" can differ by a factor of fifty and both be fair. The difference is in the folder you receive at the end.</p>\n        <div class=\"post-meta\">\n          <span class=\"post-meta__by\"><img src=\"/studio/assets/brand/velozity-icon-512.png\" alt=\"\" width=\"34\" height=\"34\">Velozity Global Studio</span>\n          <span>Updated 7 December 2026</span>\n          <span>6 min read</span>\n        </div>\n      </div>\n      <div class=\"post-hero\">\n        <div class=\"post-hero__bg\" style=\"background-image:url('../../assets/work/full/athletic-pulse-01.webp')\"></div>\n        <img src=\"/studio/assets/work/full/athletic-pulse-01.webp\" alt=\"Retro Running Club · Hero for Retro Running Club\" width=\"736\" height=\"913\" loading=\"lazy\">\n        <span class=\"post-hero__label\">Retro Running Club identity: a hero lockup built to stretch across tags, merch and campaign graphics</span>\n      </div>\n    </header>\n    <div class=\"wrap post-layout\">\n      <nav class=\"toc\" aria-label=\"On this page\">\n        <p class=\"toc__title\">On this page</p>\n        <ol><li><a href=\"#brand-identity-design-cost-where-the-market-sits\">Brand identity design cost: where the market sits</a></li><li><a href=\"#budget-band-1-the-marketplace-pack\">Budget band 1: the marketplace pack</a></li><li><a href=\"#budget-band-2-the-experienced-freelancer\">Budget band 2: the experienced freelancer</a></li><li><a href=\"#budget-band-3-the-small-studio\">Budget band 3: the small studio</a></li><li><a href=\"#budget-band-4-the-agency-programme\">Budget band 4: the agency programme</a></li><li><a href=\"#a-deliverables-cheat-sheet\">A deliverables cheat sheet</a></li><li><a href=\"#four-questions-that-explain-most-of-the-price\">Four questions that explain most of the price</a></li><li><a href=\"#what-wed-do-with-a-fixed-budget\">What we'd do with a fixed budget</a></li><li><a href=\"#frequently-asked-questions\">Frequently asked questions</a></li></ol>\n        <div class=\"toc__progress\" aria-hidden=\"true\"><i></i></div>\n      </nav>\n      <article class=\"prose\" id=\"article\">\n        \n        <p>A founder sent us two quotes last year and asked which one was overcharging. One was for a few hundred dollars. The other was comfortably into five figures. Both said \"brand identity\". Neither was overcharging. One was selling a logo with a colour sheet, and the other was selling a system a twenty-person marketing team could use for five years.</p>\n<p>That's the problem with <strong>brand identity design cost</strong>: the phrase covers wildly different products. So instead of one price, this guide walks through what you should expect to <em>receive</em> at each budget, and what's missing. If you know what's in the folder, you can judge the price.</p>\n<h2 id=\"brand-identity-design-cost-where-the-market-sits\">Brand identity design cost: where the market sits</h2>\n<p>A few public reference points, so we're not guessing:</p>\n<ul>\n<li>99designs sells a <a href=\"https://99designs.com/logo-brand-identity-pack-design\">logo and brand guide from $329 and a brand launch package from $599</a>, run as contests or one-to-one projects.</li>\n<li>Clutch's verified reviews put <a href=\"https://clutch.co/agencies/branding/pricing\">most branding agency projects between $10,000 and $49,999</a>, with an average hourly rate of $100 to $149.</li>\n<li>Agency hourly rates on that same Clutch data range from $25 to $49 in India up to $100 to $149 in the US, so geography alone can move a quote by several times.</li>\n</ul>\n<p>Freelancers fill the gap between those numbers, and their prices depend almost entirely on experience and how much of the system they're building.</p>\n<h2 id=\"budget-band-1-the-marketplace-pack\">Budget band 1: the marketplace pack</h2>\n<p><strong>What's in the folder:</strong> a logo in a few formats, maybe a business card and social avatar, and a short brand guide listing colours and fonts.</p>\n<p><strong>What's missing:</strong> any thinking about who the brand is for. Usually no secondary marks, no type hierarchy, no layout rules, no imagery direction. You choose from concepts made by designers who've read your brief for ten minutes.</p>\n<p><strong>Who it suits:</strong> a side project, a pre-revenue test, or a local business that needs something tidy on a sign this month.</p>\n<p>We're not snobbish about this tier. A clean wordmark and two colours used consistently beat a beautiful system used badly.</p>\n<h2 id=\"budget-band-2-the-experienced-freelancer\">Budget band 2: the experienced freelancer</h2>\n<p><strong>What's in the folder:</strong> a primary logo plus a stacked or icon version, a considered palette with HEX, RGB and CMYK values, a typeface pairing, and a guide of perhaps 10 to 20 pages. Often a few applications: a social template, a letterhead, a deck cover.</p>\n<p><strong>What's missing:</strong> it depends on the person. Some freelancers bring strategy; many go straight to visuals. Motion, illustration and photography direction are often out of scope. And there's a single point of failure if they get busy or ill mid-project.</p>\n<p><strong>Who it suits:</strong> small businesses and early startups that know their positioning and need it expressed well.</p>\n<h2 id=\"budget-band-3-the-small-studio\">Budget band 3: the small studio</h2>\n<p><strong>What's in the folder:</strong> this is where an identity becomes a <em>system</em>.</p>\n<ul>\n<li>A short strategy doc: audience, positioning, personality, messaging pillars</li>\n<li>Logo suite with responsive versions for tiny and huge sizes</li>\n<li>Colour system with accessible text and background pairings</li>\n<li>Type scale for headlines, body, captions and UI</li>\n<li>Graphic devices: shapes, patterns, grids or a recurring motif</li>\n<li>Photography or AI image direction, sometimes a set of generated or shot examples</li>\n<li>Templates for the things you'll make every week: social posts, carousels, decks</li>\n<li>Guidelines document with do and don't examples</li>\n</ul>\n<figure class=\"media\"><div class=\"media__frame\"><img src=\"/studio/assets/work/full/athletic-pulse-04.webp\" alt=\"Swing Tag for Retro Running Club\" width=\"736\" height=\"913\" loading=\"lazy\"></div><figcaption><strong>A swing tag from the same identity.</strong> Small applications like tags and labels are where a system proves it holds up beyond the logo.</figcaption></figure>\n<p><strong>What's missing:</strong> usually deep research (dozens of customer interviews, quantitative testing) and large-scale rollout management.</p>\n<p><strong>Who it suits:</strong> funded startups, growing D2C brands and SMBs about to spend real money on marketing. If the identity will appear in paid ads within a month, this is the tier where it's built to be used, not just admired.</p>\n<p>This is the band our team works in most. We build the identity and then, because we also make the ads, carousels and videos, we design it to survive those formats.</p>\n<aside class=\"cta-inline\"><div><p class=\"cta-inline__t\">Want this made for your brand?</p><p class=\"cta-inline__s\">Tell us what you're launching. You'll get ideas, a timeline and a quote within one business day.</p></div><a class=\"btn\" href=\"/studio/#contact\" data-open-brief=\"\">Get a quote <span class=\"btn__arrow\" aria-hidden=\"true\">→</span></a></aside>\n<h2 id=\"budget-band-4-the-agency-programme\">Budget band 4: the agency programme</h2>\n<p><strong>What's in the folder:</strong> everything above, plus research findings, naming support, brand architecture for multiple products or sub-brands, a motion system, a full photography shoot or library, extensive templates, and often support during rollout across offices, signage and product.</p>\n<p><strong>What's missing:</strong> speed. Clutch's reviewers report a <a href=\"https://clutch.co/agencies/branding/pricing\">typical branding project timeline of eight months</a>, which reflects the bigger scope at this level.</p>\n<p><strong>Who it suits:</strong> companies with several products or markets, or with a lot of stakeholders who need to be brought along. If you need help weighing this against a smaller team, see <a href=\"/studio/guides/how-to-choose-a-branding-agency/\">how to choose a branding agency</a>.</p>\n<h2 id=\"a-deliverables-cheat-sheet\">A deliverables cheat sheet</h2>\n<p>Use this to compare quotes line by line. If a deliverable matters to you and it's not listed, ask.</p>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>Deliverable</th>\n<th>Marketplace</th>\n<th>Freelancer</th>\n<th>Small studio</th>\n<th>Agency</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Strategy and positioning</td>\n<td>No</td>\n<td>Sometimes</td>\n<td>Yes, focused</td>\n<td>Yes, research-led</td>\n</tr>\n<tr>\n<td>Logo suite (primary, secondary, icon)</td>\n<td>Basic</td>\n<td>Yes</td>\n<td>Yes</td>\n<td>Yes</td>\n</tr>\n<tr>\n<td>Colour system with accessibility pairings</td>\n<td>Colours only</td>\n<td>Often</td>\n<td>Yes</td>\n<td>Yes</td>\n</tr>\n<tr>\n<td>Type scale</td>\n<td>Fonts named</td>\n<td>Usually</td>\n<td>Yes</td>\n<td>Yes</td>\n</tr>\n<tr>\n<td>Imagery or AI image direction</td>\n<td>No</td>\n<td>Rarely</td>\n<td>Usually</td>\n<td>Yes</td>\n</tr>\n<tr>\n<td>Motion and video rules</td>\n<td>No</td>\n<td>Rarely</td>\n<td>Sometimes</td>\n<td>Usually</td>\n</tr>\n<tr>\n<td>Templates (social, deck, docs)</td>\n<td>Few</td>\n<td>Some</td>\n<td>Yes</td>\n<td>Extensive</td>\n</tr>\n<tr>\n<td>Guidelines document</td>\n<td>Short</td>\n<td>Medium</td>\n<td>Full</td>\n<td>Full plus portal</td>\n</tr>\n<tr>\n<td>Rollout support</td>\n<td>No</td>\n<td>No</td>\n<td>Light</td>\n<td>Yes</td>\n</tr>\n</tbody>\n</table></div>\n<h2 id=\"four-questions-that-explain-most-of-the-price\">Four questions that explain most of the price</h2>\n<p><strong>How many directions will I see?</strong> Two or three strong routes is normal for studios. Ten weak ones is not better.</p>\n<p><strong>How many revision rounds?</strong> Two or three after the chosen direction is typical. Unlimited rounds usually means the process lacks a decision point.</p>\n<p><strong>What files do I own at the end?</strong> You should own editable source files and all exports, with font licences sorted. Some providers charge extra for source files; know this upfront.</p>\n<p><strong>What's the system designed for?</strong> A brand built for print signage and one built for TikTok ads need different things. Tell the designer where you'll spend your marketing money.</p>\n<div class=\"callout callout--warn\">\n<p>Watch for quotes that list \"brand identity\" as a single line item with no deliverables underneath. You can't compare it, and you can't hold anyone to it.</p>\n</div>\n<h2 id=\"what-wed-do-with-a-fixed-budget\">What we'd do with a fixed budget</h2>\n<p>If you have a set amount and can't stretch it, cut breadth before quality. A well-made logo, palette, type and three templates you use every day will do more for you than a 60-page guide nobody opens. You can add illustration, motion and a fuller book later, ideally from the same designer. For the specific case of the book itself, our guide to brand guidelines cost breaks down what extra pages buy you. And if you're still at the \"do I even need more than a logo\" stage, start with logo design cost.</p>\n<h2 id=\"frequently-asked-questions\">Frequently asked questions</h2><div class=\"faq\"><details><summary>Why is a brand identity more expensive than a logo?</summary><div class=\"faq__a\"><p>Because a logo is one element and an identity is the set of rules around it: colour, type, imagery, layouts and templates. Each element takes design time, and the rules take testing across real applications. That's what makes your marketing look like one company.</p></div></details><details><summary>Can I buy a logo now and the identity later?</summary><div class=\"faq__a\"><p>Yes, and it's often sensible. Just make sure you own the vector source files so a future designer can build around the mark, or redraw it if needed. Expect a later identity project to suggest refining the logo too.</p></div></details><details><summary>Do brand identity packages include the website?</summary><div class=\"faq__a\"><p>Rarely in full. Many include web direction, such as a homepage concept or UI styles, but the site design and build are separate projects. Ask for the split in writing.</p></div></details><details><summary>How do I know if a quote is fair?</summary><div class=\"faq__a\"><p>Compare it against the deliverables list, the number of rounds and the seniority of the people doing the work, not against another quote's total. Public references like Clutch's agency data and marketplace package prices help you see where it sits.</p></div></details></div>\n        <div class=\"author\"><img src=\"/studio/assets/brand/velozity-icon-512.png\" alt=\"\" width=\"54\" height=\"54\"><p><b>Written by the Velozity Global studio</b>Designers, editors and AI video producers who make launch videos, product ads, carousels and brand identities for brands that move fast.</p></div>\n      </article>\n      <aside class=\"side-cta\" aria-label=\"Work with us\">\n        <span class=\"chip-cat\">Work with us</span>\n        <h3>Get AI video and design made for your brand</h3>\n        <p>Launch videos, AI product films, carousels and brand identities, made by hand, with AI, or both.</p>\n        <ul><li>Reply within one business day</li><li>Ideas, timeline and a quote</li><li>AI and non-AI production</li></ul>\n        <a class=\"btn btn--accent\" href=\"/studio/#contact\" data-open-brief=\"\">Start a project <span class=\"btn__arrow\" aria-hidden=\"true\">→</span></a>\n      </aside>\n    </div>\n    <section class=\"related\" aria-labelledby=\"rel-title\">\n      <div class=\"wrap\">\n        <div class=\"related__head\"><h2 id=\"rel-title\">Keep reading</h2><a class=\"btn btn--ghost btn--sm\" href=\"/studio/guides/\">All guides</a></div>\n        <div class=\"post-cards\"><a class=\"post-card\" href=\"/studio/guides/how-to-choose-a-branding-agency/\" data-cat=\"Branding\" data-text=\"how to choose a branding agency: 12 questions to ask before you sign how to choose a branding agency without being dazzled by the portfolio: 12 questions to ask, what good answers sound like, and red flags small businesses miss. how to choose a branding agency branding\">\n        <div class=\"post-card__img\"><img src=\"/studio/assets/work/thumb/ember-campaigns-09.webp\" alt=\"\" width=\"480\" height=\"600\" loading=\"lazy\"></div>\n        <div class=\"post-card__body\">\n          <span class=\"post-card__cat\">Branding</span>\n          <h3>How to Choose a Branding Agency: 12 Questions to Ask Before You Sign</h3>\n          <p>How to choose a branding agency without being dazzled by the portfolio: 12 questions to ask, what good answers sound like, and red flags small businesses miss.</p>\n          <span class=\"post-card__meta\">7 min read</span>\n        </div>\n      </a><a class=\"post-card\" href=\"/studio/guides/branding-agency-vs-freelancer/\" data-cat=\"Branding\" data-text=\"branding agency vs freelancer vs fiverr: which one fits your stage? branding agency vs freelancer vs fiverr, compared honestly on cost, risk, speed and what you get, with a simple way to pick the right one for your stage. branding agency vs freelancer branding\">\n        <div class=\"post-card__img\"><img src=\"/studio/assets/work/thumb/acid-lime-03.webp\" alt=\"\" width=\"480\" height=\"640\" loading=\"lazy\"></div>\n        <div class=\"post-card__body\">\n          <span class=\"post-card__cat\">Branding</span>\n          <h3>Branding Agency vs Freelancer vs Fiverr: Which One Fits Your Stage?</h3>\n          <p>Branding agency vs freelancer vs Fiverr, compared honestly on cost, risk, speed and what you get, with a simple way to pick the right one for your stage.</p>\n          <span class=\"post-card__meta\">6 min read</span>\n        </div>\n      </a><a class=\"post-card\" href=\"/studio/guides/fintech-branding/\" data-cat=\"Branding\" data-text=\"fintech branding: how to look trustworthy on day one fintech branding for early-stage founders: design signals that build trust before you have a track record, what to avoid, and how regulation shapes your look. fintech branding branding\">\n        <div class=\"post-card__img\"><img src=\"/studio/assets/video/posters/finqube-waitlist-launch.webp\" alt=\"\" width=\"480\" height=\"853\" loading=\"lazy\"></div>\n        <div class=\"post-card__body\">\n          <span class=\"post-card__cat\">Branding</span>\n          <h3>Fintech Branding: How to Look Trustworthy on Day One</h3>\n          <p>Fintech branding for early-stage founders: design signals that build trust before you have a track record, what to avoid, and how regulation shapes your look.</p>\n          <span class=\"post-card__meta\">7 min read</span>\n        </div>\n      </a></div>\n      </div>\n    </section>\n    <section class=\"end-cta\">\n      <div class=\"wrap\">\n        <h2>Ready to <em>launch</em> something people actually watch?</h2>\n        <p>AI video, videography and design for launches, products and feeds. Tell us what you're building.</p>\n        <a class=\"btn btn--accent\" href=\"/studio/#contact\" data-open-brief=\"\">Start a project <span class=\"btn__arrow\" aria-hidden=\"true\">→</span></a>\n      </div>\n    </section>"
+}

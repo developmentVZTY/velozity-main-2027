@@ -1,0 +1,33 @@
+{
+  "name": "velozity-global",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "preview": "node scripts/preview.mjs",
+    "typecheck": "tsc --noEmit",
+    "images": "node scripts/resize-images.mjs",
+    "check": "node scripts/check-parity.mjs"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "html-react-parser": "^6.1.13",
+    "lucide-react": "^1.94.0",
+    "motion": "^15.0.3",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^20.19.0",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.0.0",
+    "cheerio": "^1.2.0",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.0"
+  }
+}

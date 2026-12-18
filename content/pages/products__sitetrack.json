@@ -1,0 +1,171 @@
+{
+ "route": "/products/sitetrack/",
+ "template": "page",
+ "meta": {
+  "title": "Construction Site Tracking & Reporting App | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/products/sitetrack/",
+  "tags": {
+   "viewport": "width=device-width,initial-scale=1",
+   "description": "Track construction site progress with daily photo reports, worker attendance and material logs. Real-time updates for builders and project managers. Try free.",
+   "theme-color": "#faf9f5",
+   "og:title": "Construction Site Tracking App India | SiteTrack by Velozity",
+   "og:description": "Track construction site progress with daily photo reports, worker attendance and material logs. Real-time updates for builders and project managers. Try free.",
+   "og:type": "website",
+   "og:url": "https://www.velozityglobal.com/products/sitetrack/",
+   "robots": "index, follow",
+   "og:site_name": "Velozity Global Solutions",
+   "og:image": "https://www.velozityglobal.com/assets/og/sitetrack.jpg",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Construction Site Tracking App India | SiteTrack by Velozity",
+   "twitter:description": "Track construction site progress with daily photo reports, worker attendance and material logs. Real-time updates for builders and project managers. Try free.",
+   "twitter:image": "https://www.velozityglobal.com/assets/og/sitetrack.jpg"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is construction site tracking software?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A mobile app and web platform for tracking daily construction progress with structured reports, photos, worker attendance and material logs. It replaces WhatsApp groups and paper registers with a searchable, structured system."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How does the app track daily construction site progress?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Site engineers fill a structured daily report on their phone — activity-wise progress percentage, photos with GPS and timestamps, worker count and material received. Takes about 10 minutes per day."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can the app work without internet at the construction site?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Full offline functionality. Reports, photos and attendance are captured and stored locally. Everything syncs automatically when the phone gets internet — even hours or days later."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How does photo documentation help in site monitoring?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "GPS-tagged, timestamped photos linked to specific activities provide visual proof of progress, quality and issues. Useful for dispute resolution, RERA updates, bank inspections and stakeholder reporting."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can the software track worker and contractor attendance?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Digital attendance with facial recognition or OTP to prevent proxy. Category-wise count (masons, helpers, carpenters, etc.). Daily and monthly attendance reports for contractor billing verification."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How does planned vs actual tracking work?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Define your project schedule with activities and milestones. As daily progress is reported, the system compares actual completion against the plan and highlights delays with clear visual indicators."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can stakeholders view site updates remotely?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Promoters, investors and bank representatives can log in to view progress dashboards, photos and reports for their projects without visiting the site."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does the app work on basic Android phones?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. SiteTrack is designed for Indian construction sites where workers and engineers use budget Android phones. It works smoothly even with limited storage, slow data connections and older Android versions."
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "Organization",
+     "@id": "https://www.velozityglobal.com/#organization",
+     "name": "Velozity Global Solutions",
+     "legalName": "Velozity Global Solutions India Private Limited",
+     "url": "https://www.velozityglobal.com",
+     "logo": "https://www.velozityglobal.com/assets/brand/logo-dark.webp",
+     "foundingDate": "2019",
+     "email": "contact@velozityglobal.com",
+     "telephone": "+91-80720-64524",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "No.43, Padmanaba Nagar, Choolaimedu",
+      "addressLocality": "Chennai",
+      "addressRegion": "Tamil Nadu",
+      "postalCode": "600094",
+      "addressCountry": "IN"
+     },
+     "sameAs": [
+      "https://www.linkedin.com/company/velozityglobal/",
+      "https://clutch.co/profile/velozity-global-solutions-india",
+      "https://www.trustpilot.com/review/velozityglobal.com",
+      "https://www.crunchbase.com/organization/velozity-global-solutions",
+      "https://www.instagram.com/velozityglobalsolutions/"
+     ]
+    },
+    {
+     "@type": [
+      "Product",
+      "SoftwareApplication"
+     ],
+     "@id": "https://www.velozityglobal.com/products/sitetrack/#product",
+     "name": "Construction Site Tracking & Reporting App",
+     "description": "Track construction site progress with daily photo reports, worker attendance and material logs. Real-time updates for builders and project managers. Try free.",
+     "url": "https://www.velozityglobal.com/products/sitetrack/",
+     "image": "https://www.velozityglobal.com/products/sitetrack/sitetrack-dashboard-hero.webp",
+     "brand": {
+      "@id": "https://www.velozityglobal.com/#organization"
+     },
+     "manufacturer": {
+      "@id": "https://www.velozityglobal.com/#organization"
+     },
+     "category": "Business Software",
+     "applicationCategory": "BusinessApplication",
+     "operatingSystem": "Web"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Products",
+     "item": "https://www.velozityglobal.com/products/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Construction Site Tracking & Reporting App"
+    }
+   ]
+  }
+ ],
+ "html": "<section class=\"page-hero\"><div class=\"wrap\"><div class=\"breadcrumbs\"><a href=\"/\">Home</a><span>/</span><a href=\"/products/\">Products</a><span>/</span><span aria-current=\"page\">SiteTrack</span></div><span class=\"eyebrow\"><i></i>SiteTrack</span><h1>Replace WhatsApp groups <br>with structured site reports. <br><span>Know what's really happening at every site.</span></h1><p>A construction site tracking app for daily progress reports, worker attendance, material logs and photo documentation. Works offline. Runs on basic Android phones. Built for Indian construction sites.</p><div class=\"actions\"><a class=\"btn\" href=\"/contact/\">Book a demo<svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn secondary\" href=\"https://wa.me/918072064524?text=Hi%2C%20I%27d%20like%20to%20know%20more%20about%20SiteTrack\" target=\"_blank\" rel=\"noopener\">WhatsApp us<svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></section><div style=\"text-align:center;padding:0 20px 40px;background:var(--ink)\"><img src=\"/products/sitetrack/sitetrack-dashboard-hero.webp\" alt=\"SiteTrack dashboard showing AI-powered overview and analytics\" width=\"900\" height=\"560\" style=\"width:100%;max-width:1100px;height:auto;border-radius:12px;box-shadow:0 12px 40px rgba(0,0,0,.25);margin:0 auto;display:block\"></div><section class=\"section wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>The problem</span><h2>Sound familiar?</h2></div><div class=\"grid three\"><article class=\"card\"><h3>\"Site updates come on WhatsApp. Photos with no context, no structure, no tracking.\"</h3><p>Your site engineers send random photos to WhatsApp groups. You scroll through 200 messages to find one update. There's no structure, no timeline and no way to search for anything later.</p></article><article class=\"card\"><h3>\"I found out about the delay 3 weeks after it started.\"</h3><p>Daily verbal updates say everything is on track. The reality is different. Without structured progress tracking, delays are invisible until they become crises that cost lakhs to fix.</p></article><article class=\"card\"><h3>\"Contractor claims 50 workers on site. I have no way to verify.\"</h3><p>Labour attendance is tracked on paper registers that nobody verifies. Proxy attendance is common. You pay for workers who may not have shown up.</p></article></div></section><section class=\"section cream-dark\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>How it works</span><h2>Up and running in days, <br><span>not months.</span></h2></div><div class=\"pipeline\"><div><span>Step 1</span><h3>Set up your projects — define activities, milestones and team. Takes 30 minutes per site.</h3></div><div><span>Step 2</span><h3>Site engineers report daily — structured form with photos, GPS and timestamp. Takes 10 minutes.</h3></div><div><span>Step 3</span><h3>Track progress vs plan — visual dashboard shows planned vs actual for every activity and milestone.</h3></div><div><span>Step 4</span><h3>Share with stakeholders — auto-generated weekly reports sent to promoters, banks and investors.</h3></div></div></div></section><section class=\"section wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Features</span><h2>Everything you need. <br><span>Nothing you don't.</span></h2></div><div class=\"grid two\"><article class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 22V7h9v15M12 22V2h9v20M6 11h3M6 15h3M15 6h3M15 10h3M15 14h3M1 22h22\"></path></svg></span><h3>Daily progress reports</h3><p>Structured daily reports with activity-wise progress, photos with GPS and timestamps. No more WhatsApp chaos. Searchable history for every site.</p></article><article class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M10 18a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM16 16l6 6\"></path></svg></span><h3>Photo documentation</h3><p>GPS-tagged, timestamped photos linked to specific activities and areas. Visual proof of progress for disputes, audits and stakeholder reporting.</p></article><article class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 3v18h18M7 15l4-5 4 3 6-8\"></path></svg></span><h3>Planned vs actual tracking</h3><p>Compare planned schedule against actual progress. See which activities are ahead, on track or delayed with clear visual indicators.</p></article><article class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM16 8l-3 5-5 3 3-5 5-3z\"></path></svg></span><h3>Worker attendance</h3><p>Digital attendance with facial recognition or OTP verification. Prevent proxy attendance. Category-wise labour count (mason, helper, carpenter, etc.).</p></article><article class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 4h6v6H4zM14 14h6v6h-6zM7 10v7h7M14 7h6M17 4v6\"></path></svg></span><h3>Material delivery tracking</h3><p>Log every material delivery with photos of challans and materials. Verify quantities against purchase orders.</p></article><article class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2 12h5l3-8 4 16 3-8h5\"></path></svg></span><h3>Safety checklists</h3><p>Daily safety inspection checklists for BOCW Act compliance. Incident reporting with photos and corrective action tracking.</p></article><article class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 6c0-4 16-4 16 0s-16 4-16 0zM4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0\"></path></svg></span><h3>Auto-generated reports</h3><p>Weekly and monthly progress reports generated automatically in professional PDF format. Ready for stakeholders, banks and RERA updates.</p></article><article class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l8 3v6c0 5-8 10-8 10S4 17 4 12V6l8-3zM8 12l3 3 5-6\"></path></svg></span><h3>Offline mode</h3><p>Full functionality without internet. Reports, photos and attendance captured offline. Syncs when connectivity returns.</p></article></div></section><section class=\"section cream-dark\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Integrations</span><h2>Works with what you already use.</h2></div><div class=\"grid three\"><article class=\"card\"><h3>Velozity Construction OS</h3><p>Feeds daily progress data into Construction OS for budget tracking, billing and RERA compliance.</p></article><article class=\"card\"><h3>WhatsApp</h3><p>Auto-share daily summaries and milestone alerts to stakeholder WhatsApp groups.</p></article><article class=\"card\"><h3>Google Maps</h3><p>GPS-tagged photos and site locations on map view. Verify reporting location.</p></article><article class=\"card\"><h3>Excel and PDF</h3><p>Export any report to Excel or PDF for custom analysis and sharing.</p></article><article class=\"card\"><h3>Cloud storage</h3><p>All photos and documents backed up to cloud. Searchable archive across all projects.</p></article><article class=\"card\"><h3>Biometric devices</h3><p>Connect with biometric attendance devices for worker tracking at site gates.</p></article></div></div></section><section class=\"section dark\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Pricing</span><h2>Custom pricing for every team.</h2><p>Affordable per-project pricing. Includes app setup, user training and cloud storage for photos and reports. No per-user charges for site engineers.</p></div><div class=\"actions\" style=\"justify-content:center\"><a class=\"btn light\" href=\"/contact/\">Get a quote<svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn ghost\" href=\"https://wa.me/918072064524?text=Hi%2C%20I%27d%20like%20pricing%20for%20SiteTrack\" target=\"_blank\" rel=\"noopener\">WhatsApp for pricing<svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></section><section class=\"section wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Deployment &amp; security</span><h2>Built for Indian enterprises.</h2></div><div class=\"grid three\"><article class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 18a5 5 0 0 1-1-10 7 7 0 0 1 13-1 5.5 5.5 0 0 1 0 11H6z\"></path></svg></span><h3>Cloud with full offline support</h3><p>Cloud-hosted for centralised access. Mobile app works completely offline. All data syncs when internet is available.</p></article><article class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 3h18v7H3zM3 14h18v7H3zM7 6h1M7 17h1\"></path></svg></span><h3>Runs on basic Android phones</h3><p>Designed for Indian construction sites. Works on budget Android phones with limited storage and data plans.</p></article><article class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l8 3v6c0 5-8 10-8 10S4 17 4 12V6l8-3zM8 12l3 3 5-6\"></path></svg></span><h3>Project data security</h3><p>Role-based access — site engineers, project managers and stakeholders see appropriate data. Photos and reports encrypted in transit and at rest.</p></article></div></section><section class=\"section wrap\"><div class=\"faq-grid\"><div><span class=\"eyebrow\"><i></i>Questions</span><h2>Common questions <br><span>about SiteTrack.</span></h2></div><div class=\"faq-list\"><details><summary>What is construction site tracking software?<span>+</span></summary><p>A mobile app and web platform for tracking daily construction progress with structured reports, photos, worker attendance and material logs. It replaces WhatsApp groups and paper registers with a searchable, structured system.</p></details><details><summary>How does the app track daily construction site progress?<span>+</span></summary><p>Site engineers fill a structured daily report on their phone — activity-wise progress percentage, photos with GPS and timestamps, worker count and material received. Takes about 10 minutes per day.</p></details><details><summary>Can the app work without internet at the construction site?<span>+</span></summary><p>Yes. Full offline functionality. Reports, photos and attendance are captured and stored locally. Everything syncs automatically when the phone gets internet — even hours or days later.</p></details><details><summary>How does photo documentation help in site monitoring?<span>+</span></summary><p>GPS-tagged, timestamped photos linked to specific activities provide visual proof of progress, quality and issues. Useful for dispute resolution, RERA updates, bank inspections and stakeholder reporting.</p></details><details><summary>Can the software track worker and contractor attendance?<span>+</span></summary><p>Yes. Digital attendance with facial recognition or OTP to prevent proxy. Category-wise count (masons, helpers, carpenters, etc.). Daily and monthly attendance reports for contractor billing verification.</p></details><details><summary>How does planned vs actual tracking work?<span>+</span></summary><p>Define your project schedule with activities and milestones. As daily progress is reported, the system compares actual completion against the plan and highlights delays with clear visual indicators.</p></details><details><summary>Can stakeholders view site updates remotely?<span>+</span></summary><p>Yes. Promoters, investors and bank representatives can log in to view progress dashboards, photos and reports for their projects without visiting the site.</p></details><details><summary>Does the app work on basic Android phones?<span>+</span></summary><p>Yes. SiteTrack is designed for Indian construction sites where workers and engineers use budget Android phones. It works smoothly even with limited storage, slow data connections and older Android versions.</p></details></div></div></section><section class=\"section wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Related guide</span><h2>Explore more.</h2></div><div class=\"grid two\"><a class=\"card\" href=\"/construction-management-software-india/\"><h3>Construction Management Software India</h3><p>Construction project management with BOQ, RERA, and billing.</p><span class=\"card-link\">Read more<span class=\"sr-only\"> about Construction Management Software India</span></span></a></div></section><div class=\"section wrap\" style=\"padding-block:30px\"><p style=\"font-size:14px;color:#5b6475\">Looking for pricing and comparisons? See our detailed guide: <a href=\"/construction-erp-software-chennai/\" style=\"color:#1746ea;text-decoration:underline\">Construction Erp Software Chennai <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></p></div><section class=\"cta-section dark\"><div class=\"wrap cta-grid\"><div><span class=\"eyebrow\"><i></i>A conversation is a good place to start</span><h2>See SiteTrack in action. <br><span>Book a demo.</span></h2><p>Tell us what could work better.<br>We'll show you exactly how it fits your workflow.</p><div class=\"actions\"><a class=\"btn light\" href=\"/contact/\">Book a demo<svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn ghost\" href=\"/inquiry/\">Send a project brief<svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></div></section>"
+}

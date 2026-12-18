@@ -1,0 +1,141 @@
+{
+ "route": "/faqs/",
+ "template": "page",
+ "meta": {
+  "title": "Frequently Asked Questions (FAQs) | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/faqs/",
+  "tags": {
+   "viewport": "width=device-width,initial-scale=1",
+   "description": "Frequently asked questions about Velozity Global: our AI and software services, delivery process, pricing, AI controls, security and managed operations.",
+   "robots": "index, follow",
+   "theme-color": "#faf9f5",
+   "og:title": "Frequently asked questions | Velozity Global",
+   "og:description": "Frequently asked questions about Velozity Global: our AI and software services, delivery process, pricing, AI controls, security and managed operations.",
+   "og:type": "website",
+   "og:url": "https://www.velozityglobal.com/faqs/",
+   "og:site_name": "Velozity Global Solutions",
+   "og:image": "https://www.velozityglobal.com/assets/brand/og-default.png",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Frequently asked questions | Velozity Global",
+   "twitter:description": "Frequently asked questions about Velozity Global: our AI and software services, delivery process, pricing, AI controls, security and managed operations.",
+   "twitter:image": "https://www.velozityglobal.com/assets/brand/og-default.png"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "WebPage",
+   "name": "Frequently asked questions",
+   "description": "Frequently asked questions about Velozity Global: our AI and software services, delivery process, pricing, AI controls, security and managed operations.",
+   "url": "https://www.velozityglobal.com/faqs/",
+   "dateModified": "2026-09-22",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Velozity Global Solutions"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What does Velozity Global do?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We build AI products, intelligent automation, and the software, data, and cloud systems around them. Our work combines strategy, product design, engineering, and ongoing operations."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can you help us decide where AI fits?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. We start by understanding the work, identifying practical opportunities, and agreeing a focused first use case with clear measures of success."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Who do you work with?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We work with businesses and product teams across construction, healthcare, fintech, banking, real estate, retail, contact centers, manufacturing, logistics, and technology."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can you integrate our existing systems?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Discovery identifies available APIs, data sources, permissions, and ownership. We plan integrations around the systems your teams already use."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long does a project take?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It depends on the scope, integrations, data readiness, and review requirements. We agree milestones after discovery rather than promising one timeline for every project."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How is pricing decided?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Pricing follows the agreed deliverables and engagement model. A focused assessment, a product build, and ongoing operations have different scopes. Contact us to discuss the work you have in mind."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can we include human approvals?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Approval gates, exception reviews, overrides, and escalation paths are designed into the workflow where they are needed."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will an AI answer always be correct?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. We design evaluations, source references, validation, and review paths around the task. The experience should make uncertainty and failure recoverable."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can the system run in our environment?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Deployment requirements are part of the architecture discussion. We assess cloud, private, and other appropriate options against your operational constraints."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do you claim partner certifications?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Technology pages describe the systems we can build with. They do not assert vendor partnership status or certifications."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Who operates the system after launch?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We can provide managed operations under an agreed scope, or prepare documentation and team enablement for your internal owners."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do you still offer design and software development?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Product design, web and mobile development, APIs, and enterprise software remain part of our foundation. AI is added where it serves the product and the business."
+     }
+    }
+   ]
+  }
+ ],
+ "html": "<section class=\"page-hero\"><div class=\"wrap\"><span class=\"eyebrow\"><i></i>Frequently asked questions</span><h1>Frequently asked questions. <br><span>Good questions. Useful answers.</span></h1><p>A little clarity about how we work and what a project can involve.</p></div></section><section class=\"section wrap narrow section-topless\"><div class=\"faq-category\"><h2>Getting started</h2><div class=\"faq-list\"><details><summary>What does Velozity Global do?<span>+</span></summary><p>We build AI products, intelligent automation, and the software, data, and cloud systems around them. Our work combines strategy, product design, engineering, and ongoing operations.</p></details><details><summary>Can you help us decide where AI fits?<span>+</span></summary><p>Yes. We start by understanding the work, identifying practical opportunities, and agreeing a focused first use case with clear measures of success.</p></details><details><summary>Who do you work with?<span>+</span></summary><p>We work with businesses and product teams across construction, healthcare, fintech, banking, real estate, retail, contact centers, manufacturing, logistics, and technology.</p></details><details><summary>Do you still offer design and software development?<span>+</span></summary><p>Yes. Product design, web and mobile development, APIs, and enterprise software remain part of our foundation. AI is added where it serves the product and the business.</p></details></div></div><div class=\"faq-category\"><h2>Delivery</h2><div class=\"faq-list\"><details><summary>Can you integrate our existing systems?<span>+</span></summary><p>Yes. Discovery identifies available APIs, data sources, permissions, and ownership. We plan integrations around the systems your teams already use.</p></details><details><summary>How long does a project take?<span>+</span></summary><p>It depends on the scope, integrations, data readiness, and review requirements. We agree milestones after discovery rather than promising one timeline for every project.</p></details><details><summary>How is pricing decided?<span>+</span></summary><p>Pricing follows the agreed deliverables and engagement model. A focused assessment, a product build, and ongoing operations have different scopes. Contact us to discuss the work you have in mind.</p></details><details><summary>Who operates the system after launch?<span>+</span></summary><p>We can provide managed operations under an agreed scope, or prepare documentation and team enablement for your internal owners.</p></details></div></div><div class=\"faq-category\"><h2>AI &amp; control</h2><div class=\"faq-list\"><details><summary>Can we include human approvals?<span>+</span></summary><p>Yes. Approval gates, exception reviews, overrides, and escalation paths are designed into the workflow where they are needed.</p></details><details><summary>Will an AI answer always be correct?<span>+</span></summary><p>No. We design evaluations, source references, validation, and review paths around the task. The experience should make uncertainty and failure recoverable.</p></details><details><summary>Can the system run in our environment?<span>+</span></summary><p>Deployment requirements are part of the architecture discussion. We assess cloud, private, and other appropriate options against your operational constraints.</p></details><details><summary>Do you claim partner certifications?<span>+</span></summary><p>Technology pages describe the systems we can build with. They do not assert vendor partnership status or certifications.</p></details></div></div></section><section class=\"cta-section dark\"><div class=\"wrap cta-grid\"><div><span class=\"eyebrow\"><i></i>A conversation is a good place to start</span><h2>Your next big idea. <br><span>Let’s make it work.</span></h2><p>Tell us what could work better.<br>We'll help you find the intelligent way forward.</p><div class=\"actions\"><a class=\"btn light\" href=\"/contact/\">Talk to our team<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn ghost\" href=\"/inquiry/\">Send a project brief<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></div></section>"
+}

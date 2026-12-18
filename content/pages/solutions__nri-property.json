@@ -1,0 +1,158 @@
+{
+ "route": "/solutions/nri-property/",
+ "template": "page",
+ "meta": {
+  "title": "NRI Property Management App Development | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/solutions/nri-property/",
+  "tags": {
+   "viewport": "width=device-width,initial-scale=1",
+   "description": "Build an NRI property management app: construction updates, documents, rent, maintenance tickets and video walkthroughs for owners abroad. From ₹3 Lakhs.",
+   "robots": "index, follow",
+   "theme-color": "#faf9f5",
+   "og:title": "NRI Property Management App Development | Velozity Global",
+   "og:description": "Build an NRI property management app: construction updates, documents, rent, maintenance tickets and video walkthroughs for owners abroad. From ₹3 Lakhs.",
+   "og:type": "website",
+   "og:url": "https://www.velozityglobal.com/solutions/nri-property/",
+   "og:site_name": "Velozity Global Solutions",
+   "og:image": "https://www.velozityglobal.com/assets/brand/og-default.png",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "NRI Property Management App Development | Velozity Global",
+   "twitter:description": "Build an NRI property management app: construction updates, documents, rent, maintenance tickets and video walkthroughs for owners abroad. From ₹3 Lakhs.",
+   "twitter:image": "https://www.velozityglobal.com/assets/brand/og-default.png"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Solutions",
+     "item": "https://www.velozityglobal.com/solutions/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "NRI Property"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "name": "NRI Property Management App Development",
+   "description": "Build an NRI property management app: construction updates, documents, rent, maintenance tickets and video walkthroughs for owners abroad. From ₹3 Lakhs.",
+   "areaServed": [
+    {
+     "@type": "Country",
+     "name": "India"
+    },
+    {
+     "@type": "Country",
+     "name": "United Arab Emirates"
+    }
+   ],
+   "provider": {
+    "@type": "Organization",
+    "name": "Velozity Global Solutions",
+    "url": "https://www.velozityglobal.com/",
+    "telephone": "+91-80720-64524",
+    "address": [
+     {
+      "@type": "PostalAddress",
+      "streetAddress": "No.43, Padmanaba Nagar, Choolaimedu",
+      "addressLocality": "Chennai",
+      "addressRegion": "Tamil Nadu",
+      "postalCode": "600094",
+      "addressCountry": "IN"
+     },
+     {
+      "@type": "PostalAddress",
+      "streetAddress": "1205, Park Place Tower, Sheikh Zayed Road",
+      "addressLocality": "Dubai",
+      "addressCountry": "AE"
+     }
+    ],
+    "sameAs": [
+     "https://www.linkedin.com/company/velozityglobal/",
+     "https://clutch.co/profile/velozity-global-solutions-india",
+     "https://www.trustpilot.com/review/velozityglobal.com",
+     "https://www.crunchbase.com/organization/velozity-global-solutions",
+     "https://www.instagram.com/velozityglobalsolutions/"
+    ]
+   },
+   "url": "https://www.velozityglobal.com/solutions/nri-property/"
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What does an NRI property management app do?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It gives owners living abroad one place to see their Indian property: progress or condition updates with photos and video, important documents, rent received and expenses, and maintenance requests they can approve. The company managing the property uses a staff app and admin panel behind it."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How much does it cost to build an NRI property management app?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A focused owner portal costs ₹3–8 Lakhs and takes 4–8 weeks. A full platform with rent, maintenance and a staff app costs ₹8–25 Lakhs over 8–16 weeks. Large multi-city builds start at ₹25 Lakhs."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can owners pay or receive money through the app?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We integrate payment gateways for tenants to pay rent and for owners to pay approved bills. Cross-border transfers and NRE/NRO account rules are handled by the banks and gateways; the app records what was paid and links the receipts."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is owner data secure?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Documents and records sit on cloud servers with encryption in transit and at rest, role-based access and an audit log of who viewed what. If you need data kept on your own servers, we can deploy there instead."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do owners have to install an app?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Many owners prefer WhatsApp. We send key updates there with a secure link, and the app or web portal is available for those who want the full view."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can developers use this for buyers before handover?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Developers use the same app to share construction milestones, payment schedules, demand letters and documents with NRI buyers, which cuts down on calls to the CRM team."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can you add 360 tours or live video walkthroughs?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. We build 360 virtual tours for real estate and can embed them per unit, and live video walkthroughs can be booked as a slot in the app."
+     }
+    }
+   ]
+  }
+ ],
+ "html": "<section class=\"pp-hero\"><div class=\"wrap\"><div class=\"pp-hero-text\">\n<div class=\"breadcrumbs\"><a href=\"/\">Home</a><span>/</span><a href=\"/solutions/\">Solutions</a><span>/</span><span aria-current=\"page\">NRI Property</span></div>\n<span class=\"eyebrow\"><i></i>Solutions · Real Estate</span>\n<h1>NRI property management app development.</h1>\n<p class=\"pp-hero-outcome\">An NRI property management app gives an owner in Dubai, Singapore or New Jersey the same view of their flat in Chennai that they would have if they lived next door. Velozity builds these apps for developers, property management companies and NRI service firms: construction progress, documents, rent, maintenance requests and video walkthroughs in one place, with WhatsApp updates for owners who will never open another app.</p>\n<div class=\"actions\"><a class=\"btn light\" href=\"/inquiry/?interest=NRI%20Property%20Management%20App\">Get a quote <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a>\n<a class=\"btn ghost\" href=\"https://wa.me/918072064524?text=Hi%20Velozity,%20I%20am%20interested%20in%20NRI%20Property%20Management%20App.\" target=\"_blank\" rel=\"noopener\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\" width=\"16\" height=\"16\" style=\"display:inline-block;vertical-align:middle;margin-right:6px\"><path d=\"M17.47 14.38c-.28-.14-1.65-.82-1.9-.91-.26-.1-.44-.14-.63.14-.19.28-.73.91-.89 1.1-.16.19-.33.21-.6.07-.28-.14-1.17-.43-2.23-1.37-.82-.74-1.38-1.65-1.54-1.93-.16-.28-.02-.43.12-.57.13-.13.28-.33.42-.5.14-.16.19-.28.28-.47.1-.19.05-.35-.02-.5-.07-.14-.63-1.52-.86-2.08-.23-.55-.46-.47-.63-.48h-.54c-.19 0-.5.07-.76.35-.26.28-1 .98-1 2.38s1.02 2.76 1.17 2.95c.14.19 2.01 3.07 4.88 4.3.68.3 1.21.47 1.63.6.68.22 1.3.19 1.79.12.55-.08 1.65-.67 1.88-1.33.23-.65.23-1.21.16-1.33-.07-.12-.26-.19-.54-.33zM12.05 21.5c-1.77 0-3.5-.48-5.02-1.38l-.36-.21-3.73.98.99-3.63-.24-.37A9.43 9.43 0 0 1 2.5 12.05C2.5 6.8 6.8 2.5 12.05 2.5c2.55 0 4.95 1 6.76 2.8a9.5 9.5 0 0 1 2.8 6.75c0 5.25-4.3 9.55-9.56 9.55zM12.05.5C5.7.5.5 5.7.5 12.05c0 2.05.54 4.05 1.56 5.82L.5 23.5l5.78-1.52a11.5 11.5 0 0 0 5.77 1.55C18.4 23.53 23.6 18.33 23.6 12.05 23.6 5.77 18.4.5 12.05.5z\"></path></svg>WhatsApp us</a></div>\n</div></div></section><section class=\"pp-audience\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Who it is for</span>\n<h2>Who builds an NRI property management app.</h2></div>\n<ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Developers with a large share of NRI buyers who want fewer 'what is happening at site?' calls</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Property management companies looking after rented flats and villas for owners abroad</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>NRI service firms that handle tenants, repairs, tax paperwork and property visits</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Gated communities and villa projects with many absentee owners</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Family offices managing several properties across Indian cities for relatives overseas</span></li></ul></div></section><section class=\"pp-problem\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>The problem</span>\n<h2>Why managing property for NRIs is hard.</h2></div>\n<div class=\"pp-problem-grid\"><div class=\"pp-pain\"><div class=\"pp-pain-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z\"></path></svg></div><h3>Owners hear nothing, then hear everything</h3><p>An owner abroad gets no news for months, then a sudden call about a leaking roof and a large bill. Without regular, visible updates, every request for money feels like a surprise, and trust drains away.</p></div><div class=\"pp-pain\"><div class=\"pp-pain-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z\"></path></svg></div><h3>Documents scattered everywhere</h3><p>Sale deed, EC, tax receipts, rental agreement, society NOC and insurance sit in email threads, WhatsApp chats and a cousin's cupboard. When the owner needs one for a loan or a sale, it takes a week to find.</p></div><div class=\"pp-pain\"><div class=\"pp-pain-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6\"></path></svg></div><h3>Rent and expenses nobody can reconcile</h3><p>Rent arrives late or partly, maintenance is deducted, a plumber is paid in cash. At the end of the year the owner receives a spreadsheet they cannot check, and the property manager cannot prove what was spent.</p></div></div></div></section><section class=\"pp-features\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>What we build</span>\n<h2>What goes into an NRI property management app.</h2></div>\n<div class=\"grid two\"><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2 7a2 2 0 0 1 2-2h3l2-3h6l2 3h3a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7zM12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8z\"></path></svg></span><h3>Progress updates and video walkthroughs</h3><p>Dated photos and short videos from each site visit, construction milestone or tenant change, posted to the owner's timeline. For bigger moments, schedule a live video walkthrough or share a 360 tour of the finished unit.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 11V7a7 7 0 0 1 14 0v4M3 11h18v11H3z\"></path></svg></span><h3>Secure document vault</h3><p>Upload and tag every document against the property: sale deed, EC, khata or patta, tax receipts, rental agreement, insurance. Owners can view and download them from anywhere, and access is logged.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6\"></path></svg></span><h3>Rent collection and statements</h3><p>Track rent due and received per tenant, send payment links and reminders, and record expenses with bills attached. Owners see a running statement in their own currency view and a clean yearly summary for their accountant.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 22V7h9v15M12 22V2h9v20M6 11h3M6 15h3M15 6h3M15 10h3M15 14h3M1 22h22\"></path></svg></span><h3>Maintenance requests with approvals</h3><p>Tenants or the property manager raise a ticket with photos. The owner approves the quote in one tap, the vendor is assigned, and before-and-after photos close the ticket. No more approvals lost in WhatsApp.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z\"></path></svg></span><h3>WhatsApp updates for every owner</h3><p>Not every owner will install an app. Key events, such as rent received, ticket raised or document added, can be pushed as WhatsApp messages through the official WhatsApp Business Platform, with a link back to the detail.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75\"></path></svg></span><h3>Staff app and admin panel</h3><p>Field staff log visits, photos and inspections from a mobile app, even with poor signal. Managers see every property, overdue rent and open ticket on one dashboard, and can assign work by area.</p></article></div></div></section><section class=\"pp-steps\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>How it works</span>\n<h2>How we build your NRI property management app.</h2></div>\n<div class=\"pipeline\"><div><span>01</span><h3>Map the owner's questions</h3><p>We list what owners actually ask your team each week and what your staff do in response. That becomes the first version's scope, nothing more.</p></div><div><span>02</span><h3>Prototype on a real portfolio</h3><p>A clickable Figma prototype using a few of your real properties. You show it to two or three owners before any code is written.</p></div><div><span>03</span><h3>Build in two-week sprints</h3><p>We build the owner app, staff app and admin panel in parallel, with a working build on your phone every sprint and owner feedback folded in early.</p></div><div><span>04</span><h3>Launch and support</h3><p>We publish to the App Store and Play Store, migrate your existing records and stay on for updates, monitoring and new features.</p></div></div></div></section><section class=\"pp-pricing\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Pricing</span>\n<h2>NRI property management app cost.</h2></div><div class=\"pp-pricing-grid\"><div class=\"pricing-tier\"><h3>Owner portal</h3><div class=\"tier-meta\"><strong>₹3–8 Lakhs</strong><span>4–8 weeks</span></div><p>A focused owner app or web portal for updates and documents.</p><ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Owner login and property timeline</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Photo and video updates</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Document vault</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>WhatsApp notifications</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Basic admin panel</span></li></ul></div><div class=\"pricing-tier\"><h3>Full management platform</h3><div class=\"tier-meta\"><strong>₹8–25 Lakhs</strong><span>8–16 weeks</span></div><p>Owner app, staff app and admin for a property management business.</p><ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Everything in Owner portal</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Rent tracking and payment links</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Maintenance tickets with approvals</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Field staff app with offline sync</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Statements and reports</span></li></ul></div><div class=\"pricing-tier\"><h3>Multi-city enterprise</h3><div class=\"tier-meta\"><strong>₹25 Lakhs–1 Crore</strong><span>16+ weeks</span></div><p>For developers or firms with large portfolios across cities.</p><ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Everything in Full platform</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Multi-branch roles and permissions</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Accounting and CRM integrations</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>360 tours and live video walkthroughs</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Dedicated team and support SLA</span></li></ul></div></div><p style=\"margin-top:20px;color:var(--muted);font-size:.92rem\">These follow our published mobile app development ranges. Payment gateway, WhatsApp Business Platform and cloud hosting charges are billed by those providers at cost.</p></div></section><section class=\"pp-compare\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Comparison</span>\n<h2>Custom NRI app vs WhatsApp groups and generic tools.</h2></div>\n<div style=\"overflow-x:auto\"><table class=\"compare-table\"><thead><tr><th>Feature</th><th>Velozity</th><th>Typical alternatives</th></tr></thead><tbody><tr><td>Owner updates</td><td><strong>Dated timeline with photos and video per property</strong></td><td>Messages lost in a group chat</td></tr><tr><td>Documents</td><td><strong>Tagged vault with access log</strong></td><td>Email attachments and phone galleries</td></tr><tr><td>Rent and expenses</td><td><strong>Running statement with bills attached</strong></td><td>Year-end spreadsheet</td></tr><tr><td>Maintenance approvals</td><td><strong>One-tap approval with quote and photos</strong></td><td>Phone calls across time zones</td></tr><tr><td>Your brand</td><td><strong>Your app, your name, your data</strong></td><td>Someone else's platform</td></tr></tbody></table></div></div></section><section class=\"pp-results\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Proof</span>\n<h2>Built by a team that ships real estate and field apps.</h2></div>\n<div class=\"article-callout\"><h3>The pieces already exist in our products.</h3><p>Our <a href=\"/products/realestate-os/\">RealEstate OS</a> handles buyer communication and WhatsApp automation for Indian developers, and <a href=\"/products/sitetrack/\">SiteTrack</a> is our field app for construction crews, built to log site photos and progress from places with patchy signal. An NRI property app combines those two jobs: field staff capture what is happening, and the owner abroad sees it. We build it with the same 50+ engineers in Chennai, and you own the source code.</p>\n<a class=\"text-link\" href=\"/products/\">Explore our products <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></section><section class=\"pp-faq\"><div class=\"wrap\"><div class=\"faq-grid\"><div><span class=\"eyebrow\"><i></i>FAQ</span>\n<h2>NRI property management app — FAQs.</h2></div>\n<div class=\"faq-list\"><details><summary>What does an NRI property management app do?<span>+</span></summary><p>It gives owners living abroad one place to see their Indian property: progress or condition updates with photos and video, important documents, rent received and expenses, and maintenance requests they can approve. The company managing the property uses a staff app and admin panel behind it.</p></details><details><summary>How much does it cost to build an NRI property management app?<span>+</span></summary><p>A focused owner portal costs ₹3–8 Lakhs and takes 4–8 weeks. A full platform with rent, maintenance and a staff app costs ₹8–25 Lakhs over 8–16 weeks. Large multi-city builds start at ₹25 Lakhs.</p></details><details><summary>Can owners pay or receive money through the app?<span>+</span></summary><p>We integrate payment gateways for tenants to pay rent and for owners to pay approved bills. Cross-border transfers and NRE/NRO account rules are handled by the banks and gateways; the app records what was paid and links the receipts.</p></details><details><summary>Is owner data secure?<span>+</span></summary><p>Documents and records sit on cloud servers with encryption in transit and at rest, role-based access and an audit log of who viewed what. If you need data kept on your own servers, we can deploy there instead.</p></details><details><summary>Do owners have to install an app?<span>+</span></summary><p>No. Many owners prefer WhatsApp. We send key updates there with a secure link, and the app or web portal is available for those who want the full view.</p></details><details><summary>Can developers use this for buyers before handover?<span>+</span></summary><p>Yes. Developers use the same app to share construction milestones, payment schedules, demand letters and documents with NRI buyers, which cuts down on calls to the CRM team.</p></details><details><summary>Can you add 360 tours or live video walkthroughs?<span>+</span></summary><p>Yes. We build <a href=\"/solutions/virtual-tours/\">360 virtual tours</a> for real estate and can embed them per unit, and live video walkthroughs can be booked as a slot in the app.</p></details></div></div></div></section><section class=\"pp-guides\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Related</span>\n<h2>Explore more.</h2></div><div class=\"grid two\"><a class=\"card\" href=\"/solutions/virtual-tours/\"><h3>360 virtual tours for real estate</h3><p>Let remote buyers and owners walk the property.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: 360 virtual tours for real estate</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card\" href=\"/products/realestate-os/\"><h3>RealEstate OS</h3><p>CRM and WhatsApp automation for developers.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: RealEstate OS</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card\" href=\"/services/mobile-app-development/\"><h3>Mobile app development</h3><p>iOS and Android apps with backend and admin.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Mobile app development</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card\" href=\"/products/sitetrack/\"><h3>SiteTrack</h3><p>Our field app for construction progress and site photos.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: SiteTrack</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a></div></div></section><section class=\"cta-section dark\"><div class=\"wrap cta-grid\"><div><span class=\"eyebrow\"><i></i>A conversation is a good place to start</span>\n<h2>Your owners are far away. <br><span>Their property should not feel it.</span></h2>\n<p>Tell us how many properties and owners you manage. We will suggest a first version, a timeline and a fixed quote.<br>Call us: <a href=\"tel:+918072064524\" style=\"color:#fff\">+91 80720 64524</a></p>\n<div class=\"actions\"><a class=\"btn light\" href=\"/contact/\">Talk to our team <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a>\n<a class=\"btn ghost\" href=\"/inquiry/?interest=NRI%20Property%20Management%20App\">Send a project brief <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div>\n</div></section>"
+}

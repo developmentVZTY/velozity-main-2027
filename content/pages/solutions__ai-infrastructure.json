@@ -1,0 +1,87 @@
+{
+ "route": "/solutions/ai-infrastructure/",
+ "template": "page",
+ "meta": {
+  "title": "AI Infrastructure & Platform Engineering | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/solutions/ai-infrastructure/",
+  "tags": {
+   "viewport": "width=device-width,initial-scale=1",
+   "description": "AI infrastructure and platform engineering for model serving, data access, deployment and monitoring, designed around your organisation’s AI workloads.",
+   "robots": "index, follow",
+   "theme-color": "#faf9f5",
+   "og:title": "AI infrastructure | Velozity Global",
+   "og:description": "AI infrastructure and platform engineering for model serving, data access, deployment and monitoring, designed around your organisation’s AI workloads.",
+   "og:type": "website",
+   "og:url": "https://www.velozityglobal.com/solutions/ai-infrastructure/",
+   "og:site_name": "Velozity Global Solutions",
+   "og:image": "https://www.velozityglobal.com/assets/brand/og-default.png",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "AI infrastructure | Velozity Global",
+   "twitter:description": "AI infrastructure and platform engineering for model serving, data access, deployment and monitoring, designed around your organisation’s AI workloads.",
+   "twitter:image": "https://www.velozityglobal.com/assets/brand/og-default.png"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "WebPage",
+   "name": "AI infrastructure",
+   "description": "AI infrastructure and platform engineering for model serving, data access, deployment and monitoring, designed around your organisation’s AI workloads.",
+   "url": "https://www.velozityglobal.com/solutions/ai-infrastructure/",
+   "dateModified": "2026-09-22",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Velozity Global Solutions"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "name": "AI infrastructure",
+   "description": "AI infrastructure and platform engineering for model serving, data access, deployment and monitoring, designed around your organisation’s AI workloads.",
+   "provider": {
+    "@type": "Organization",
+    "name": "Velozity Global Solutions"
+   },
+   "url": "https://www.velozityglobal.com/solutions/ai-infrastructure/"
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "AI solutions",
+     "item": "https://www.velozityglobal.com/solutions/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "AI infrastructure"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Does every project need Kubernetes?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. We select infrastructure to match the scale, operating skills, and constraints of the project. Kubernetes is one option."
+     }
+    }
+   ]
+  }
+ ],
+ "html": "<section class=\"page-hero\"><div class=\"wrap\"><div class=\"breadcrumbs\"><a href=\"/\">Home</a><span>/</span><a href=\"/solutions/\">AI solutions</a><span>/</span><span aria-current=\"page\">AI infrastructure</span></div><span class=\"eyebrow\"><i></i>AI infrastructure</span><h1>AI infrastructure and platform engineering. <br><span>A platform your intelligence can grow on.</span></h1><p>Run AI workloads on infrastructure designed for the needs of your organization, from model serving and data access to deployment and observation.</p><div class=\"actions\"><a class=\"btn\" href=\"/contact/\">Talk to our team<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn secondary\" href=\"/use-cases/\">Explore use cases<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></section><p class=\"answer-summary wrap\">Run AI workloads on infrastructure designed for the needs of your organization, from model serving and data access to deployment and observation.</p><p class=\"last-updated wrap\">Last updated: 2026-09-22</p><section class=\"section wrap detail-intro\"><div><span class=\"eyebrow\"><i></i>The opportunity</span><h2>Build around the work. <br><span>Not just the technology.</span></h2><p>A promising prototype can outgrow its hosting setup quickly. Production needs clear boundaries between workloads, controlled changes, and visibility into resources.</p><ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>AI runtime architecture</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Deployment pipelines</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Observability</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Operating documentation</span></li></ul></div><div class=\"visual-stage\"><div class=\"infra-preview\"><div class=\"preview-title\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 3h18v7H3zM3 14h18v7H3zM7 6h1M7 17h1\"></path></svg><b>AI operations</b><span class=\"badge\">Illustrative</span></div><div class=\"infra-grid\"><div><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 18a5 5 0 0 1-1-10 7 7 0 0 1 13-1 5.5 5.5 0 0 1 0 11H6z\"></path></svg><b>Environment</b><span>Your cloud</span></div><div><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l8 3v6c0 5-8 10-8 10S4 17 4 12V6l8-3zM8 12l3 3 5-6\"></path></svg><b>Access</b><span>Policy defined</span></div><div><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2 12h5l3-8 4 16 3-8h5\"></path></svg><b>Observability</b><span>Connected</span></div><div><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 6l-6 6 6 6M16 6l6 6-6 6M14 3l-4 18\"></path></svg><b>Deployment</b><span>Versioned</span></div></div><div class=\"infra-line\"><span>Build</span><i></i><span>Evaluate</span><i></i><span>Deploy</span></div></div></div></section><section class=\"section dark\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Designed for the complete workflow</span><h2>The capability is in the details.</h2></div><div class=\"grid two\"><article class=\"feature-card\"><span class=\"step-label\">01</span><h3>Model serving</h3><p>Design deployment and endpoint patterns for your model and workload requirements.</p></article><article class=\"feature-card\"><span class=\"step-label\">02</span><h3>Workload isolation</h3><p>Separate environments and workloads through appropriate identity, network, and runtime controls.</p></article><article class=\"feature-card\"><span class=\"step-label\">03</span><h3>Delivery pipelines</h3><p>Version configuration, automate deployment, and provide a route back when changes fail.</p></article><article class=\"feature-card\"><span class=\"step-label\">04</span><h3>Capacity visibility</h3><p>Track utilization, performance, and resource cost as usage develops.</p></article></div></div></section><section class=\"section wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>How it comes together</span><h2>A connected path from input to outcome.</h2></div><div class=\"pipeline\"><div><span>01</span><h3>Package the workload</h3></div><div><span>02</span><h3>Deploy within boundaries</h3></div><div><span>03</span><h3>Observe the platform</h3></div><div><span>04</span><h3>Scale against demand</h3></div></div></section><section class=\"section cream-dark\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Applied to your industry</span><h2>Built for the context that matters.</h2></div><div class=\"grid three\"><a class=\"card \" href=\"/industries/technology-saas/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 6l-6 6 6 6M16 6l6 6-6 6M14 3l-4 18\"></path></svg></span><h3>Technology &amp; SaaS</h3><p>Give your product and platform teams focused AI engineering support.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Technology &amp; SaaS</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card \" href=\"/industries/healthcare/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 3h8v5h5v8h-5v5H8v-5H3V8h5V3z\"></path></svg></span><h3>Healthcare</h3><p>Make administrative work easier while preserving accountable clinical decisions.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Healthcare</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card \" href=\"/industries/fintech/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 3v18h18M7 15l4-5 4 3 6-8\"></path></svg></span><h3>Fintech</h3><p>Connect fast-moving customer experiences to controlled workflows behind the scenes.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Fintech</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a></div></div></section><section class=\"section wrap\"><div class=\"faq-grid\"><div><span class=\"eyebrow\"><i></i>Before we begin</span><h2>Useful details. <br><span>Clear expectations.</span></h2></div><div class=\"faq-list\"><details><summary>Does every project need Kubernetes?<span>+</span></summary><p>No. We select infrastructure to match the scale, operating skills, and constraints of the project. Kubernetes is one option.</p></details><details><summary>What happens after deployment?<span>+</span></summary><p>We agree the operating model with you: managed support, internal handover, or a combination with clear responsibilities.</p></details></div></div></section><section class=\"cta-section dark\"><div class=\"wrap cta-grid\"><div><span class=\"eyebrow\"><i></i>A conversation is a good place to start</span><h2>Let’s build a useful <br><span>next step together.</span></h2><p>Tell us what could work better.<br>We'll help you find the intelligent way forward.</p><div class=\"actions\"><a class=\"btn light\" href=\"/contact/\">Talk to our team<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn ghost\" href=\"/inquiry/\">Send a project brief<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></div></section>"
+}

@@ -1,0 +1,95 @@
+{
+ "route": "/services/managed-ai-operations/",
+ "template": "page",
+ "meta": {
+  "title": "Managed AI & MLOps Services | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/services/managed-ai-operations/",
+  "tags": {
+   "viewport": "width=device-width,initial-scale=1",
+   "description": "Managed AI and MLOps services: monitor model behaviour, manage model changes and improve AI performance as real users, documents and edge cases arrive.",
+   "robots": "index, follow",
+   "theme-color": "#faf9f5",
+   "og:title": "Managed AI & ML operations | Velozity Global",
+   "og:description": "Managed AI and MLOps services: monitor model behaviour, manage model changes and improve AI performance as real users, documents and edge cases arrive.",
+   "og:type": "website",
+   "og:url": "https://www.velozityglobal.com/services/managed-ai-operations/",
+   "og:site_name": "Velozity Global Solutions",
+   "og:image": "https://www.velozityglobal.com/assets/brand/og-default.png",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Managed AI & ML operations | Velozity Global",
+   "twitter:description": "Managed AI and MLOps services: monitor model behaviour, manage model changes and improve AI performance as real users, documents and edge cases arrive.",
+   "twitter:image": "https://www.velozityglobal.com/assets/brand/og-default.png"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "WebPage",
+   "name": "Managed AI & ML operations",
+   "description": "Managed AI and MLOps services: monitor model behaviour, manage model changes and improve AI performance as real users, documents and edge cases arrive.",
+   "url": "https://www.velozityglobal.com/services/managed-ai-operations/",
+   "dateModified": "2026-09-22",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Velozity Global Solutions"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "name": "Managed AI & ML operations",
+   "description": "Managed AI and MLOps services: monitor model behaviour, manage model changes and improve AI performance as real users, documents and edge cases arrive.",
+   "provider": {
+    "@type": "Organization",
+    "name": "Velozity Global Solutions"
+   },
+   "url": "https://www.velozityglobal.com/services/managed-ai-operations/"
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Services",
+     "item": "https://www.velozityglobal.com/services/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Managed AI & ML operations"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is round-the-clock support included?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Support hours, response expectations, and coverage are defined in the engagement rather than assumed."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happens after deployment?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We agree the operating model with you: managed support, internal handover, or a combination with clear responsibilities."
+     }
+    }
+   ]
+  }
+ ],
+ "html": "<section class=\"page-hero\"><div class=\"wrap\"><div class=\"breadcrumbs\"><a href=\"/\">Home</a><span>/</span><a href=\"/services/\">Services</a><span>/</span><span aria-current=\"page\">Managed AI &amp; ML operations</span></div><span class=\"eyebrow\"><i></i>Managed AI &amp; ML operations</span><h1>Managed AI and MLOps services. <br><span>Keep the system useful after launch.</span></h1><p>Monitor behavior, manage model changes, and improve AI performance as real users, documents, and edge cases arrive.</p><div class=\"actions\"><a class=\"btn\" href=\"/contact/\">Talk to our team<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn secondary\" href=\"/use-cases/\">Explore use cases<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></section><p class=\"answer-summary wrap\">Monitor behavior, manage model changes, and improve AI performance as real users, documents, and edge cases arrive.</p><p class=\"last-updated wrap\">Last updated: 2026-09-22</p><section class=\"section wrap detail-intro\"><div><span class=\"eyebrow\"><i></i>The opportunity</span><h2>Build around the work. <br><span>Not just the technology.</span></h2><p>Production is where the assumptions meet reality. New inputs, changing models, and evolving business rules need an operating process, not an occasional prompt edit.</p><ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Operational dashboards</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Versioned evaluation process</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Improvement backlog</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>An agreed support model</span></li></ul></div><div class=\"visual-stage\"><div class=\"infra-preview\"><div class=\"preview-title\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 3h18v7H3zM3 14h18v7H3zM7 6h1M7 17h1\"></path></svg><b>AI operations</b><span class=\"badge\">Illustrative</span></div><div class=\"infra-grid\"><div><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 18a5 5 0 0 1-1-10 7 7 0 0 1 13-1 5.5 5.5 0 0 1 0 11H6z\"></path></svg><b>Environment</b><span>Your cloud</span></div><div><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l8 3v6c0 5-8 10-8 10S4 17 4 12V6l8-3zM8 12l3 3 5-6\"></path></svg><b>Access</b><span>Policy defined</span></div><div><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2 12h5l3-8 4 16 3-8h5\"></path></svg><b>Observability</b><span>Connected</span></div><div><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 6l-6 6 6 6M16 6l6 6-6 6M14 3l-4 18\"></path></svg><b>Deployment</b><span>Versioned</span></div></div><div class=\"infra-line\"><span>Build</span><i></i><span>Evaluate</span><i></i><span>Deploy</span></div></div></div></section><section class=\"section dark\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Designed for the complete workflow</span><h2>The capability is in the details.</h2></div><div class=\"grid two\"><article class=\"feature-card\"><span class=\"step-label\">01</span><h3>Model and workflow monitoring</h3><p>Observe quality, latency, failures, usage, and cost in the context of the business task.</p></article><article class=\"feature-card\"><span class=\"step-label\">02</span><h3>Continuous evaluation</h3><p>Maintain representative tests and compare changes before expanding a rollout.</p></article><article class=\"feature-card\"><span class=\"step-label\">03</span><h3>Feedback-driven improvement</h3><p>Use reviewed outcomes to improve prompts, knowledge, rules, and models through controlled releases.</p></article><article class=\"feature-card\"><span class=\"step-label\">04</span><h3>Operational support</h3><p>Agree maintenance, incident workflows, ownership, and support coverage for the deployment.</p></article></div></div></section><section class=\"section wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>How it comes together</span><h2>From a clear scope to a working system.</h2></div><div class=\"pipeline\"><div><span>01</span><h3>Establish the operating baseline</h3></div><div><span>02</span><h3>Review performance and feedback</h3></div><div><span>03</span><h3>Release measured improvements</h3></div></div><p class=\"fit-note\"><b>A good fit for</b> Teams with an AI system entering production or an existing deployment that needs consistent ownership.</p></section><section class=\"section wrap\"><div class=\"faq-grid\"><div><span class=\"eyebrow\"><i></i>Before we begin</span><h2>Useful details. <br><span>Clear expectations.</span></h2></div><div class=\"faq-list\"><details><summary>Is round-the-clock support included?<span>+</span></summary><p>Support hours, response expectations, and coverage are defined in the engagement rather than assumed.</p></details><details><summary>What happens after deployment?<span>+</span></summary><p>We agree the operating model with you: managed support, internal handover, or a combination with clear responsibilities.</p></details></div></div></section><section class=\"cta-section dark\"><div class=\"wrap cta-grid\"><div><span class=\"eyebrow\"><i></i>A conversation is a good place to start</span><h2>Let’s build a useful <br><span>next step together.</span></h2><p>Tell us what could work better.<br>We'll help you find the intelligent way forward.</p><div class=\"actions\"><a class=\"btn light\" href=\"/contact/\">Talk to our team<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn ghost\" href=\"/inquiry/\">Send a project brief<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></div></section>"
+}

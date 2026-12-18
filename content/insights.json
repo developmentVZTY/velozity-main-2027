@@ -1,0 +1,121 @@
+[
+ {
+  "href": "/insights/choose-your-first-ai-workflow/",
+  "img": "/assets/insights/choose-first-ai-workflow.webp",
+  "cat": "Strategy · 3 min read",
+  "title": "How to choose your first AI workflow",
+  "text": "A practical way to move from a long list of ideas to a first project your team can use."
+ },
+ {
+  "href": "/insights/designing-useful-voice-agents/",
+  "img": "/assets/insights/voice-agent-handoff.webp",
+  "cat": "Voice AI · 3 min read",
+  "title": "A useful voice agent starts with the handoff",
+  "text": "Conversation design is about completing the next step and knowing when a person should take over."
+ },
+ {
+  "href": "/insights/enterprise-knowledge-that-stays-useful/",
+  "img": "/assets/insights/trustworthy-knowledge-assistant.webp",
+  "cat": "Data & knowledge · 3 min read",
+  "title": "The work behind a trustworthy knowledge assistant",
+  "text": "Useful answers depend on ownership, permissions, and the quality of the evidence you retrieve."
+ },
+ {
+  "href": "/insights/human-review-in-agentic-workflows/",
+  "img": "/assets/insights/human-review-ai-workflows.webp",
+  "cat": "AI governance · 3 min read",
+  "title": "Put human review where the action happens",
+  "text": "An approval is useful when the reviewer has the evidence, authority, and context to decide."
+ },
+ {
+  "href": "/insights/from-ai-prototype-to-production/",
+  "img": "/assets/insights/prototype-to-production.webp",
+  "cat": "Engineering · 3 min read",
+  "title": "What changes between a prototype and production?",
+  "text": "The interface may look similar. The responsibilities around it become much more important."
+ },
+ {
+  "href": "/insights/connect-healthcare-administration/",
+  "img": "/assets/insights/healthcare-administration-workflows.webp",
+  "cat": "Industry thinking · 3 min read",
+  "title": "Look between the steps of healthcare administration",
+  "text": "A workflow perspective can reveal useful opportunities without taking over clinical judgment."
+ },
+ {
+  "href": "/insights/make-ai-feedback-actionable/",
+  "img": "/assets/insights/ai-feedback-improvement.webp",
+  "cat": "AI operations · 3 min read",
+  "title": "Turn AI feedback into an improvement process",
+  "text": "Corrections are valuable when they become evidence for a deliberate change."
+ },
+ {
+  "href": "/insights/ai-call-recording-sales-teams/",
+  "img": "/assets/insights/ai-call-recording-sales.webp",
+  "cat": "Sales & AI · 5 min read",
+  "title": "AI call recording for sales teams",
+  "text": "How AI call recording helps sales teams capture every conversation and coach reps with data."
+ },
+ {
+  "href": "/insights/on-premise-vs-cloud-ai/",
+  "img": "/assets/insights/on-premise-vs-cloud-ai.webp",
+  "cat": "Infrastructure · 6 min read",
+  "title": "On-premise vs cloud AI",
+  "text": "When should you run AI on-premises instead of the cloud? A practical comparison."
+ },
+ {
+  "href": "/insights/ai-construction-site-tracking-compliance/",
+  "img": "/assets/insights/ai-construction-operations.webp",
+  "cat": "Industry thinking · 5 min read",
+  "title": "AI in construction: site tracking to compliance",
+  "text": "How AI automates site tracking, bill of quantities, and RERA compliance for builders."
+ },
+ {
+  "href": "/insights/pharma-cold-chain-monitoring-iot/",
+  "img": "/assets/insights/iot-cold-chain-monitoring.webp",
+  "cat": "Industry thinking · 5 min read",
+  "title": "Cold chain monitoring with IoT",
+  "text": "How IoT temperature loggers automate pharma cold chain compliance for WHO, FDA, and CDSCO."
+ },
+ {
+  "href": "/insights/rfid-vs-barcode-inventory/",
+  "img": "/assets/insights/rfid-vs-barcode.webp",
+  "cat": "Industry thinking · 4 min read",
+  "title": "RFID vs barcode: why retailers are switching",
+  "text": "Speed, accuracy, and cost comparison for Indian retailers, jewellers, and warehouses."
+ },
+ {
+  "href": "/insights/ai-cctv-making-cameras-intelligent/",
+  "img": "/assets/insights/ai-existing-cctv-cameras.webp",
+  "cat": "Engineering · 5 min read",
+  "title": "Making existing cameras intelligent with AI",
+  "text": "Add AI video analytics to existing CCTV cameras. Intrusion detection, crowd counting, and more."
+ },
+ {
+  "href": "/insights/crm-for-jewellery-business/",
+  "img": "/assets/insights/jewellery-crm.webp",
+  "cat": "Industry thinking · 4 min read",
+  "title": "CRM for jewellery businesses",
+  "text": "Why jewellery retailers need purpose-built CRM. Customer preferences, occasion tracking, trial management."
+ },
+ {
+  "href": "/insights/ai-receptionist-vs-ivr/",
+  "img": "/assets/insights/ai-receptionist-vs-ivr.webp",
+  "cat": "Voice AI · 4 min read",
+  "title": "AI receptionist vs IVR",
+  "text": "How AI receptionists differ from traditional IVR. Natural conversation and lead qualification."
+ },
+ {
+  "href": "/insights/aml-compliance-india-ai-automation/",
+  "img": "/assets/insights/ai-aml-compliance-india.webp",
+  "cat": "Industry thinking · 6 min read",
+  "title": "AML compliance in India with AI",
+  "text": "How AI automates AML transaction monitoring for Indian banks and NBFCs."
+ },
+ {
+  "href": "/insights/ai-real-estate-operations-india/",
+  "img": "/assets/insights/ai-real-estate-operations.webp",
+  "cat": "Industry thinking · 5 min read",
+  "title": "AI in real estate operations",
+  "text": "How Indian real estate developers use AI for lead management and RERA compliance."
+ }
+]

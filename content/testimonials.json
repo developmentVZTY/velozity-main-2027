@@ -1,0 +1,154 @@
+[
+ {
+  "stat": "Three platforms, one team",
+  "quote": "Velozity Global has transformed how we communicate with the public and how our unions share data internally. The bilingual website, the MIS platform, and the automated reporting have brought a level of efficiency and transparency we did not have before. Their team understands the needs of a large co-operative and delivers reliably.",
+  "name": "KMF Nandini leadership",
+  "role": "Karnataka Milk Federation",
+  "href": "/case-studies/kmf-nandini/",
+  "product": "KMF Nandini"
+ },
+ {
+  "stat": "94% quote accuracy",
+  "quote": "Our reps used to spend half their time building quotes in Excel. Now the system drafts the quote before they hang up. We are closing faster and losing fewer deals to competitors who used to beat us on response time.",
+  "name": "Rajesh K.",
+  "role": "Head of Sales, Building Materials Distributor",
+  "href": "/hardware/ai-call-center-gateway/",
+  "product": "AI Call Center Gateway"
+ },
+ {
+  "stat": "100% call capture",
+  "quote": "During our last IRDAI audit, we pulled up any call the auditor asked for within seconds. The transcript search alone saved us two days of preparation. Our compliance score went from borderline to exemplary.",
+  "name": "Priya M.",
+  "role": "Compliance Manager, Insurance Telesales Firm",
+  "href": "/hardware/call-recording-gateway/",
+  "product": "Call Recording Gateway"
+ },
+ {
+  "stat": "0.3-second inference",
+  "quote": "We tried cloud-based inspection first but the latency was killing our throughput. The Edge AI Box sits right next to the line, catches defects in real time, and has not gone down once in six months. Our rejection rate at the customer end has dropped significantly.",
+  "name": "Suresh P.",
+  "role": "Plant Manager, Auto Parts Manufacturer",
+  "href": "/hardware/edge-ai-box/",
+  "product": "Edge AI Box"
+ },
+ {
+  "stat": "78% reduction in safety incidents",
+  "quote": "Before this system, our safety reports were based on what we happened to see during walkabouts. Now every violation is recorded automatically with a photo and timestamp. Our incident rate has dropped and our audit readiness has improved dramatically.",
+  "name": "Arun S.",
+  "role": "EHS Manager, Textile Mill",
+  "href": "/hardware/factory-safety-detector/",
+  "product": "Factory Safety Detector"
+ },
+ {
+  "stat": "4 AI workflows running locally",
+  "quote": "We evaluated three cloud AI providers but none could guarantee that our customer data would stay within India, let alone within our own network. The on-prem server gave us full control. Our compliance team signed off on day one, and our developers had the API running within a week.",
+  "name": "Vikram R.",
+  "role": "CTO, Private Sector Bank",
+  "href": "/hardware/on-prem-ai-server/",
+  "product": "On-Prem AI Server"
+ },
+ {
+  "stat": "97% cold chain compliance",
+  "quote": "We used to find out about temperature problems the next morning when staff opened the cold room. By then, an entire batch could be compromised. Now we get an alert on our phones within a minute of any excursion. We have not lost a single batch to temperature failure since the system went live.",
+  "name": "Dr. Neha T.",
+  "role": "Quality Assurance Head, Vaccine Distribution Centre",
+  "href": "/hardware/pharma-temperature-logger/",
+  "product": "Pharma Temperature Logger"
+ },
+ {
+  "stat": "99.2% inventory accuracy",
+  "quote": "Our clients used to question our stock counts every month. Now we run weekly RFID counts and share real-time dashboards with them. Disputes have almost disappeared. The time savings alone paid for the system in the first quarter.",
+  "name": "Manoj D.",
+  "role": "Warehouse Operations Manager, 3PL Logistics",
+  "href": "/hardware/rfid-inventory-reader/",
+  "product": "RFID Inventory Reader"
+ },
+ {
+  "stat": "False positives down from 92% to 15%",
+  "quote": "We went from drowning in false alerts to actually doing the compliance work that matters. The AI caught patterns our rules never would have flagged, including a mule network moving funds through 40+ accounts.",
+  "name": "Ananya Reddy",
+  "role": "Chief Compliance Officer, Payment Aggregator",
+  "href": "/products/aml-transaction-monitoring/",
+  "product": "AML Transaction Monitoring"
+ },
+ {
+  "stat": "4-day average loan processing (down from 14 days)",
+  "quote": "Our members used to joke that getting a loan from us took longer than from a private bank. Now we are faster, and our members are staying instead of moving to fintech lenders.",
+  "name": "Prakash Deshmukh",
+  "role": "General Manager, Urban Co-operative Bank",
+  "href": "/products/banking-os/",
+  "product": "Banking OS"
+ },
+ {
+  "stat": "90% faster incident response time",
+  "quote": "Before CCTV OS, our control room was just people staring at screens. Now the system tells us exactly where to look and when. We catch incidents as they happen, not the next morning.",
+  "name": "Suresh Krishnamurthy",
+  "role": "Head of Security, Retail Mall Operations",
+  "href": "/products/cctv-os/",
+  "product": "CCTV OS"
+ },
+ {
+  "stat": "Zero missed regulatory deadlines since deployment",
+  "quote": "We used to dread the last week of every quarter because that is when we discovered what we had missed. Now the dashboard shows us exactly where we stand every single day. The show-cause notices stopped.",
+  "name": "Neha Gupta",
+  "role": "Head of Compliance, NBFC",
+  "href": "/products/compliance-os/",
+  "product": "Compliance OS"
+ },
+ {
+  "stat": "Budget variance reduced to under 5%",
+  "quote": "We used to find out about cost overruns at month-end when it was too late to act. Now we see every rupee against the BOQ in real time. Our budget variance has come down from 18% to under 5% across all projects.",
+  "name": "Mehul Patel",
+  "role": "Director of Projects, Construction Firm",
+  "href": "/products/construction-os/",
+  "product": "Construction OS"
+ },
+ {
+  "stat": "65% reduction in documentation time",
+  "quote": "Our senior consultants were the most sceptical, but they became the biggest advocates once they saw how the AI documentation cut their paperwork in half. We gained back clinical hours we didn't think were possible.",
+  "name": "Dr. Kavitha Sharma",
+  "role": "Medical Director, Multi-Speciality Hospital",
+  "href": "/products/healthcare-os/",
+  "product": "Healthcare OS"
+ },
+ {
+  "stat": "50% faster consultation prep time",
+  "quote": "Our patients come to us for a long-term health partnership, not a one-time visit. Having their entire health journey on one screen — every blood panel, every protocol, every trend — changes the quality of the conversation. We prepare in half the time and deliver better care.",
+  "name": "Dr. Anjali Mehta",
+  "role": "Chief Medical Officer, Preventive Health Clinic",
+  "href": "/products/longevity-os/",
+  "product": "Longevity OS"
+ },
+ {
+  "stat": "50 researchers using local LLMs daily",
+  "quote": "We went from not being able to use AI at all to having 50 researchers rely on it every day. The fact that nothing leaves our network made approval straightforward.",
+  "name": "Dr. R. Venkataraman",
+  "role": "Project Director, Defence Research Lab",
+  "href": "/products/on-prem-os/",
+  "product": "On-Prem OS"
+ },
+ {
+  "stat": "Average lead response time under 5 minutes",
+  "quote": "We were bleeding leads every night because nobody responded until the next morning. Now the system acknowledges, scores, and assigns leads in real time. Our site visit numbers are up 22% and we finally know which brokers are actually converting.",
+  "name": "Sameer Kulkarni",
+  "role": "VP Sales, Residential Development Firm",
+  "href": "/products/realestate-os/",
+  "product": "RealEstate OS"
+ },
+ {
+  "stat": "30% reduction in dead stock within 6 months",
+  "quote": "We always knew some stores had too much stock and others too little, but we could never act on it fast enough. Retail OS gives us specific transfer recommendations every week. Our dead stock is down 30% and we are selling more at full price.",
+  "name": "Priya Ramachandran",
+  "role": "Operations Head, Ethnic Wear Retail Chain",
+  "href": "/products/retail-os/",
+  "product": "Retail OS"
+ },
+ {
+  "stat": "42% connect rate (up from 18%)",
+  "quote": "We went from agents dialling 60 numbers a day to connecting with 120. The WhatsApp follow-up alone recovered leads we would have lost completely.",
+  "name": "Rajesh Menon",
+  "role": "Sales Director, Residential Real Estate Developer",
+  "href": "/products/telecalling-os/",
+  "product": "Telecalling OS"
+ }
+]

@@ -1,0 +1,115 @@
+{
+ "route": "/studio/guides/logo-vs-brand-identity/",
+ "template": "guide",
+ "meta": {
+  "title": "Logo vs Brand Identity: The Difference | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/studio/guides/logo-vs-brand-identity/",
+  "tags": {
+   "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+   "description": "Logo vs brand identity explained for founders: what each one is, what a real identity includes, and how to tell which one your business needs right now.",
+   "robots": "index, follow, max-image-preview:large",
+   "og:type": "article",
+   "og:site_name": "Velozity Global",
+   "og:title": "Logo vs Brand Identity: Why a $50 Logo Isn't a Brand",
+   "og:description": "Logo vs brand identity explained for founders: what each one is, what a real identity includes, and how to tell which one your business needs right now.",
+   "og:url": "https://www.velozityglobal.com/studio/guides/logo-vs-brand-identity/",
+   "og:image": "https://www.velozityglobal.com/studio/assets/og/logo-vs-brand-identity.jpg",
+   "og:image:width": "1200",
+   "og:image:height": "630",
+   "og:image:alt": "Logo vs Brand Identity: Why a $50 Logo Isn't a Brand",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Logo vs Brand Identity: Why a $50 Logo Isn't a Brand",
+   "twitter:description": "Logo vs brand identity explained for founders: what each one is, what a real identity includes, and how to tell which one your business needs right now.",
+   "twitter:image": "https://www.velozityglobal.com/studio/assets/og/logo-vs-brand-identity.jpg",
+   "theme-color": "#0A0A0B"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "BlogPosting",
+   "headline": "Logo vs Brand Identity: Why a $50 Logo Isn't a Brand",
+   "description": "Logo vs brand identity explained for founders: what each one is, what a real identity includes, and how to tell which one your business needs right now.",
+   "datePublished": "2026-12-07",
+   "dateModified": "2026-12-07",
+   "mainEntityOfPage": "https://www.velozityglobal.com/studio/guides/logo-vs-brand-identity/",
+   "keywords": "logo vs brand identity",
+   "image": "https://www.velozityglobal.com/studio/assets/og/logo-vs-brand-identity.jpg",
+   "author": {
+    "@type": "Organization",
+    "name": "Velozity Global"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Velozity Global",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://www.velozityglobal.com/studio/assets/brand/velozity-icon-512.png"
+    }
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/studio/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://www.velozityglobal.com/studio/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Logo vs Brand Identity: Why a $50 Logo Isn't a Brand",
+     "item": "https://www.velozityglobal.com/studio/guides/logo-vs-brand-identity/"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is a brand identity the same as a brand?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Your brand is what people think and feel about your company, shaped by your product, service and reputation. The identity is the visual and verbal system you control. A great identity can't save a bad product, but a weak one can make a great product look forgettable."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I build a brand identity myself?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You can build a simple one: pick one typeface, two or three colours with exact values, a photo style and a few layout rules, then write them down and stick to them. It gets harder once you need packaging, ad systems or a distinctive graphic language, which is where a designer earns their fee."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should the logo or the identity come first?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "They're designed together in a good project, because the logo has to sit within the system. If you already have a logo you like, the identity can be built around it. Designing the logo in isolation and the rest later is how brands end up mismatched."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What's the minimum identity a small business needs?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A logo with a compact version, one or two fonts, a colour palette with values, and a one-page sheet of rules. That covers most small businesses until they start producing content at volume."
+     }
+    }
+   ]
+  }
+ ],
+ "html": "<header class=\"wrap post-head\">\n      <div class=\"post-head__inner\">\n        <ol class=\"crumbs\"><li><a href=\"/studio/\">Home</a></li><li><a href=\"/studio/guides/\">Guides</a></li><li>Branding</li></ol>\n        <span class=\"chip-cat\">Branding</span>\n        <h1 class=\"post-title\">Logo vs Brand Identity: Why a $50 Logo Isn't a Brand</h1>\n        <p class=\"post-dek\">A logo is a signature. An identity is the handwriting, the voice and the outfit. Founders who mix them up usually pay for it twice.</p>\n        <div class=\"post-meta\">\n          <span class=\"post-meta__by\"><img src=\"/studio/assets/brand/velozity-icon-512.png\" alt=\"\" width=\"34\" height=\"34\">Velozity Global Studio</span>\n          <span>Updated 7 December 2026</span>\n          <span>6 min read</span>\n        </div>\n      </div>\n      <div class=\"post-hero\">\n        <div class=\"post-hero__bg\" style=\"background-image:url('../../assets/work/full/ember-campaigns-08.webp')\"></div>\n        <img src=\"/studio/assets/work/full/ember-campaigns-08.webp\" alt=\"You Look Like Everyone Else for NMCo\" width=\"736\" height=\"920\" loading=\"lazy\">\n        <span class=\"post-hero__label\">A campaign visual built around one blunt line, carried by type, colour and layout rather than a logo</span>\n      </div>\n    </header>\n    <div class=\"wrap post-layout\">\n      <nav class=\"toc\" aria-label=\"On this page\">\n        <p class=\"toc__title\">On this page</p>\n        <ol><li><a href=\"#the-short-version\">The short version</a></li><li><a href=\"#what-a-brand-identity-actually-includes\">What a brand identity actually includes</a></li><li><a href=\"#why-the-50-logo-feels-fine-at-first\">Why the $50 logo feels fine at first</a></li><li><a href=\"#where-the-money-goes\">Where the money goes</a></li><li><a href=\"#do-you-actually-need-a-full-identity-yet\">Do you actually need a full identity yet?</a></li><li><a href=\"#how-to-upgrade-from-a-logo-to-an-identity-without-starting-over\">How to upgrade from a logo to an identity without starting over</a></li><li><a href=\"#frequently-asked-questions\">Frequently asked questions</a></li></ol>\n        <div class=\"toc__progress\" aria-hidden=\"true\"><i></i></div>\n      </nav>\n      <article class=\"prose\" id=\"article\">\n        \n        <p>Some version of this email reaches us every few months. A founder attaches their new logo. It's good: a tidy monogram, nicely drawn, delivered as a crisp SVG. Then come the questions. Why does our Instagram still look like five different businesses? Why does the product sheet feel off next to the website? Why does the freelancer making our ads keep asking \"what font do we use?\"</p>\n<p>The logo isn't the problem. The problem is that they bought a logo and expected a brand. That's the whole <strong>logo vs brand identity</strong> question in one story, and it's one of the most common misunderstandings we see from founders.</p>\n<h2 id=\"the-short-version\">The short version</h2>\n<p>A <strong>logo</strong> is a mark that identifies you. It's one asset.</p>\n<p>A <strong>brand identity</strong> is the visual and verbal system that makes everything you publish recognisably yours, even when the logo isn't on it. The logo is one part of that system, and often not the most important part.</p>\n<p>Test it this way: cover the logo on your last ten social posts, your homepage and your packaging. Could a stranger tell they all came from the same company? If yes, you have an identity. If no, you have a logo.</p>\n<h2 id=\"what-a-brand-identity-actually-includes\">What a brand identity actually includes</h2>\n<p>Every studio packages it a little differently, but a working identity usually covers these pieces.</p>\n<ul>\n<li><strong>Logo system.</strong> Not one logo but a family: primary lockup, a compact version, an icon or monogram, and rules for each.</li>\n<li><strong>Typography.</strong> One or two typefaces with a clear job each (headlines, body, numbers), plus sizes and weights so nobody improvises.</li>\n<li><strong>Colour palette.</strong> Primary and supporting colours with exact values, and, more usefully, proportions. A palette with no rules about how much of each colour to use looks different every time.</li>\n<li><strong>Graphic language.</strong> Shapes, patterns, borders, textures, icon style. This is often what makes a brand recognisable at a glance.</li>\n<li><strong>Image direction.</strong> How photos and video should look: lighting, crop, colour grade, what's in frame and what never is.</li>\n<li><strong>Layout principles.</strong> Grids and templates for the things you make most: social posts, ads, slides, packaging panels.</li>\n<li><strong>Voice.</strong> How the brand writes. Short and dry? Warm and wordy? A few dos and don'ts go a long way.</li>\n<li><strong>Guidelines.</strong> The document that holds it all together so a new designer, freelancer or agency can use it without a briefing call. Our guide to brand guidelines covers what a good one contains.</li>\n</ul>\n<p>You'll notice the logo is the first item and the shortest.</p>\n<figure class=\"media\"><div class=\"media__frame\"><img src=\"/studio/assets/work/full/midnight-electric-01.webp\" alt=\"Brand Archetypes · The Connector for Brand Archetypes\" width=\"736\" height=\"981\" loading=\"lazy\"></div><figcaption><strong>Brand Archetypes carousel.</strong> The type, colour and layout do the identifying here. You'd recognise the series without a logo on the slide.</figcaption></figure>\n<h2 id=\"why-the-50-logo-feels-fine-at-first\">Why the $50 logo feels fine at first</h2>\n<p>When you're starting out, you only make a few things: a profile picture, a business card, maybe a landing page. A logo covers most of that. The cracks show up once you start producing volume.</p>\n<p>Run a paid social account and you'll need dozens of ads a month. Launch a second product and you'll need a packaging system, not one box. Hire a freelancer and they'll make reasonable but different choices every time, because nothing tells them otherwise. Twelve months in, your brand is a collection of decent individual pieces that don't add up to anything.</p>\n<p>That isn't the freelancer's fault, and it isn't the logo designer's fault either. Nobody was asked to design the system.</p>\n<h2 id=\"where-the-money-goes\">Where the money goes</h2>\n<p>This is why a logo and an identity are priced so differently. A logo project solves one design problem. An identity project solves a set of problems: what do we look like on a white page, on a dark Reel, on a shelf next to competitors, in a pitch deck, in a three-second ad? Each needs decisions and testing.</p>\n<p>If you want the numbers, we cover realistic ranges in how much a logo should cost and in our guide to startup branding costs. The short version: an identity costs a multiple of a logo because it's a multiple of the work.</p>\n<aside class=\"cta-inline\"><div><p class=\"cta-inline__t\">Want this made for your brand?</p><p class=\"cta-inline__s\">Tell us what you're launching. You'll get ideas, a timeline and a quote within one business day.</p></div><a class=\"btn\" href=\"/studio/#contact\" data-open-brief=\"\">Get a quote <span class=\"btn__arrow\" aria-hidden=\"true\">→</span></a></aside>\n<h2 id=\"do-you-actually-need-a-full-identity-yet\">Do you actually need a full identity yet?</h2>\n<p>Not always. We'd skip it if:</p>\n<ul>\n<li>You haven't confirmed people will pay for the thing yet.</li>\n<li>You're about to change the name or the positioning.</li>\n<li>You only publish occasionally and the founder makes everything personally.</li>\n</ul>\n<p>In those cases, a clean wordmark in a good typeface plus two colours and one font is plenty. Write those down in a single page and stick to them. That's a mini identity, and it's free.</p>\n<p>We'd invest in a proper identity when:</p>\n<ul>\n<li>You're about to print packaging, signage or merch in volume.</li>\n<li>More than one person (or an agency) is now creating content for you.</li>\n<li>You're running ads and need dozens of variations that still look like one brand.</li>\n<li>You're raising money and the deck, site and product need to feel like the same company.</li>\n<li>Your current look has drifted so far that customers don't recognise you across channels.</li>\n</ul>\n<p>If you're unsure what your brand should even stand for, start with strategy before design. Our one-page brand strategy framework is a good first step, and it makes any later identity work faster and cheaper.</p>\n<h2 id=\"how-to-upgrade-from-a-logo-to-an-identity-without-starting-over\">How to upgrade from a logo to an identity without starting over</h2>\n<p>You don't always have to throw the logo away. If the mark is original, scales down well and people already recognise it, a good studio will build the system around it: choose type that fits its shapes, extend a palette from its colours, create graphic elements that echo its form.</p>\n<p>If the logo is a template, can't be trademarked, or fails at small sizes, it's usually better to redesign it as part of the identity work rather than build a system on a weak foundation. Our list of signs you need a rebrand helps with that call.</p>\n<p>At Velozity we do both: identity systems from scratch, and identity systems wrapped around a logo a founder already loves. Either way, the deliverable is something your whole team, and every freelancer you hire, can use without guessing.</p>\n<h2 id=\"frequently-asked-questions\">Frequently asked questions</h2><div class=\"faq\"><details><summary>Is a brand identity the same as a brand?</summary><div class=\"faq__a\"><p>No. Your brand is what people think and feel about your company, shaped by your product, service and reputation. The identity is the visual and verbal system you control. A great identity can't save a bad product, but a weak one can make a great product look forgettable.</p></div></details><details><summary>Can I build a brand identity myself?</summary><div class=\"faq__a\"><p>You can build a simple one: pick one typeface, two or three colours with exact values, a photo style and a few layout rules, then write them down and stick to them. It gets harder once you need packaging, ad systems or a distinctive graphic language, which is where a designer earns their fee.</p></div></details><details><summary>Should the logo or the identity come first?</summary><div class=\"faq__a\"><p>They're designed together in a good project, because the logo has to sit within the system. If you already have a logo you like, the identity can be built around it. Designing the logo in isolation and the rest later is how brands end up mismatched.</p></div></details><details><summary>What's the minimum identity a small business needs?</summary><div class=\"faq__a\"><p>A logo with a compact version, one or two fonts, a colour palette with values, and a one-page sheet of rules. That covers most small businesses until they start producing content at volume.</p></div></details></div>\n        <div class=\"author\"><img src=\"/studio/assets/brand/velozity-icon-512.png\" alt=\"\" width=\"54\" height=\"54\"><p><b>Written by the Velozity Global studio</b>Designers, editors and AI video producers who make launch videos, product ads, carousels and brand identities for brands that move fast.</p></div>\n      </article>\n      <aside class=\"side-cta\" aria-label=\"Work with us\">\n        <span class=\"chip-cat\">Work with us</span>\n        <h3>Get AI video and design made for your brand</h3>\n        <p>Launch videos, AI product films, carousels and brand identities, made by hand, with AI, or both.</p>\n        <ul><li>Reply within one business day</li><li>Ideas, timeline and a quote</li><li>AI and non-AI production</li></ul>\n        <a class=\"btn btn--accent\" href=\"/studio/#contact\" data-open-brief=\"\">Start a project <span class=\"btn__arrow\" aria-hidden=\"true\">→</span></a>\n      </aside>\n    </div>\n    <section class=\"related\" aria-labelledby=\"rel-title\">\n      <div class=\"wrap\">\n        <div class=\"related__head\"><h2 id=\"rel-title\">Keep reading</h2><a class=\"btn btn--ghost btn--sm\" href=\"/studio/guides/\">All guides</a></div>\n        <div class=\"post-cards\"><a class=\"post-card\" href=\"/studio/guides/how-to-choose-a-branding-agency/\" data-cat=\"Branding\" data-text=\"how to choose a branding agency: 12 questions to ask before you sign how to choose a branding agency without being dazzled by the portfolio: 12 questions to ask, what good answers sound like, and red flags small businesses miss. how to choose a branding agency branding\">\n        <div class=\"post-card__img\"><img src=\"/studio/assets/work/thumb/ember-campaigns-09.webp\" alt=\"\" width=\"480\" height=\"600\" loading=\"lazy\"></div>\n        <div class=\"post-card__body\">\n          <span class=\"post-card__cat\">Branding</span>\n          <h3>How to Choose a Branding Agency: 12 Questions to Ask Before You Sign</h3>\n          <p>How to choose a branding agency without being dazzled by the portfolio: 12 questions to ask, what good answers sound like, and red flags small businesses miss.</p>\n          <span class=\"post-card__meta\">7 min read</span>\n        </div>\n      </a><a class=\"post-card\" href=\"/studio/guides/brand-identity-design-cost/\" data-cat=\"Branding\" data-text=\"brand identity design cost and what you actually get at each budget brand identity design cost by deliverable: what's in the folder at each budget, from marketplace packs to full studio systems, with sourced price ranges. brand identity design cost branding\">\n        <div class=\"post-card__img\"><img src=\"/studio/assets/work/thumb/athletic-pulse-01.webp\" alt=\"\" width=\"480\" height=\"595\" loading=\"lazy\"></div>\n        <div class=\"post-card__body\">\n          <span class=\"post-card__cat\">Branding</span>\n          <h3>Brand Identity Design Cost and What You Actually Get at Each Budget</h3>\n          <p>Brand identity design cost by deliverable: what's in the folder at each budget, from marketplace packs to full studio systems, with sourced price ranges.</p>\n          <span class=\"post-card__meta\">6 min read</span>\n        </div>\n      </a><a class=\"post-card\" href=\"/studio/guides/branding-agency-vs-freelancer/\" data-cat=\"Branding\" data-text=\"branding agency vs freelancer vs fiverr: which one fits your stage? branding agency vs freelancer vs fiverr, compared honestly on cost, risk, speed and what you get, with a simple way to pick the right one for your stage. branding agency vs freelancer branding\">\n        <div class=\"post-card__img\"><img src=\"/studio/assets/work/thumb/acid-lime-03.webp\" alt=\"\" width=\"480\" height=\"640\" loading=\"lazy\"></div>\n        <div class=\"post-card__body\">\n          <span class=\"post-card__cat\">Branding</span>\n          <h3>Branding Agency vs Freelancer vs Fiverr: Which One Fits Your Stage?</h3>\n          <p>Branding agency vs freelancer vs Fiverr, compared honestly on cost, risk, speed and what you get, with a simple way to pick the right one for your stage.</p>\n          <span class=\"post-card__meta\">6 min read</span>\n        </div>\n      </a></div>\n      </div>\n    </section>\n    <section class=\"end-cta\">\n      <div class=\"wrap\">\n        <h2>Ready to <em>launch</em> something people actually watch?</h2>\n        <p>AI video, videography and design for launches, products and feeds. Tell us what you're building.</p>\n        <a class=\"btn btn--accent\" href=\"/studio/#contact\" data-open-brief=\"\">Start a project <span class=\"btn__arrow\" aria-hidden=\"true\">→</span></a>\n      </div>\n    </section>"
+}

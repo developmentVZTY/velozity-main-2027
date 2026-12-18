@@ -1,0 +1,158 @@
+{
+ "route": "/solutions/call-to-quotation/",
+ "template": "page",
+ "meta": {
+  "title": "Call Recording CRM & BOQ Quotation Tool | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/solutions/call-to-quotation/",
+  "tags": {
+   "viewport": "width=device-width,initial-scale=1",
+   "description": "Call recording CRM, BOQ and quotation software for interior designers and contractors in India. Telecalling OS from ₹1,499/user/month; BOQ from ₹15,000/month.",
+   "robots": "index, follow",
+   "theme-color": "#faf9f5",
+   "og:title": "Call Recording CRM & BOQ Quotation Tool | Velozity Global",
+   "og:description": "Call recording CRM, BOQ and quotation software for interior designers and contractors in India. Telecalling OS from ₹1,499/user/month; BOQ from ₹15,000/month.",
+   "og:type": "website",
+   "og:url": "https://www.velozityglobal.com/solutions/call-to-quotation/",
+   "og:site_name": "Velozity Global Solutions",
+   "og:image": "https://www.velozityglobal.com/assets/brand/og-default.png",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Call Recording CRM & BOQ Quotation Tool | Velozity Global",
+   "twitter:description": "Call recording CRM, BOQ and quotation software for interior designers and contractors in India. Telecalling OS from ₹1,499/user/month; BOQ from ₹15,000/month.",
+   "twitter:image": "https://www.velozityglobal.com/assets/brand/og-default.png"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Solutions",
+     "item": "https://www.velozityglobal.com/solutions/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Call to Quotation"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "name": "Call Recording CRM, BOQ and Quotation Software",
+   "description": "Call recording CRM, BOQ and quotation software for interior designers and contractors in India. Telecalling OS from ₹1,499/user/month; BOQ from ₹15,000/month.",
+   "areaServed": [
+    {
+     "@type": "Country",
+     "name": "India"
+    },
+    {
+     "@type": "Country",
+     "name": "United Arab Emirates"
+    }
+   ],
+   "provider": {
+    "@type": "Organization",
+    "name": "Velozity Global Solutions",
+    "url": "https://www.velozityglobal.com/",
+    "telephone": "+91-80720-64524",
+    "address": [
+     {
+      "@type": "PostalAddress",
+      "streetAddress": "No.43, Padmanaba Nagar, Choolaimedu",
+      "addressLocality": "Chennai",
+      "addressRegion": "Tamil Nadu",
+      "postalCode": "600094",
+      "addressCountry": "IN"
+     },
+     {
+      "@type": "PostalAddress",
+      "streetAddress": "1205, Park Place Tower, Sheikh Zayed Road",
+      "addressLocality": "Dubai",
+      "addressCountry": "AE"
+     }
+    ],
+    "sameAs": [
+     "https://www.linkedin.com/company/velozityglobal/",
+     "https://clutch.co/profile/velozity-global-solutions-india",
+     "https://www.trustpilot.com/review/velozityglobal.com",
+     "https://www.crunchbase.com/organization/velozity-global-solutions",
+     "https://www.instagram.com/velozityglobalsolutions/"
+    ]
+   },
+   "url": "https://www.velozityglobal.com/solutions/call-to-quotation/"
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is a call recording CRM in India, and is call recording legal?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A CRM that records sales calls and attaches them to the lead, so anyone can hear what was promised. Businesses in India can record calls for legitimate purposes such as quality and training; a disclosure at the start of the call is recommended."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is this BOQ software suitable for interiors?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. You can work in custom item-wise formats for interiors as well as CPWD and IS 1200 formats, maintain your own rate database, and track variations when the client changes scope."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How fast can we send a quotation?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Once your templates and rates are set up, a quotation is generated from the BOQ in minutes, with GST calculated automatically, and shared on WhatsApp or email."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do we need the call recording hardware?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Only if your team uses office PBX lines or landlines. If calls go through Telecalling OS on cloud telephony or its mobile app, recording is already included."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How much does quotation software in India cost with this setup?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Telecalling OS starts at ₹1,499 per user per month (minimum 5 users). QuotationBox BOQ starts at ₹15,000 per month for a single project. The call recording gateway is ₹1,95,000 one-time plus ₹12,000 per month. GST extra."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can it connect to our accounts?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Approved quotations and invoices can sync to Tally, and call logs and leads can sync with Zoho, Salesforce, HubSpot or a custom CRM."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can the AI create the quote from the call?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "For high-volume product sales, our AI call center gateway can extract product mentions from calls and draft quotations. For interiors, where a site visit and BOQ come first, we keep a person in charge of the quote and use AI for transcription, takeoff and reminders."
+     }
+    }
+   ]
+  }
+ ],
+ "html": "<section class=\"pp-hero\"><div class=\"wrap\"><div class=\"pp-hero-text\">\n<div class=\"breadcrumbs\"><a href=\"/\">Home</a><span>/</span><a href=\"/solutions/\">Solutions</a><span>/</span><span aria-current=\"page\">Call to Quotation</span></div>\n<span class=\"eyebrow\"><i></i>Solutions · Interiors &amp; contracting</span>\n<h1>From the first call to an approved quotation, in one flow.</h1>\n<p class=\"pp-hero-outcome\">A call recording CRM, BOQ software and quotation software joined into one flow for interior designers and contractors in India: call, lead, site visit, BOQ, quotation, approval. Built from <a href=\"/products/telecalling-os/\">Telecalling OS</a>, <a href=\"/products/quotationbox/\">QuotationBox</a> and our <a href=\"/hardware/call-recording-gateway/\">call recording gateway</a>, so nothing said on a call is lost by the time the quote goes out.</p>\n<div class=\"actions\"><a class=\"btn light\" href=\"/inquiry/?interest=Call%20to%20Quotation%20(Interiors)\">Get a quote <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a>\n<a class=\"btn ghost\" href=\"https://wa.me/918072064524?text=Hi%20Velozity,%20I%20am%20interested%20in%20Call%20to%20Quotation%20(Interiors).\" target=\"_blank\" rel=\"noopener\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\" width=\"16\" height=\"16\" style=\"display:inline-block;vertical-align:middle;margin-right:6px\"><path d=\"M17.47 14.38c-.28-.14-1.65-.82-1.9-.91-.26-.1-.44-.14-.63.14-.19.28-.73.91-.89 1.1-.16.19-.33.21-.6.07-.28-.14-1.17-.43-2.23-1.37-.82-.74-1.38-1.65-1.54-1.93-.16-.28-.02-.43.12-.57.13-.13.28-.33.42-.5.14-.16.19-.28.28-.47.1-.19.05-.35-.02-.5-.07-.14-.63-1.52-.86-2.08-.23-.55-.46-.47-.63-.48h-.54c-.19 0-.5.07-.76.35-.26.28-1 .98-1 2.38s1.02 2.76 1.17 2.95c.14.19 2.01 3.07 4.88 4.3.68.3 1.21.47 1.63.6.68.22 1.3.19 1.79.12.55-.08 1.65-.67 1.88-1.33.23-.65.23-1.21.16-1.33-.07-.12-.26-.19-.54-.33zM12.05 21.5c-1.77 0-3.5-.48-5.02-1.38l-.36-.21-3.73.98.99-3.63-.24-.37A9.43 9.43 0 0 1 2.5 12.05C2.5 6.8 6.8 2.5 12.05 2.5c2.55 0 4.95 1 6.76 2.8a9.5 9.5 0 0 1 2.8 6.75c0 5.25-4.3 9.55-9.56 9.55zM12.05.5C5.7.5.5 5.7.5 12.05c0 2.05.54 4.05 1.56 5.82L.5 23.5l5.78-1.52a11.5 11.5 0 0 0 5.77 1.55C18.4 23.53 23.6 18.33 23.6 12.05 23.6 5.77 18.4.5 12.05.5z\"></path></svg>WhatsApp us</a></div>\n</div></div></section><section class=\"pp-audience\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Who it is for</span>\n<h2>Who this flow is built for.</h2></div>\n<ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Interior design studios handling homes, offices and retail fit-outs</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Modular kitchen and wardrobe businesses that quote after a site measurement</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Civil, MEP and interior contractors preparing item-wise BOQs</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Design-and-build firms whose sales team takes calls from portals and ads</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Showrooms for tiles, furniture or lighting that quote for projects</span></li></ul></div></section><section class=\"pp-problem\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>The problem</span>\n<h2>Where interior and contracting leads get lost.</h2></div>\n<div class=\"pp-problem-grid\"><div class=\"pp-pain\"><div class=\"pp-pain-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z\"></path></svg></div><h3>What the client said on the call is gone</h3><p>The client mentioned a budget, a deadline and a dislike of glossy finishes. None of it was written down. By the site visit, the designer is starting from zero.</p></div><div class=\"pp-pain\"><div class=\"pp-pain-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM12 6v6l4 2\"></path></svg></div><h3>Quotes take days, revisions take longer</h3><p>The BOQ is built in Excel from a template that changes with every project. Revision four overwrites revision two, GST is calculated by hand, and the client signs with a faster competitor.</p></div><div class=\"pp-pain\"><div class=\"pp-pain-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M10 18a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM16 16l6 6\"></path></svg></div><h3>Nobody knows where each lead stands</h3><p>Calls are on personal phones, visits are in a diary and quotes are in email. The owner cannot say how many quotes are pending, which were opened, or why the last ten were lost.</p></div></div></div></section><section class=\"pp-features\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>What we build</span>\n<h2>What the call recording CRM, BOQ and quotation flow includes.</h2></div>\n<div class=\"grid two\"><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 5a3 3 0 0 1 6 0v7a3 3 0 0 1-6 0V5zM5 10v2a7 7 0 0 0 14 0v-2M12 19v3M8 22h8\"></path></svg></span><h3>Call recording on every line</h3><p>Telecalling OS records cloud calls from the dialler and mobile app. For office PBX or landlines, the call recording gateway records every inbound and outbound call and transcribes it on-device in English, Hindi, Tamil, Telugu and Marathi.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75\"></path></svg></span><h3>Leads with full context</h3><p>Every lead carries its call recordings, notes, AI lead score and source. Follow-ups by call, SMS or WhatsApp are scheduled automatically, so nobody waits for someone to remember.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM16 8l-3 5-5 3 3-5 5-3z\"></path></svg></span><h3>Site visit scheduling</h3><p>Book the measurement or site visit from the lead, send the client a WhatsApp confirmation, and record measurements, photos and notes against the same lead.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z\"></path></svg></span><h3>BOQ software for interiors</h3><p>Build item-wise BOQs from templates and a rate database, in custom or CPWD and IS 1200 formats. Upload drawings and AI extracts quantities for common items for you to review.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20.6 11.1l-8.7-8.7A2 2 0 0 0 10.5 2H4a2 2 0 0 0-2 2v6.5a2 2 0 0 0 .6 1.4l8.7 8.7a2 2 0 0 0 2.8 0l6.5-6.5a2 2 0 0 0 0-2.8zM7 7h.01\"></path></svg></span><h3>Quotation with GST, versions and tracking</h3><p>Turn the BOQ into a branded, GST-compliant quotation and share it on WhatsApp or email. Every revision is kept, opens are tracked and follow-up reminders fire for pending quotes.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l8 3v6c0 5-8 10-8 10S4 17 4 12V6l8-3zM8 12l3 3 5-6\"></path></svg></span><h3>Approval to invoice and billing</h3><p>When the client approves, convert the quote to a GST invoice in one click. Track variations and running bills against the approved BOQ, and sync to Tally.</p></article></div></div></section><section class=\"pp-steps\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>How it works</span>\n<h2>Call, lead, visit, BOQ, quotation, approval.</h2></div>\n<div class=\"pipeline\"><div><span>01</span><h3>Call and lead</h3><p>Every call is recorded and the lead is created with its source, recording and notes. The telecaller tags interest and books a site visit.</p></div><div><span>02</span><h3>Site visit</h3><p>The designer arrives knowing what the client said, records measurements and photos, and updates the lead on the spot.</p></div><div><span>03</span><h3>BOQ and quotation</h3><p>The estimator builds the BOQ from templates and rates, then generates a GST quotation in minutes and shares it on WhatsApp.</p></div><div><span>04</span><h3>Follow-up and approval</h3><p>Reminders chase pending quotes, revisions are versioned, and the approved quote becomes an invoice and the basis for billing.</p></div></div></div></section><section class=\"pp-pricing\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Pricing</span>\n<h2>Call to quotation cost.</h2></div><div class=\"pp-pricing-grid\"><div class=\"pricing-tier\"><h3>Telecalling OS</h3><div class=\"tier-meta\"><strong>₹1,499/user/month</strong><span>Live in 2–3 business days</span></div><p>Cloud dialler, call recording and lead follow-ups. Minimum 5 users.</p><ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Auto-dialler with cloud telephony</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Call recording and analytics</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>AI lead scoring</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>WhatsApp and SMS follow-ups</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Mobile app for field teams</span></li></ul></div><div class=\"pricing-tier\"><h3>QuotationBox BOQ</h3><div class=\"tier-meta\"><strong>₹15,000/month</strong><span>Single project</span></div><p>BOQ, quotation and billing for one project; ₹35,000/month for up to 5 projects.</p><ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>BOQ creation (CPWD/IS 1200 or custom)</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>AI quantity takeoff from drawings</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Variation tracking</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Running account bills</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Tally export</span></li></ul></div><div class=\"pricing-tier\"><h3>Call recording gateway</h3><div class=\"tier-meta\"><strong>₹1,95,000 one-time</strong><span>Installed in a few hours</span></div><p>Hardware for PBX, PRI or analog lines, plus ₹12,000/month for AI transcription.</p><ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>30-channel recording</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>On-device transcription</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Full-text transcript search</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Local encrypted storage</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>First-year hardware warranty</span></li></ul></div></div><p style=\"margin-top:20px;color:var(--muted);font-size:.92rem\">GST extra on all prices. Cloud telephony is billed separately at usage. Most interior studios start with Telecalling OS and QuotationBox; the gateway is for teams with office phone lines that must all be recorded.</p></div></section><section class=\"pp-compare\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Comparison</span>\n<h2>Velozity vs separate tools and Excel.</h2></div>\n<div style=\"overflow-x:auto\"><table class=\"compare-table\"><thead><tr><th>Feature</th><th>Velozity</th><th>Typical alternatives</th></tr></thead><tbody><tr><td>Call context</td><td><strong>Recordings and notes on the lead</strong></td><td>Lost on personal phones</td></tr><tr><td>BOQ</td><td><strong>Templates, rate database, AI takeoff</strong></td><td>Excel copied from the last project</td></tr><tr><td>Quotation versions</td><td><strong>Every revision kept and compared</strong></td><td>Files named final_v4_new.xlsx</td></tr><tr><td>Quote tracking</td><td><strong>Opened, pending and follow-up reminders</strong></td><td>Unknown after sending</td></tr><tr><td>Approval to billing</td><td><strong>One click to GST invoice, then RA bills</strong></td><td>Retyped into accounts</td></tr><tr><td>Hardware option</td><td><strong>Gateway for PBX and landlines</strong></td><td>Cloud only, or nothing</td></tr></tbody></table></div></div></section><section class=\"pp-results\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Proof</span>\n<h2>Three of our products, joined up.</h2></div>\n<div class=\"article-callout\"><h3>Telecalling OS, QuotationBox and the call recording gateway.</h3><p>Each part of this flow is a product we build and support. <a href=\"/products/telecalling-os/\">Telecalling OS</a> handles dialling, recording, scoring and follow-ups. <a href=\"/products/quotationbox/\">QuotationBox</a> handles quotations, and its BOQ module, described on our <a href=\"/boq-software-india/\">BOQ software page</a>, handles quantities, variations and running bills. The <a href=\"/hardware/call-recording-gateway/\">call recording gateway</a> records office lines. You can see QuotationBox at work in our <a href=\"/case-studies/construction-project-automation/\">construction project automation case study</a>.</p>\n<a class=\"text-link\" href=\"/products/quotationbox/\">See QuotationBox <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></section><section class=\"pp-faq\"><div class=\"wrap\"><div class=\"faq-grid\"><div><span class=\"eyebrow\"><i></i>FAQ</span>\n<h2>Call recording CRM, BOQ and quotation software — FAQs.</h2></div>\n<div class=\"faq-list\"><details><summary>What is a call recording CRM in India, and is call recording legal?<span>+</span></summary><p>A CRM that records sales calls and attaches them to the lead, so anyone can hear what was promised. Businesses in India can record calls for legitimate purposes such as quality and training; a disclosure at the start of the call is recommended.</p></details><details><summary>Is this BOQ software suitable for interiors?<span>+</span></summary><p>Yes. You can work in custom item-wise formats for interiors as well as CPWD and IS 1200 formats, maintain your own rate database, and track variations when the client changes scope.</p></details><details><summary>How fast can we send a quotation?<span>+</span></summary><p>Once your templates and rates are set up, a quotation is generated from the BOQ in minutes, with GST calculated automatically, and shared on WhatsApp or email.</p></details><details><summary>Do we need the call recording hardware?<span>+</span></summary><p>Only if your team uses office PBX lines or landlines. If calls go through Telecalling OS on cloud telephony or its mobile app, recording is already included.</p></details><details><summary>How much does quotation software in India cost with this setup?<span>+</span></summary><p>Telecalling OS starts at ₹1,499 per user per month (minimum 5 users). QuotationBox BOQ starts at ₹15,000 per month for a single project. The call recording gateway is ₹1,95,000 one-time plus ₹12,000 per month. GST extra.</p></details><details><summary>Can it connect to our accounts?<span>+</span></summary><p>Yes. Approved quotations and invoices can sync to Tally, and call logs and leads can sync with Zoho, Salesforce, HubSpot or a custom CRM.</p></details><details><summary>Can the AI create the quote from the call?<span>+</span></summary><p>For high-volume product sales, our AI call center gateway can extract product mentions from calls and draft quotations. For interiors, where a site visit and BOQ come first, we keep a person in charge of the quote and use AI for transcription, takeoff and reminders.</p></details></div></div></div></section><section class=\"pp-guides\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Related</span>\n<h2>Explore more.</h2></div><div class=\"grid two\"><a class=\"card\" href=\"/boq-software-india/\"><h3>BOQ software India</h3><p>CPWD and IS 1200 BOQs, AI takeoff and RA bills.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: BOQ software India</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card\" href=\"/products/telecalling-os/\"><h3>Telecalling OS</h3><p>Auto-dialler, call recording and WhatsApp follow-ups.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Telecalling OS</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card\" href=\"/hardware/call-recording-gateway/\"><h3>Call recording gateway</h3><p>Record and transcribe every office line on-premise.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Call recording gateway</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card\" href=\"/solutions/field-sales/\"><h3>Field sales tracking app</h3><p>GPS-verified visits and orders for sales teams.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Field sales tracking app</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a></div></div></section><section class=\"cta-section dark\"><div class=\"wrap cta-grid\"><div><span class=\"eyebrow\"><i></i>A conversation is a good place to start</span>\n<h2>Stop losing leads between the call and the quote. <br><span>Run it as one flow.</span></h2>\n<p>Tell us how your enquiries come in and how you quote today. We will show you the flow with your own BOQ template.<br>Call us: <a href=\"tel:+918072064524\" style=\"color:#fff\">+91 80720 64524</a></p>\n<div class=\"actions\"><a class=\"btn light\" href=\"/contact/\">Talk to our team <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a>\n<a class=\"btn ghost\" href=\"/inquiry/?interest=Call%20to%20Quotation%20(Interiors)\">Send a project brief <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div>\n</div></section>"
+}

@@ -1,0 +1,95 @@
+{
+ "route": "/services/ai-strategy/",
+ "template": "page",
+ "meta": {
+  "title": "AI Strategy & Consulting Services | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/services/ai-strategy/",
+  "tags": {
+   "viewport": "width=device-width,initial-scale=1",
+   "description": "AI strategy and consulting services that turn a broad AI ambition into a focused investment: the right workflows, data and architecture for a first deployment.",
+   "robots": "index, follow",
+   "theme-color": "#faf9f5",
+   "og:title": "AI strategy & consulting | Velozity Global",
+   "og:description": "AI strategy and consulting services that turn a broad AI ambition into a focused investment: the right workflows, data and architecture for a first deployment.",
+   "og:type": "website",
+   "og:url": "https://www.velozityglobal.com/services/ai-strategy/",
+   "og:site_name": "Velozity Global Solutions",
+   "og:image": "https://www.velozityglobal.com/assets/brand/og-default.png",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "AI strategy & consulting | Velozity Global",
+   "twitter:description": "AI strategy and consulting services that turn a broad AI ambition into a focused investment: the right workflows, data and architecture for a first deployment.",
+   "twitter:image": "https://www.velozityglobal.com/assets/brand/og-default.png"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "WebPage",
+   "name": "AI strategy & consulting",
+   "description": "AI strategy and consulting services that turn a broad AI ambition into a focused investment: the right workflows, data and architecture for a first deployment.",
+   "url": "https://www.velozityglobal.com/services/ai-strategy/",
+   "dateModified": "2026-09-22",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Velozity Global Solutions"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "name": "AI strategy & consulting",
+   "description": "AI strategy and consulting services that turn a broad AI ambition into a focused investment: the right workflows, data and architecture for a first deployment.",
+   "provider": {
+    "@type": "Organization",
+    "name": "Velozity Global Solutions"
+   },
+   "url": "https://www.velozityglobal.com/services/ai-strategy/"
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Services",
+     "item": "https://www.velozityglobal.com/services/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "AI strategy & consulting"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What if we do not know where to start?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We start with your operations rather than a preferred model. A working session can identify repeated tasks and the conditions that would make automation useful."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happens after deployment?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We agree the operating model with you: managed support, internal handover, or a combination with clear responsibilities."
+     }
+    }
+   ]
+  }
+ ],
+ "html": "<section class=\"page-hero\"><div class=\"wrap\"><div class=\"breadcrumbs\"><a href=\"/\">Home</a><span>/</span><a href=\"/services/\">Services</a><span>/</span><span aria-current=\"page\">AI strategy &amp; consulting</span></div><span class=\"eyebrow\"><i></i>AI strategy &amp; consulting</span><h1>AI strategy consulting. <br><span>Find the opportunity worth building.</span></h1><p>Turn a broad AI ambition into a focused investment decision. We help you choose the workflows, data, and architecture that make a useful first deployment possible.</p><div class=\"actions\"><a class=\"btn\" href=\"/contact/\">Talk to our team<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn secondary\" href=\"/use-cases/\">Explore use cases<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></section><p class=\"answer-summary wrap\">Turn a broad AI ambition into a focused investment decision. We help you choose the workflows, data, and architecture that make a useful first deployment possible.</p><p class=\"last-updated wrap\">Last updated: 2026-09-22</p><section class=\"section wrap detail-intro\"><div><span class=\"eyebrow\"><i></i>The opportunity</span><h2>Build around the work. <br><span>Not just the technology.</span></h2><p>A long list of AI ideas is easy to create. Choosing the one that your business can actually adopt takes a closer look at the work, the people doing it, and the systems behind it.</p><ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>A prioritized opportunity map</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>A reference architecture</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>A scoped first project</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Measures of success and rollout plan</span></li></ul></div><div class=\"visual-stage\"><div class=\"flow-preview\"><div class=\"preview-title\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 4h6v6H4zM14 14h6v6h-6zM7 10v7h7M14 7h6M17 4v6\"></path></svg><b>Invoice workflow</b><span class=\"badge\">Illustrative</span></div><div class=\"flow-nodes\"><div class=\"flow-node \"><span><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 6c0-4 16-4 16 0s-16 4-16 0zM4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0\"></path></svg></span>Receive document<small>Connected</small></div><i class=\"flow-connector\">↓</i><div class=\"flow-node \"><span><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l2.7 6.3L21 12l-6.3 2.7L12 21l-2.7-6.3L3 12l6.3-2.7L12 3z\"></path></svg></span>Extract &amp; validate<small>Connected</small></div><i class=\"flow-connector\">↓</i><div class=\"flow-node review\"><span><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l8 3v6c0 5-8 10-8 10S4 17 4 12V6l8-3zM8 12l3 3 5-6\"></path></svg></span>Human review<small>Approval gate</small></div><i class=\"flow-connector\">↓</i><div class=\"flow-node \"><span><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg></span>Update system<small>Connected</small></div></div><div class=\"preview-foot\"><span class=\"status-dot\"></span> Your tools. One connected process.</div></div></div></section><section class=\"section dark\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Designed for the complete workflow</span><h2>The capability is in the details.</h2></div><div class=\"grid two\"><article class=\"feature-card\"><span class=\"step-label\">01</span><h3>Workflow discovery</h3><p>Map recurring tasks, handoffs, exceptions, and the information people need to make decisions.</p></article><article class=\"feature-card\"><span class=\"step-label\">02</span><h3>Opportunity assessment</h3><p>Rank candidate use cases by operational value, feasibility, data readiness, and adoption effort.</p></article><article class=\"feature-card\"><span class=\"step-label\">03</span><h3>Architecture planning</h3><p>Define model choices, integration boundaries, evaluation needs, and an appropriate deployment environment.</p></article><article class=\"feature-card\"><span class=\"step-label\">04</span><h3>Delivery roadmap</h3><p>Create a sequenced plan with clear ownership, acceptance criteria, and an achievable first release.</p></article></div></div></section><section class=\"section wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>How it comes together</span><h2>From a clear scope to a working system.</h2></div><div class=\"pipeline\"><div><span>01</span><h3>Understand the current workflow</h3></div><div><span>02</span><h3>Test the highest-value assumptions</h3></div><div><span>03</span><h3>Agree the architecture and first release</h3></div></div><p class=\"fit-note\"><b>A good fit for</b> Business leaders exploring AI, product teams planning a new capability, and enterprises consolidating disconnected pilots.</p></section><section class=\"section wrap\"><div class=\"faq-grid\"><div><span class=\"eyebrow\"><i></i>Before we begin</span><h2>Useful details. <br><span>Clear expectations.</span></h2></div><div class=\"faq-list\"><details><summary>What if we do not know where to start?<span>+</span></summary><p>We start with your operations rather than a preferred model. A working session can identify repeated tasks and the conditions that would make automation useful.</p></details><details><summary>What happens after deployment?<span>+</span></summary><p>We agree the operating model with you: managed support, internal handover, or a combination with clear responsibilities.</p></details></div></div></section><section class=\"cta-section dark\"><div class=\"wrap cta-grid\"><div><span class=\"eyebrow\"><i></i>A conversation is a good place to start</span><h2>Let’s build a useful <br><span>next step together.</span></h2><p>Tell us what could work better.<br>We'll help you find the intelligent way forward.</p><div class=\"actions\"><a class=\"btn light\" href=\"/contact/\">Talk to our team<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn ghost\" href=\"/inquiry/\">Send a project brief<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></div></section>"
+}

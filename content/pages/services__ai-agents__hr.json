@@ -1,0 +1,156 @@
+{
+ "route": "/services/ai-agents/hr/",
+ "template": "page",
+ "meta": {
+  "title": "AI Agents for HR and Recruitment | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/services/ai-agents/hr/",
+  "tags": {
+   "viewport": "width=device-width,initial-scale=1",
+   "description": "AI agents for HR and recruitment: resume screening, interview scheduling, WhatsApp candidate updates and an employee policy helpdesk. Builds from ₹6 Lakhs.",
+   "robots": "index, follow",
+   "theme-color": "#faf9f5",
+   "og:title": "AI Agents for HR and Recruitment | Velozity Global",
+   "og:description": "AI agents for HR and recruitment: resume screening, interview scheduling, WhatsApp candidate updates and an employee policy helpdesk. Builds from ₹6 Lakhs.",
+   "og:type": "website",
+   "og:url": "https://www.velozityglobal.com/services/ai-agents/hr/",
+   "og:site_name": "Velozity Global Solutions",
+   "og:image": "https://www.velozityglobal.com/assets/brand/og-default.png",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "AI Agents for HR and Recruitment | Velozity Global",
+   "twitter:description": "AI agents for HR and recruitment: resume screening, interview scheduling, WhatsApp candidate updates and an employee policy helpdesk. Builds from ₹6 Lakhs.",
+   "twitter:image": "https://www.velozityglobal.com/assets/brand/og-default.png"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Services",
+     "item": "https://www.velozityglobal.com/services/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "AI Agents",
+     "item": "https://www.velozityglobal.com/services/ai-agents/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "HR and Recruitment"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "name": "HR and Recruitment AI Agent Development",
+   "description": "AI agents for HR and recruitment: resume screening, interview scheduling, WhatsApp candidate updates and an employee policy helpdesk. Builds from ₹6 Lakhs.",
+   "areaServed": [
+    {
+     "@type": "Country",
+     "name": "India"
+    },
+    {
+     "@type": "Country",
+     "name": "United Arab Emirates"
+    }
+   ],
+   "provider": {
+    "@type": "Organization",
+    "name": "Velozity Global Solutions",
+    "url": "https://www.velozityglobal.com/",
+    "telephone": "+91-80720-64524",
+    "address": [
+     {
+      "@type": "PostalAddress",
+      "streetAddress": "No.43, Padmanaba Nagar, Choolaimedu",
+      "addressLocality": "Chennai",
+      "addressRegion": "Tamil Nadu",
+      "postalCode": "600094",
+      "addressCountry": "IN"
+     },
+     {
+      "@type": "PostalAddress",
+      "streetAddress": "1205, Park Place Tower, Sheikh Zayed Road",
+      "addressLocality": "Dubai",
+      "addressCountry": "AE"
+     }
+    ],
+    "sameAs": [
+     "https://www.linkedin.com/company/velozityglobal/",
+     "https://clutch.co/profile/velozity-global-solutions-india",
+     "https://www.trustpilot.com/review/velozityglobal.com",
+     "https://www.crunchbase.com/organization/velozity-global-solutions",
+     "https://www.instagram.com/velozityglobalsolutions/"
+    ]
+   },
+   "url": "https://www.velozityglobal.com/services/ai-agents/hr/"
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What can AI agents for HR and recruitment do?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "They screen resumes against your criteria, run first-round questions on WhatsApp or voice, schedule interviews, send candidate updates, answer employee policy questions and collect onboarding documents. They organise and recommend; your people make the decisions."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will an AI agent reject candidates automatically?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not unless you choose that, and we advise against it. Our default is that the agent produces a shortlist with reasons and recruiters decide. Every recommendation is logged, so you can explain how a candidate was assessed."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do you reduce bias in AI resume screening?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We screen only on job-relevant criteria you define, exclude fields such as name, photo, age and gender from the scoring step, test the agent on past roles and review its outcomes for patterns before go-live. Recruiter review stays in the loop."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can it integrate with Keka, Darwinbox, greytHR or Zoho People?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We integrate through each system’s available APIs or exports. Coverage varies by vendor and plan, so we confirm what is possible for your account during scoping."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is candidate and employee data safe?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Access is limited to what each agent needs, data is encrypted, and personal data is handled in line with India’s DPDP Act requirements you set with your legal team. For stricter needs the agent can run fully on your own servers."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How is an HR agent different from an HR chatbot?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A chatbot answers questions. An HR agent also acts: it books interviews, updates your tracker, chases documents and creates records. Our guide on AI agents vs chatbots explains the difference in more detail."
+     }
+    }
+   ]
+  }
+ ],
+ "html": "<section class=\"pp-hero\"><div class=\"wrap\"><div class=\"pp-hero-text\">\n<div class=\"breadcrumbs\"><a href=\"/\">Home</a><span>/</span><a href=\"/services/\">Services</a><span>/</span><a href=\"/services/ai-agents/\">AI Agents</a><span>/</span><span aria-current=\"page\">HR and Recruitment</span></div>\n<span class=\"eyebrow\"><i></i>AI Agents · HR and Recruitment</span>\n<h1>AI agents for HR and recruitment.</h1>\n<p class=\"pp-hero-outcome\">We build AI agents for HR and recruitment that take the admin out of hiring and employee support: shortlisting against the job’s real requirements, scheduling interviews, keeping candidates updated on WhatsApp and answering employees’ policy questions from your own handbook. Recruiters and HR managers still make every decision about people. The agent does the chasing, sorting and paperwork. Part of our <a href=\"/services/ai-agents/\">AI agent development</a> practice.</p>\n<div class=\"actions\"><a class=\"btn light\" href=\"/inquiry/?interest=AI%20Agents%20for%20HR\">Get a quote <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a>\n<a class=\"btn ghost\" href=\"https://wa.me/918072064524?text=Hi%20Velozity,%20I%20am%20interested%20in%20AI%20Agents%20for%20HR.\" target=\"_blank\" rel=\"noopener\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\" width=\"16\" height=\"16\" style=\"display:inline-block;vertical-align:middle;margin-right:6px\"><path d=\"M17.47 14.38c-.28-.14-1.65-.82-1.9-.91-.26-.1-.44-.14-.63.14-.19.28-.73.91-.89 1.1-.16.19-.33.21-.6.07-.28-.14-1.17-.43-2.23-1.37-.82-.74-1.38-1.65-1.54-1.93-.16-.28-.02-.43.12-.57.13-.13.28-.33.42-.5.14-.16.19-.28.28-.47.1-.19.05-.35-.02-.5-.07-.14-.63-1.52-.86-2.08-.23-.55-.46-.47-.63-.48h-.54c-.19 0-.5.07-.76.35-.26.28-1 .98-1 2.38s1.02 2.76 1.17 2.95c.14.19 2.01 3.07 4.88 4.3.68.3 1.21.47 1.63.6.68.22 1.3.19 1.79.12.55-.08 1.65-.67 1.88-1.33.23-.65.23-1.21.16-1.33-.07-.12-.26-.19-.54-.33zM12.05 21.5c-1.77 0-3.5-.48-5.02-1.38l-.36-.21-3.73.98.99-3.63-.24-.37A9.43 9.43 0 0 1 2.5 12.05C2.5 6.8 6.8 2.5 12.05 2.5c2.55 0 4.95 1 6.76 2.8a9.5 9.5 0 0 1 2.8 6.75c0 5.25-4.3 9.55-9.56 9.55zM12.05.5C5.7.5.5 5.7.5 12.05c0 2.05.54 4.05 1.56 5.82L.5 23.5l5.78-1.52a11.5 11.5 0 0 0 5.77 1.55C18.4 23.53 23.6 18.33 23.6 12.05 23.6 5.77 18.4.5 12.05.5z\"></path></svg>WhatsApp us</a></div>\n</div></div></section><section class=\"pp-audience\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Who it is for</span>\n<h2>Who uses AI agents in HR.</h2></div>\n<ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Talent acquisition teams receiving hundreds of applications per role from job portals, referrals and career pages, with too few recruiters to read them properly.</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Companies doing volume hiring for sales, field, retail, BPO, logistics or factory roles, where candidates prefer WhatsApp or a phone call in their own language over email.</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Staffing and recruitment agencies juggling many clients, roles and interview panels at once.</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>HR teams answering the same leave, payroll, reimbursement and policy questions every day across several offices or plants.</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Growing companies with a HRMS such as Keka, Darwinbox, greytHR or Zoho People that want an assistant connected to it rather than another standalone tool.</span></li></ul></div></section><section class=\"pp-problem\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>The problem</span>\n<h2>Where HR and recruitment time disappears.</h2></div>\n<div class=\"pp-problem-grid\"><div class=\"pp-pain\"><div class=\"pp-pain-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z\"></path></svg></div><h3>Screening is skimmed, not read</h3><p>When a role gets several hundred CVs, the first fifty get attention and the rest get a glance. Good candidates with unusual titles are missed, and keyword filters reject people over formatting.</p></div><div class=\"pp-pain\"><div class=\"pp-pain-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM12 6v6l4 2\"></path></svg></div><h3>Scheduling eats the recruiter’s day</h3><p>Finding a slot that suits the candidate, two panellists and a meeting room takes several messages per interview. Reschedules double it. Candidates go quiet while waiting.</p></div><div class=\"pp-pain\"><div class=\"pp-pain-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75\"></path></svg></div><h3>The same questions, every day</h3><p>How many casual leaves do I have left, when is the reimbursement cut-off, what is the notice period. HR answers each one by hand, and answers vary depending on who replies.</p></div></div></div></section><section class=\"pp-features\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>What we build</span>\n<h2>HR and recruitment agents we build.</h2></div>\n<div class=\"grid two\"><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M10 18a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM16 16l6 6\"></path></svg></span><h3>Resume screening with reasons</h3><p>The agent reads every CV against the must-have and nice-to-have criteria you define for the role, and produces a shortlist with a written reason for each match or gap. Recruiters review the reasons, not just a score, and can override any decision.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z\"></path></svg></span><h3>Pre-screening by WhatsApp or voice</h3><p>For volume roles, the agent asks the first-round questions (location, notice period, expected salary, shift availability, language) over WhatsApp or a phone call in Hindi, Tamil, Telugu or English, and records structured answers in your tracker.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM12 6v6l4 2\"></path></svg></span><h3>Interview scheduling and reminders</h3><p>The agent checks panel calendars in Google Workspace or Microsoft 365, offers candidates real slots, books the meeting, sends reminders and handles reschedules. Recruiters see the day’s interviews without sending a single message.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75\"></path></svg></span><h3>Candidate updates that actually go out</h3><p>Every candidate gets a status update at each stage, including a polite close when they are not selected. Fewer candidates chasing recruiters, and a better impression of your company with the people you did not hire.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 6c0-4 16-4 16 0s-16 4-16 0zM4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0\"></path></svg></span><h3>Employee policy helpdesk</h3><p>An assistant on Teams, Slack, WhatsApp or your intranet that answers from your HR handbook, policies and the employee’s own HRMS data, such as leave balance, with a link to the source. Sensitive topics such as grievances go straight to a named person. Built on our <a href=\"/solutions/enterprise-knowledge/\">enterprise knowledge</a> approach.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z\"></path></svg></span><h3>Onboarding paperwork</h3><p>The agent collects documents, checks that each one is present and readable, chases missing items, and creates the employee record and IT requests. HR reviews and approves before anything is final.</p></article></div></div></section><section class=\"pp-steps\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>How it works</span>\n<h2>How we roll out an HR agent responsibly.</h2></div>\n<div class=\"pipeline\"><div><span>01</span><h3>Agree what the agent may decide</h3><p>We write down which steps the agent performs and which stay human. As a rule, the agent recommends and organises; people decide who is hired, rejected or disciplined.</p></div><div><span>02</span><h3>Connect your ATS, HRMS and calendars</h3><p>We integrate your applicant tracking system or spreadsheet, HRMS, email, calendars and WhatsApp, with access limited to the fields each agent needs.</p></div><div><span>03</span><h3>Test on past hiring data</h3><p>We run the screening agent on past roles where you know the outcome, review its reasoning with your recruiters and check it for unfair patterns before it touches live candidates.</p></div><div><span>04</span><h3>Launch on one role family</h3><p>We start with one type of role or one HR helpdesk topic, review the results with your team every week, and widen the scope once the agent is trusted.</p></div></div></div></section><section class=\"pp-pricing\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Pricing</span>\n<h2>What an HR AI agent costs.</h2></div><div class=\"pp-pricing-grid\"><div class=\"pricing-tier\"><h3>Policy helpdesk</h3><div class=\"tier-meta\"><strong>₹6–10 Lakhs</strong><span>4–6 weeks</span></div><p>Employees get instant answers from your own HR documents.</p><ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Handbook and policy retrieval with sources</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Teams, Slack, WhatsApp or intranet</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Escalation to HR for sensitive topics</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>English plus one Indian language</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Usage and unanswered-question reports</span></li></ul></div><div class=\"pricing-tier\"><h3>Recruitment agent</h3><div class=\"tier-meta\"><strong>₹10–25 Lakhs</strong><span>6–10 weeks</span></div><p>Screening, scheduling and candidate updates for your hiring team.</p><ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Resume screening with written reasons</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Interview scheduling on Google or Microsoft calendars</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Candidate WhatsApp updates</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>ATS or spreadsheet integration</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Recruiter override and audit trail</span></li></ul></div><div class=\"pricing-tier\"><h3>Volume hiring suite</h3><div class=\"tier-meta\"><strong>₹25–40 Lakhs</strong><span>10–14 weeks</span></div><p>For high-volume roles in several languages.</p><ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Voice and WhatsApp pre-screening</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Multiple Indian languages</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Onboarding document collection</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>HRMS integration</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Dashboards by role, source and stage</span></li></ul></div></div><p style=\"margin-top:20px;color:var(--muted);font-size:.92rem\">Model usage, WhatsApp conversation charges and telephony minutes are billed at cost. Agents can run on your own servers if candidate and employee data must stay in-house.</p></div></section><section class=\"pp-compare\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Comparison</span>\n<h2>Custom HR agents vs generic AI recruiting tools.</h2></div>\n<div style=\"overflow-x:auto\"><table class=\"compare-table\"><thead><tr><th>Feature</th><th>Velozity</th><th>Typical alternatives</th></tr></thead><tbody><tr><td>Screening criteria</td><td><strong>Your role criteria, with written reasons per candidate</strong></td><td>Opaque match score</td></tr><tr><td>Final hiring decisions</td><td><strong>Always made by your recruiters</strong></td><td>Auto-reject options common</td></tr><tr><td>Candidate channels</td><td><strong>WhatsApp, voice and email in Indian languages</strong></td><td>Email and web forms, mostly English</td></tr><tr><td>HRMS and ATS integration</td><td><strong>Your existing tools, including custom systems</strong></td><td>Their own ATS, or limited connectors</td></tr><tr><td>Data location</td><td><strong>Your cloud or on-prem if required</strong></td><td>Vendor cloud, often outside India</td></tr><tr><td>Policy answers</td><td><strong>From your handbook, with sources</strong></td><td>Generic HR content</td></tr></tbody></table></div></div></section><section class=\"pp-results\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Proof</span>\n<h2>Built on the same foundations as our other agents.</h2></div>\n<div class=\"article-callout\"><h3>Conversations, scheduling and records we already handle in production.</h3><p>Our <a href=\"/products/ai-receptionist/\">AI Receptionist</a> already holds natural phone conversations in Hindi and English and books appointments against live Google Calendar or Outlook availability. Our <a href=\"/services/business-ai-automation/\">business AI automation</a> runs WhatsApp conversations with qualification questions, CRM sync and human handover. HR agents reuse those voice, WhatsApp and calendar components, with HR-specific rules and review steps on top.</p>\n<a class=\"text-link\" href=\"/services/ai-agents/\">See how we build agents <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></section><section class=\"pp-faq\"><div class=\"wrap\"><div class=\"faq-grid\"><div><span class=\"eyebrow\"><i></i>FAQ</span>\n<h2>AI agents for HR and recruitment — FAQs.</h2></div>\n<div class=\"faq-list\"><details><summary>What can AI agents for HR and recruitment do?<span>+</span></summary><p>They screen resumes against your criteria, run first-round questions on WhatsApp or voice, schedule interviews, send candidate updates, answer employee policy questions and collect onboarding documents. They organise and recommend; your people make the decisions.</p></details><details><summary>Will an AI agent reject candidates automatically?<span>+</span></summary><p>Not unless you choose that, and we advise against it. Our default is that the agent produces a shortlist with reasons and recruiters decide. Every recommendation is logged, so you can explain how a candidate was assessed.</p></details><details><summary>How do you reduce bias in AI resume screening?<span>+</span></summary><p>We screen only on job-relevant criteria you define, exclude fields such as name, photo, age and gender from the scoring step, test the agent on past roles and review its outcomes for patterns before go-live. Recruiter review stays in the loop.</p></details><details><summary>Can it integrate with Keka, Darwinbox, greytHR or Zoho People?<span>+</span></summary><p>We integrate through each system’s available APIs or exports. Coverage varies by vendor and plan, so we confirm what is possible for your account during scoping.</p></details><details><summary>Is candidate and employee data safe?<span>+</span></summary><p>Access is limited to what each agent needs, data is encrypted, and personal data is handled in line with India’s DPDP Act requirements you set with your legal team. For stricter needs the agent can run fully on your own servers.</p></details><details><summary>How is an HR agent different from an HR chatbot?<span>+</span></summary><p>A chatbot answers questions. An HR agent also acts: it books interviews, updates your tracker, chases documents and creates records. Our guide on <a href=\"/blog/ai-agents-vs-chatbots/\">AI agents vs chatbots</a> explains the difference in more detail.</p></details></div></div></div></section><section class=\"pp-guides\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Related</span>\n<h2>Explore more.</h2></div><div class=\"grid two\"><a class=\"card\" href=\"/services/ai-agents/\"><h3>AI agent development</h3><p>Our full approach to building agents, guardrails and evaluations.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: AI agent development</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card\" href=\"/blog/ai-agent-development-cost/\"><h3>AI agent development cost</h3><p>What agents cost to build and run in India.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: AI agent development cost</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card\" href=\"/blog/ai-agents-vs-chatbots/\"><h3>AI agents vs chatbots</h3><p>When a Q&amp;A bot is enough and when you need an agent.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: AI agents vs chatbots</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card\" href=\"/services/ai-agents/voice/\"><h3>AI voice agents</h3><p>Phone screening in Indian languages for volume hiring.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: AI voice agents</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a></div></div></section><section class=\"cta-section dark\"><div class=\"wrap cta-grid\"><div><span class=\"eyebrow\"><i></i>A conversation is a good place to start</span>\n<h2>Bring one hiring process. <br><span>We will show where an agent fits.</span></h2>\n<p>Tell us your roles, volumes and the tools you use today. We will propose a first agent, the guardrails around it and a cost range.<br>Call us: <a href=\"tel:+918072064524\" style=\"color:#fff\">+91 80720 64524</a></p>\n<div class=\"actions\"><a class=\"btn light\" href=\"/contact/\">Talk to our team <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a>\n<a class=\"btn ghost\" href=\"/inquiry/?interest=AI%20Agents%20for%20HR\">Send a project brief <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div>\n</div></section>"
+}

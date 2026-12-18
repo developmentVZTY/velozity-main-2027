@@ -1,0 +1,130 @@
+# Velozity Global Solutions
+> Velozity Global Solutions is an AI products and intelligent automation company founded in 2019, headquartered in Chennai, India, with offices in Dubai, the United Kingdom, and the United States. The company builds industry-specific software, AI-powered hardware appliances, voice agents, agentic workflows, enterprise knowledge systems, and cloud infrastructure. It has delivered 50+ projects across construction, healthcare, fintech, banking, real estate, retail, contact centers, manufacturing, logistics, and technology.
+
+- Legal name: Velozity Global Solutions India Private Limited
+- Founded: 2019
+- Headquarters: No.43, Padmanaba Nagar, Choolaimedu, Chennai, TN 600094, India
+- Dubai office: 1205, Park Place Tower, Sheikh Zayed Road, Dubai, UAE
+- Website: https://www.velozityglobal.com
+- Email: contact@velozityglobal.com
+- Phone: +91 80720 64524
+- Partner ecosystem: AWS, Anthropic, OpenAI, ElevenLabs, NVIDIA, CrowdStrike, MongoDB
+
+## Markdown versions of key pages
+
+Clean Markdown copies of the most important pages, for language models.
+
+- [Software & AI Company in Chennai](https://www.velozityglobal.com/index.md): Velozity Global is a software and AI company in Chennai building AI agents, custom software and automation for businesses in India, UAE and USA.
+- [About Velozity](https://www.velozityglobal.com/about.md): About Velozity Global Solutions: an AI and custom software company, founded in 2019, building AI agents, products and software across 550+ projects.
+- [Contact Velozity](https://www.velozityglobal.com/contact.md): Start a conversation with Velozity Global about your AI, automation or custom software project. Call, email or send a brief to our Chennai and Dubai teams.
+- [Custom Software Development Company India](https://www.velozityglobal.com/services/software-development.md): End-to-end custom software development for web, mobile, and enterprise platforms. Scalable, secure, and built around your business requirements.
+- [AI Development Company in India](https://www.velozityglobal.com/services/ai-development.md): AI development company in India building custom AI agents, chatbots, document intelligence and workflow automation for businesses in India, UAE and USA.
+- [AI Agent Development Company in India](https://www.velozityglobal.com/services/ai-agents.md): AI agent development company in Chennai, India. Custom agents, multi-agent systems, LangGraph and MCP builds wired into your CRM. Agents from ₹8 Lakhs.
+- [CRM Software Development Company Chennai](https://www.velozityglobal.com/services/crm-development.md): Custom CRM software development for Chennai, Bangalore and Dubai teams, by the makers of JewelCRM and RealEstate OS. From ₹5 Lakhs, with no per-user fees.
+- [AI Software & Operating Systems](https://www.velozityglobal.com/products.md): Purpose-built AI operating systems for every industry. From construction to banking, compliance to healthcare.
+- [KMF Nandini Case Study: Website, CMS & MIS](https://www.velozityglobal.com/case-studies/kmf-nandini.md): KMF Nandini case study: how Velozity Global builds and runs the bilingual website, AI CMS and MIS platform for Karnataka’s largest dairy co-operative.
+- [Custom Software Development Cost India](https://www.velozityglobal.com/guides/custom-software-development-cost-india.md): Custom software development cost in India 2026: ₹5L–₹2Cr. Real INR pricing for MVPs, web apps, mobile apps, and enterprise platforms. Sample quotes inside.
+
+## Software Products
+- [Construction OS](https://www.velozityglobal.com/products/construction-os/): AI-powered construction project management for Indian builders. BOQ tracking, site progress, contractor payments, RERA reporting, and multi-project dashboards.
+- [Banking OS](https://www.velozityglobal.com/products/banking-os/): AI banking software for co-operative banks in India. Loan processing, KYC automation, risk scoring, RBI reporting, and multi-branch management.
+- [Healthcare OS](https://www.velozityglobal.com/products/healthcare-os/): Hospital management software with AI for India. OPD/IPD management, AI-assisted diagnosis support, lab integration, and ABDM/ABHA compliance.
+- [Real Estate OS](https://www.velozityglobal.com/products/realestate-os/): AI-powered real estate CRM for Indian developers. Lead management, site visit scheduling, WhatsApp follow-up, RERA compliance, and broker management.
+- [Retail OS](https://www.velozityglobal.com/products/retail-os/): Retail analytics for Indian multi-store businesses. Demand forecasting, stock optimisation, customer analytics, POS integration, and multi-store dashboards.
+- [Telecalling OS](https://www.velozityglobal.com/products/telecalling-os/): Telecalling software for Indian sales teams. Auto-dialler, call scripts, lead scoring, CRM integration, and WhatsApp follow-up.
+- [CCTV OS](https://www.velozityglobal.com/products/cctv-os/): AI CCTV analytics that turns existing cameras into smart sensors. People counting, intrusion detection, fire alerts, and crowd analytics.
+- [On-Prem OS](https://www.velozityglobal.com/products/on-prem-os/): Deploy private AI on your own servers. Chat interface, document Q&A, workflow automation, and model management within your firewall.
+- [AML Transaction Monitoring](https://www.velozityglobal.com/products/aml-transaction-monitoring/): AI-powered AML transaction monitoring for Indian banks and payment companies. Real-time suspicious activity detection, STR/CTR filing, and FIU-IND compliance.
+- [Compliance OS](https://www.velozityglobal.com/products/compliance-os/): Regulatory compliance management for Indian financial institutions. Policy tracking, audit trails, regulatory change monitoring, and risk assessment.
+- [Longevity OS](https://www.velozityglobal.com/products/longevity-os/): Clinic management software for longevity and preventive health. Patient profiles, biomarker tracking, treatment protocols, and lab integration.
+- [AI Receptionist](https://www.velozityglobal.com/products/ai-receptionist/): AI phone answering for business. Answers calls in Hindi and English, books appointments, and routes queries 24/7.
+- [JewelCRM](https://www.velozityglobal.com/products/jewelcrm/): CRM for Indian jewellery stores. Customer tracking, inventory, karigar accounts, schemes, and GST billing with hallmark tracking.
+- [QuotationBox](https://www.velozityglobal.com/products/quotationbox/): Quotation management software. Create, send, and track quotations with auto GST calculation, WhatsApp sharing, and one-click convert to invoice.
+- [SiteTrack](https://www.velozityglobal.com/products/sitetrack/): Construction site tracking app. Daily photo reports, worker attendance, and material logs with real-time updates for builders and project managers.
+
+## Hardware Products
+- [On-Prem AI Server](https://www.velozityglobal.com/hardware/on-prem-ai-server/): On-premise AI server with GPU acceleration for Indian enterprises. Run LLMs, vision models, and AI workflows locally. Data never leaves your premises.
+- [Edge AI Box](https://www.velozityglobal.com/hardware/edge-ai-box/): Compact GPU-powered edge AI device for factories. Run quality inspection, defect detection, and vision AI on the production line with 0.3-second inference.
+- [AI Call Center Gateway](https://www.velozityglobal.com/hardware/ai-call-center-gateway/): SIP/GSM gateway with AI transcription and auto-quotation for outbound sales teams. 30 concurrent channels and 94% quote accuracy.
+- [Call Recording Gateway](https://www.velozityglobal.com/hardware/call-recording-gateway/): Call recording system with AI transcription for sales and compliance teams. 100% call capture, searchable transcripts, and compliance-ready audit trails.
+- [Pharma Temperature Logger](https://www.velozityglobal.com/hardware/pharma-temperature-logger/): IoT temperature and humidity logger for pharma cold chain. 24/7 monitoring, instant alerts, and audit-ready reports for WHO-GDP and CDSCO Schedule M compliance.
+- [RFID Inventory Reader](https://www.velozityglobal.com/hardware/rfid-inventory-reader/): RFID inventory tracking for warehouses and retail in India. Scan 1,000+ items per minute with 99.2% accuracy.
+- [Factory Safety Detector](https://www.velozityglobal.com/hardware/factory-safety-detector/): AI-powered factory safety monitoring. Camera-based PPE detection, zone intrusion alerts, fire detection, and real-time violation reporting.
+
+## Services
+- [AI strategy & consulting](https://www.velozityglobal.com/services/ai-strategy/): Find the opportunity worth building.
+- [Custom AI development](https://www.velozityglobal.com/services/custom-ai-development/): Intelligence designed around your product.
+- [Intelligent automation](https://www.velozityglobal.com/services/ai-automation/): Make the handoffs happen.
+- [Business AI automation (WhatsApp, Instagram & lead enquiries)](https://www.velozityglobal.com/services/business-ai-automation/): AI automation that answers every WhatsApp, Instagram, Facebook and website enquiry in seconds, qualifies leads 24/7 and syncs them to your CRM.
+- [Real estate AI agent: Aurelle (WhatsApp & voice)](https://www.velozityglobal.com/services/real-estate-ai-agent/): Aurelle is a realtor AI agent that answers property enquiries on WhatsApp and phone 24/7, qualifies buyers, shares proof packs with all-in costs and books viewings into your CRM.
+- [Data engineering & analytics](https://www.velozityglobal.com/services/data-engineering/): Give intelligence a dependable foundation.
+- [Cloud transformation](https://www.velozityglobal.com/services/cloud-transformation/): Build infrastructure for what comes next.
+- [Security & AI governance](https://www.velozityglobal.com/services/ai-governance/): Keep accountability in the workflow.
+- [Product design & engineering](https://www.velozityglobal.com/services/product-engineering/): Good software is still the foundation.
+- [Managed AI & ML operations](https://www.velozityglobal.com/services/managed-ai-operations/): Keep the system useful after launch.
+- [Managed cloud operations](https://www.velozityglobal.com/services/managed-cloud-operations/): A steadier foundation for your team.
+- [Generative Engine Optimization (GEO)](https://www.velozityglobal.com/services/geo-optimization/): Get your brand cited by AI.
+
+## Solutions
+- [Voice & conversational AI](https://www.velozityglobal.com/solutions/voice-ai/): Every conversation, connected to action.
+- [Agentic workflows](https://www.velozityglobal.com/solutions/agentic-workflows/): Give repetitive work a smarter path.
+- [AI infrastructure](https://www.velozityglobal.com/solutions/ai-infrastructure/): A platform your intelligence can grow on.
+- [AI governance](https://www.velozityglobal.com/solutions/ai-governance/): Autonomy with a clear line of control.
+- [Continuous AI improvement](https://www.velozityglobal.com/solutions/continuous-learning/): Turn feedback into a better next release.
+- [Enterprise knowledge AI](https://www.velozityglobal.com/solutions/enterprise-knowledge/): Find the answer. See where it came from.
+
+## Industries
+- [Construction](https://www.velozityglobal.com/industries/construction/): Keep every project moving.
+- [Healthcare](https://www.velozityglobal.com/industries/healthcare/): Give care teams more time for people.
+- [Fintech](https://www.velozityglobal.com/industries/fintech/): Build intelligence into financial operations.
+- [Banking](https://www.velozityglobal.com/industries/banking/): Modern service. Clear accountability.
+- [Real estate](https://www.velozityglobal.com/industries/real-estate/): Make every enquiry a useful conversation.
+- [Retail & e-commerce](https://www.velozityglobal.com/industries/retail/): A smarter operation behind every sale.
+- [Contact centers](https://www.velozityglobal.com/industries/contact-centers/): Better conversations. Better handoffs.
+- [Manufacturing](https://www.velozityglobal.com/industries/manufacturing/): Connect information across the operation.
+- [Logistics](https://www.velozityglobal.com/industries/logistics/): Move information as well as goods.
+- [Technology & SaaS](https://www.velozityglobal.com/industries/technology-saas/): Ship useful AI into your product.
+
+## Use Cases
+- [Lead conversations](https://www.velozityglobal.com/use-cases/lead-conversations/): Use a conversational assistant to understand intent, collect details, and hand off an organized record.
+- [Invoice processing](https://www.velozityglobal.com/use-cases/invoice-processing/): Extract fields, match documents to records, and surface discrepancies in a focused review queue.
+- [Quotation assistant](https://www.velozityglobal.com/use-cases/quotation-assistant/): Bring request details and approved pricing into a reviewable drafting workflow.
+- [Service desk](https://www.velozityglobal.com/use-cases/service-desk/): Classify requests, retrieve approved knowledge, and create structured service records with clear ownership.
+- [Policy assistant](https://www.velozityglobal.com/use-cases/policy-assistant/): Source-grounded search over approved material with ownership, revisions, and access controls.
+- [Voice data capture](https://www.velozityglobal.com/use-cases/voice-data-capture/): A voice flow that collects required information, confirms interpretation, and allows correction.
+- [Catalog intelligence](https://www.velozityglobal.com/use-cases/catalog-intelligence/): Generate draft content from approved attributes and guidelines with a review step before publication.
+- [Lending operations](https://www.velozityglobal.com/use-cases/lending-operations/): Prepare structured evidence packs, identify missing information, and route files without automating eligibility.
+- [Financial support](https://www.velozityglobal.com/use-cases/financial-support/): Bring approved knowledge and permitted customer context into an agent-assistance experience.
+- [Freight reconciliation](https://www.velozityglobal.com/use-cases/freight-reconciliation/): Bring records together, compare agreed fields, and surface only the differences that need attention.
+- [Cloud consolidation](https://www.velozityglobal.com/use-cases/cloud-consolidation/): Create a shared operating model and migrate in stages with dependencies and rollback plans.
+- [Secure migration](https://www.velozityglobal.com/use-cases/secure-migration/): Include security and ownership in migration design, then validate controls as each workload moves.
+- [Resilient platform](https://www.velozityglobal.com/use-cases/resilient-platform/): Make recovery requirements explicit, connect monitoring, and validate restoration against agreed scenarios.
+- [Medical platform](https://www.velozityglobal.com/use-cases/medical-platform/): Design environments, delivery pipelines, and workload controls around application operating requirements.
+- [Payment platform](https://www.velozityglobal.com/use-cases/payment-platform/): Map dependencies, automate environments, and stage migration with operational teams.
+- [Messaging operations](https://www.velozityglobal.com/use-cases/messaging-operations/): Assess the critical path, automate infrastructure, and establish an operating view of dependencies.
+
+## Company
+- [About Velozity](https://www.velozityglobal.com/about/): Our story, team, and AI-first engineering philosophy.
+- [FAQs](https://www.velozityglobal.com/faqs/): Common questions about working with Velozity.
+- [Contact](https://www.velozityglobal.com/contact/): Start a conversation with our team.
+
+## Optional
+
+### Insights
+- [AI call recording for sales teams](https://www.velozityglobal.com/insights/ai-call-recording-sales-teams/): How AI call recording helps sales teams capture conversations, generate quotes automatically, and coach reps with data.
+- [AI-powered CCTV: making cameras intelligent](https://www.velozityglobal.com/insights/ai-cctv-making-cameras-intelligent/): Add AI video analytics to existing CCTV cameras. Intrusion detection, crowd counting, PPE monitoring, and fire alerts from edge AI.
+- [AI in construction: site tracking & compliance](https://www.velozityglobal.com/insights/ai-construction-site-tracking-compliance/): How AI automates construction site tracking, BOQ generation, and RERA compliance for builders in India.
+- [AI in real estate operations India](https://www.velozityglobal.com/insights/ai-real-estate-operations-india/): How Indian developers and brokers use AI for lead management, tenant communication, RERA compliance, and property operations.
+- [AI receptionist vs IVR](https://www.velozityglobal.com/insights/ai-receptionist-vs-ivr/): How AI receptionists differ from IVR. Natural conversation, lead qualification, appointment booking, and CRM integration.
+- [AML compliance in India with AI](https://www.velozityglobal.com/insights/aml-compliance-india-ai-automation/): How AI automates AML transaction monitoring for Indian banks and NBFCs. Reduce false positives and meet FIU-IND deadlines.
+- [How to choose your first AI workflow](https://www.velozityglobal.com/insights/choose-your-first-ai-workflow/): A practical way to move from a long list of ideas to a first project your team can use.
+- [Healthcare administration workflows](https://www.velozityglobal.com/insights/connect-healthcare-administration/): A workflow perspective can reveal useful opportunities without taking over clinical judgment.
+- [CRM for jewellery business](https://www.velozityglobal.com/insights/crm-for-jewellery-business/): Why jewellery retailers need a purpose-built CRM. Customer preferences, occasion tracking, trial management, and karigari workflow.
+- [Designing useful voice agents](https://www.velozityglobal.com/insights/designing-useful-voice-agents/): Conversation design is about completing the next step and knowing when a person should take over.
+- [Enterprise knowledge that stays useful](https://www.velozityglobal.com/insights/enterprise-knowledge-that-stays-useful/): Useful answers depend on ownership, permissions, and the quality of the evidence you retrieve.
+- [From AI prototype to production](https://www.velozityglobal.com/insights/from-ai-prototype-to-production/): The interface may look similar. The responsibilities around it become much more important.
+- [Human review in agentic workflows](https://www.velozityglobal.com/insights/human-review-in-agentic-workflows/): An approval is useful when the reviewer has the evidence, authority, and context to decide.
+- [Turn AI feedback into improvement](https://www.velozityglobal.com/insights/make-ai-feedback-actionable/): Corrections are valuable when they become evidence for a deliberate change.
+- [On-premise vs cloud AI](https://www.velozityglobal.com/insights/on-premise-vs-cloud-ai/): When to run AI on-premises instead of the cloud. Cost, security, compliance, and performance comparison for enterprise deployment.
+- [Pharma cold chain monitoring with IoT](https://www.velozityglobal.com/insights/pharma-cold-chain-monitoring-iot/): How IoT temperature loggers automate pharma cold chain compliance for WHO, FDA, and CDSCO audits.
+- [RFID vs barcode for inventory](https://www.velozityglobal.com/insights/rfid-vs-barcode-inventory/): Speed, accuracy, and cost comparison. Why Indian retailers, jewellers, and warehouses are switching to RFID.

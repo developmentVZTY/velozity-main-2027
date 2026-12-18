@@ -1,0 +1,95 @@
+{
+ "route": "/services/managed-cloud-operations/",
+ "template": "page",
+ "meta": {
+  "title": "Managed Cloud Services in India | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/services/managed-cloud-operations/",
+  "tags": {
+   "viewport": "width=device-width,initial-scale=1",
+   "description": "Managed cloud services that keep your cloud platforms observable, secure and maintainable, ready to support the applications that run your business.",
+   "robots": "index, follow",
+   "theme-color": "#faf9f5",
+   "og:title": "Managed cloud operations | Velozity Global",
+   "og:description": "Managed cloud services that keep your cloud platforms observable, secure and maintainable, ready to support the applications that run your business.",
+   "og:type": "website",
+   "og:url": "https://www.velozityglobal.com/services/managed-cloud-operations/",
+   "og:site_name": "Velozity Global Solutions",
+   "og:image": "https://www.velozityglobal.com/assets/brand/og-default.png",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Managed cloud operations | Velozity Global",
+   "twitter:description": "Managed cloud services that keep your cloud platforms observable, secure and maintainable, ready to support the applications that run your business.",
+   "twitter:image": "https://www.velozityglobal.com/assets/brand/og-default.png"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "WebPage",
+   "name": "Managed cloud operations",
+   "description": "Managed cloud services that keep your cloud platforms observable, secure and maintainable, ready to support the applications that run your business.",
+   "url": "https://www.velozityglobal.com/services/managed-cloud-operations/",
+   "dateModified": "2026-09-22",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Velozity Global Solutions"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "name": "Managed cloud operations",
+   "description": "Managed cloud services that keep your cloud platforms observable, secure and maintainable, ready to support the applications that run your business.",
+   "provider": {
+    "@type": "Organization",
+    "name": "Velozity Global Solutions"
+   },
+   "url": "https://www.velozityglobal.com/services/managed-cloud-operations/"
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Services",
+     "item": "https://www.velozityglobal.com/services/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Managed cloud operations"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Can you take over an existing environment?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. We begin with a documented transition, access review, and an assessment of the current operating state."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happens after deployment?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We agree the operating model with you: managed support, internal handover, or a combination with clear responsibilities."
+     }
+    }
+   ]
+  }
+ ],
+ "html": "<section class=\"page-hero\"><div class=\"wrap\"><div class=\"breadcrumbs\"><a href=\"/\">Home</a><span>/</span><a href=\"/services/\">Services</a><span>/</span><span aria-current=\"page\">Managed cloud operations</span></div><span class=\"eyebrow\"><i></i>Managed cloud operations</span><h1>Managed cloud services. <br><span>A steadier foundation for your team.</span></h1><p>Keep cloud platforms observable, maintainable, and ready to support the applications that run your business.</p><div class=\"actions\"><a class=\"btn\" href=\"/contact/\">Talk to our team<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn secondary\" href=\"/use-cases/\">Explore use cases<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></section><p class=\"answer-summary wrap\">Keep cloud platforms observable, maintainable, and ready to support the applications that run your business.</p><p class=\"last-updated wrap\">Last updated: 2026-09-22</p><section class=\"section wrap detail-intro\"><div><span class=\"eyebrow\"><i></i>The opportunity</span><h2>Build around the work. <br><span>Not just the technology.</span></h2><p>As environments grow, small gaps in maintenance, ownership, and monitoring become expensive distractions. Clear operating routines help product teams focus.</p><ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>A cloud operating model</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Monitoring and alert rules</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Maintenance and recovery routines</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Resource and cost reviews</span></li></ul></div><div class=\"visual-stage\"><div class=\"infra-preview\"><div class=\"preview-title\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 3h18v7H3zM3 14h18v7H3zM7 6h1M7 17h1\"></path></svg><b>AI operations</b><span class=\"badge\">Illustrative</span></div><div class=\"infra-grid\"><div><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 18a5 5 0 0 1-1-10 7 7 0 0 1 13-1 5.5 5.5 0 0 1 0 11H6z\"></path></svg><b>Environment</b><span>Your cloud</span></div><div><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l8 3v6c0 5-8 10-8 10S4 17 4 12V6l8-3zM8 12l3 3 5-6\"></path></svg><b>Access</b><span>Policy defined</span></div><div><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2 12h5l3-8 4 16 3-8h5\"></path></svg><b>Observability</b><span>Connected</span></div><div><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 6l-6 6 6 6M16 6l6 6-6 6M14 3l-4 18\"></path></svg><b>Deployment</b><span>Versioned</span></div></div><div class=\"infra-line\"><span>Build</span><i></i><span>Evaluate</span><i></i><span>Deploy</span></div></div></div></section><section class=\"section dark\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Designed for the complete workflow</span><h2>The capability is in the details.</h2></div><div class=\"grid two\"><article class=\"feature-card\"><span class=\"step-label\">01</span><h3>Platform monitoring</h3><p>Bring infrastructure events, service health, and useful alerts into an actionable operating view.</p></article><article class=\"feature-card\"><span class=\"step-label\">02</span><h3>Maintenance and recovery</h3><p>Plan updates, backups, restoration checks, and recovery procedures.</p></article><article class=\"feature-card\"><span class=\"step-label\">03</span><h3>Resource visibility</h3><p>Understand utilization and cloud spend, then identify practical opportunities to improve efficiency.</p></article><article class=\"feature-card\"><span class=\"step-label\">04</span><h3>Deployment support</h3><p>Maintain the delivery workflows and environment controls your engineering teams rely on.</p></article></div></div></section><section class=\"section wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>How it comes together</span><h2>From a clear scope to a working system.</h2></div><div class=\"pipeline\"><div><span>01</span><h3>Baseline the environment</h3></div><div><span>02</span><h3>Agree ownership and operating routines</h3></div><div><span>03</span><h3>Maintain, review, and optimize</h3></div></div><p class=\"fit-note\"><b>A good fit for</b> Growing platforms that need dependable cloud operations alongside their internal engineering team.</p></section><section class=\"section wrap\"><div class=\"faq-grid\"><div><span class=\"eyebrow\"><i></i>Before we begin</span><h2>Useful details. <br><span>Clear expectations.</span></h2></div><div class=\"faq-list\"><details><summary>Can you take over an existing environment?<span>+</span></summary><p>Yes. We begin with a documented transition, access review, and an assessment of the current operating state.</p></details><details><summary>What happens after deployment?<span>+</span></summary><p>We agree the operating model with you: managed support, internal handover, or a combination with clear responsibilities.</p></details></div></div></section><section class=\"cta-section dark\"><div class=\"wrap cta-grid\"><div><span class=\"eyebrow\"><i></i>A conversation is a good place to start</span><h2>Let’s build a useful <br><span>next step together.</span></h2><p>Tell us what could work better.<br>We'll help you find the intelligent way forward.</p><div class=\"actions\"><a class=\"btn light\" href=\"/contact/\">Talk to our team<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn ghost\" href=\"/inquiry/\">Send a project brief<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></div></section>"
+}

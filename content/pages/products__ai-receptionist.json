@@ -1,0 +1,171 @@
+{
+ "route": "/products/ai-receptionist/",
+ "template": "page",
+ "meta": {
+  "title": "AI Receptionist for Business Phone Calls | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/products/ai-receptionist/",
+  "tags": {
+   "viewport": "width=device-width,initial-scale=1",
+   "description": "Never miss a business call again. AI receptionist answers calls in Hindi and English, books appointments and routes queries 24/7. Try free for 14 days.",
+   "theme-color": "#faf9f5",
+   "og:title": "AI Receptionist for Business Phone Calls | Velozity Global",
+   "og:description": "Never miss a business call again. AI receptionist answers calls in Hindi and English, books appointments and routes queries 24/7. Try free for 14 days.",
+   "og:type": "website",
+   "og:url": "https://www.velozityglobal.com/products/ai-receptionist/",
+   "robots": "index, follow",
+   "og:site_name": "Velozity Global Solutions",
+   "og:image": "https://www.velozityglobal.com/assets/og/ai-receptionist.jpg",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "AI Receptionist for Business Phone Calls | Velozity Global",
+   "twitter:description": "Never miss a business call again. AI receptionist answers calls in Hindi and English, books appointments and routes queries 24/7. Try free for 14 days.",
+   "twitter:image": "https://www.velozityglobal.com/assets/og/ai-receptionist.jpg"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is an AI receptionist and how does it work?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "An AI receptionist is a voice AI system that answers phone calls on behalf of your business. It understands natural speech, has real conversations with callers, books appointments, answers FAQs and routes urgent calls — all without human intervention."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can the AI receptionist speak Hindi and other Indian languages?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The AI handles calls in Hindi, English and mixed Hindi-English (Hinglish). It detects the caller's language preference and responds accordingly."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How does it handle appointment booking?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The AI checks your real-time calendar availability (Google Calendar or Outlook), offers available slots to the caller, confirms the booking and sends confirmation via SMS or WhatsApp to both you and the caller."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happens to calls the AI cannot handle?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "If the AI determines a call needs human attention (complex query, angry customer, emergency), it transfers the call to the appropriate team member immediately. If nobody is available, it takes a detailed message."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How much does an AI receptionist cost compared to a human?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "An AI receptionist typically costs 70-80% less than a full-time human receptionist. Plus it works 24/7, handles multiple calls simultaneously, never takes leave, and improves with every conversation."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can it work with my existing phone number?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. You simply set up call forwarding from your existing number to the AI receptionist. Your customers continue calling the same number they always have. No hardware changes needed."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it work after business hours and on holidays?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The AI answers every call, 24 hours a day, 7 days a week, including holidays. This is one of its biggest advantages — your business never misses a call, even at 2 AM."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can the AI answer questions specific to my business?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. During setup, we train the AI on your business details — services, pricing, hours, location, team members, policies. It answers callers' questions as if it were a knowledgeable member of your staff."
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "Organization",
+     "@id": "https://www.velozityglobal.com/#organization",
+     "name": "Velozity Global Solutions",
+     "legalName": "Velozity Global Solutions India Private Limited",
+     "url": "https://www.velozityglobal.com",
+     "logo": "https://www.velozityglobal.com/assets/brand/logo-dark.webp",
+     "foundingDate": "2019",
+     "email": "contact@velozityglobal.com",
+     "telephone": "+91-80720-64524",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "No.43, Padmanaba Nagar, Choolaimedu",
+      "addressLocality": "Chennai",
+      "addressRegion": "Tamil Nadu",
+      "postalCode": "600094",
+      "addressCountry": "IN"
+     },
+     "sameAs": [
+      "https://www.linkedin.com/company/velozityglobal/",
+      "https://clutch.co/profile/velozity-global-solutions-india",
+      "https://www.trustpilot.com/review/velozityglobal.com",
+      "https://www.crunchbase.com/organization/velozity-global-solutions",
+      "https://www.instagram.com/velozityglobalsolutions/"
+     ]
+    },
+    {
+     "@type": [
+      "Product",
+      "SoftwareApplication"
+     ],
+     "@id": "https://www.velozityglobal.com/products/ai-receptionist/#product",
+     "name": "AI Receptionist for Business Phone Calls",
+     "description": "Never miss a business call again. AI receptionist answers calls in Hindi and English, books appointments and routes queries 24/7. Try free for 14 days.",
+     "url": "https://www.velozityglobal.com/products/ai-receptionist/",
+     "image": "https://www.velozityglobal.com/products/ai-receptionist/ai-receptionist-dashboard-hero.webp",
+     "brand": {
+      "@id": "https://www.velozityglobal.com/#organization"
+     },
+     "manufacturer": {
+      "@id": "https://www.velozityglobal.com/#organization"
+     },
+     "category": "Business Software",
+     "applicationCategory": "BusinessApplication",
+     "operatingSystem": "Web"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Products",
+     "item": "https://www.velozityglobal.com/products/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "AI Receptionist for Business Phone Calls"
+    }
+   ]
+  }
+ ],
+ "html": "<section class=\"page-hero\"><div class=\"wrap\"><div class=\"breadcrumbs\"><a href=\"/\">Home</a><span>/</span><a href=\"/products/\">Products</a><span>/</span><span aria-current=\"page\">AI Receptionist</span></div><span class=\"eyebrow\"><i></i>AI Receptionist</span><h1>Never miss a call again. <br><span>Your AI receptionist works 24/7.</span></h1><p>An AI receptionist that answers your phone, understands what callers need, books appointments, qualifies leads and routes urgent calls — in Hindi and English. Costs less than a human receptionist.</p><div class=\"actions\"><a class=\"btn\" href=\"/contact/\">Book a demo<svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn secondary\" href=\"https://wa.me/918072064524?text=Hi%2C%20I%27d%20like%20to%20know%20more%20about%20AI%20Receptionist\" target=\"_blank\" rel=\"noopener\">WhatsApp us<svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></section><div style=\"text-align:center;padding:0 20px 40px;background:var(--ink)\"><img src=\"/products/ai-receptionist/ai-receptionist-dashboard-hero.webp\" alt=\"AI Receptionist dashboard showing AI-powered overview and analytics\" width=\"900\" height=\"560\" style=\"width:100%;max-width:1100px;height:auto;border-radius:12px;box-shadow:0 12px 40px rgba(0,0,0,.25);margin:0 auto;display:block\"></div><section class=\"section wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>The problem</span><h2>Sound familiar?</h2></div><div class=\"grid three\"><article class=\"card\"><h3>\"We miss 40% of incoming calls. Every missed call is a lost customer.\"</h3><p>Your team is busy, phones go unanswered, voicemails pile up. Potential customers call your competitor instead. You only find out about the missed opportunity when it's too late.</p></article><article class=\"card\"><h3>\"Hiring a receptionist costs Rs 20,000/month. And they take leave.\"</h3><p>A full-time receptionist is expensive for a small business. They work 8 hours, take sick days, and can only handle one call at a time. After hours, weekends and holidays? Nobody picks up.</p></article><article class=\"card\"><h3>\"Our IVR makes customers press 1, then 2, then 3. They hang up.\"</h3><p>Traditional IVR systems frustrate callers with endless menus. By the time they reach the right option, they've already decided to go elsewhere. People want to talk, not press buttons.</p></article></div></section><section class=\"section cream-dark\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>How it works</span><h2>Up and running in days, <br><span>not months.</span></h2></div><div class=\"pipeline\"><div><span>Step 1</span><h3>Tell us about your business — services, hours, FAQs, team members. We train the AI on your specifics.</h3></div><div><span>Step 2</span><h3>Connect your phone number — forward your existing number or get a new one. No hardware needed.</h3></div><div><span>Step 3</span><h3>AI answers every call — natural conversation in Hindi and English. Not a phone tree.</h3></div><div><span>Step 4</span><h3>You get instant updates — call summaries, appointment bookings and lead details on WhatsApp.</h3></div></div></div></section><section class=\"section wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Features</span><h2>Everything you need. <br><span>Nothing you don't.</span></h2></div><div class=\"grid two\"><article class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 5a3 3 0 0 1 6 0v7a3 3 0 0 1-6 0V5zM5 10v2a7 7 0 0 0 14 0v-2M12 19v3M8 22h8\"></path></svg></span><h3>Natural voice conversations</h3><p>Not a phone tree. The AI has real conversations, understands context, handles follow-up questions and sounds professional. Callers often don't realise it's AI.</p></article><article class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM16 8l-3 5-5 3 3-5 5-3z\"></path></svg></span><h3>Appointment booking</h3><p>Checks your real-time calendar availability, books appointments, and sends confirmations via SMS or WhatsApp. No double-bookings.</p></article><article class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 3v18h18M7 15l4-5 4 3 6-8\"></path></svg></span><h3>Lead qualification</h3><p>Asks the right questions, captures contact details, identifies needs and scores leads before routing them to your sales team.</p></article><article class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 4h6v6H4zM14 14h6v6h-6zM7 10v7h7M14 7h6M17 4v6\"></path></svg></span><h3>Smart call routing</h3><p>Identifies urgent calls and transfers them to the right person immediately. Non-urgent calls are handled by AI with full transcripts.</p></article><article class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2 12h5l3-8 4 16 3-8h5\"></path></svg></span><h3>Hindi and English support</h3><p>Handles calls in Hindi, English and Hinglish. Switches languages mid-conversation based on caller preference.</p></article><article class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l2.7 6.3L21 12l-6.3 2.7L12 21l-2.7-6.3L3 12l6.3-2.7L12 3z\"></path></svg></span><h3>Business FAQ answering</h3><p>Answers common questions about your business — hours, location, pricing, services — without bothering your team.</p></article><article class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 6l-6 6 6 6M16 6l6 6-6 6M14 3l-4 18\"></path></svg></span><h3>CRM integration</h3><p>Call logs, transcripts and lead details automatically pushed to your CRM. Works with HubSpot, Zoho, Salesforce and custom systems.</p></article><article class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M10 18a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM16 16l6 6\"></path></svg></span><h3>Call summaries on WhatsApp</h3><p>After every call, get a summary on WhatsApp with caller name, purpose, and any actions taken. Stay informed without listening to recordings.</p></article></div></section><section class=\"section cream-dark\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Integrations</span><h2>Works with what you already use.</h2></div><div class=\"grid three\"><article class=\"card\"><h3>Google Calendar, Outlook</h3><p>Real-time calendar sync for appointment booking. Supports multiple team members' calendars.</p></article><article class=\"card\"><h3>WhatsApp Business</h3><p>Call summaries, appointment confirmations and lead notifications delivered to you on WhatsApp.</p></article><article class=\"card\"><h3>Zoho, HubSpot, Salesforce</h3><p>Auto-log calls and leads in your CRM with full transcripts and qualification data.</p></article><article class=\"card\"><h3>Any phone system</h3><p>Works with any phone number via call forwarding. No hardware or PBX changes needed.</p></article><article class=\"card\"><h3>SMS providers</h3><p>Send appointment confirmations and reminders to callers via SMS.</p></article><article class=\"card\"><h3>Custom webhooks</h3><p>Push call data to any system via webhooks for custom workflows and notifications.</p></article></div></div></section><section class=\"section dark\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Pricing</span><h2>Custom pricing for every team.</h2><p>Pricing based on call volume. Every plan includes setup, AI training on your business, and ongoing optimisation. Costs a fraction of a full-time receptionist.</p></div><div class=\"actions\" style=\"justify-content:center\"><a class=\"btn light\" href=\"/contact/\">Get a quote<svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn ghost\" href=\"https://wa.me/918072064524?text=Hi%2C%20I%27d%20like%20pricing%20for%20AI%20Receptionist\" target=\"_blank\" rel=\"noopener\">WhatsApp for pricing<svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></section><section class=\"section wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Deployment &amp; security</span><h2>Built for Indian enterprises.</h2></div><div class=\"grid three\"><article class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 18a5 5 0 0 1-1-10 7 7 0 0 1 13-1 5.5 5.5 0 0 1 0 11H6z\"></path></svg></span><h3>Cloud-based, no hardware</h3><p>No phone system changes needed. Simply forward your existing number to the AI receptionist. Set up in one day.</p></article><article class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l8 3v6c0 5-8 10-8 10S4 17 4 12V6l8-3zM8 12l3 3 5-6\"></path></svg></span><h3>Call data privacy</h3><p>Call recordings and transcripts encrypted. Only you and authorised team members can access them. Data stored in India.</p></article><article class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 3h18v7H3zM3 14h18v7H3zM7 6h1M7 17h1\"></path></svg></span><h3>Always available</h3><p>99.9% uptime. Handles multiple calls simultaneously. No busy signals, no hold music, no missed calls.</p></article></div></section><section class=\"section wrap\"><div class=\"faq-grid\"><div><span class=\"eyebrow\"><i></i>Questions</span><h2>Common questions <br><span>about AI Receptionist.</span></h2></div><div class=\"faq-list\"><details><summary>What is an AI receptionist and how does it work?<span>+</span></summary><p>An AI receptionist is a voice AI system that answers phone calls on behalf of your business. It understands natural speech, has real conversations with callers, books appointments, answers FAQs and routes urgent calls — all without human intervention.</p></details><details><summary>Can the AI receptionist speak Hindi and other Indian languages?<span>+</span></summary><p>Yes. The AI handles calls in Hindi, English and mixed Hindi-English (Hinglish). It detects the caller's language preference and responds accordingly.</p></details><details><summary>How does it handle appointment booking?<span>+</span></summary><p>The AI checks your real-time calendar availability (Google Calendar or Outlook), offers available slots to the caller, confirms the booking and sends confirmation via SMS or WhatsApp to both you and the caller.</p></details><details><summary>What happens to calls the AI cannot handle?<span>+</span></summary><p>If the AI determines a call needs human attention (complex query, angry customer, emergency), it transfers the call to the appropriate team member immediately. If nobody is available, it takes a detailed message.</p></details><details><summary>How much does an AI receptionist cost compared to a human?<span>+</span></summary><p>An AI receptionist typically costs 70-80% less than a full-time human receptionist. Plus it works 24/7, handles multiple calls simultaneously, never takes leave, and improves with every conversation.</p></details><details><summary>Can it work with my existing phone number?<span>+</span></summary><p>Yes. You simply set up call forwarding from your existing number to the AI receptionist. Your customers continue calling the same number they always have. No hardware changes needed.</p></details><details><summary>Does it work after business hours and on holidays?<span>+</span></summary><p>Yes. The AI answers every call, 24 hours a day, 7 days a week, including holidays. This is one of its biggest advantages — your business never misses a call, even at 2 AM.</p></details><details><summary>Can the AI answer questions specific to my business?<span>+</span></summary><p>Yes. During setup, we train the AI on your business details — services, pricing, hours, location, team members, policies. It answers callers' questions as if it were a knowledgeable member of your staff.</p></details></div></div></section><section class=\"section wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Related guide</span><h2>Explore more.</h2></div><div class=\"grid two\"><a class=\"card\" href=\"/ai-receptionist-india/\"><h3>AI Receptionist for Business India</h3><p>Complete AI receptionist guide with pricing, features, and Indian language support.</p><span class=\"card-link\">Read more<span class=\"sr-only\"> about AI Receptionist for Business India</span></span></a></div></section><section class=\"cta-section dark\"><div class=\"wrap cta-grid\"><div><span class=\"eyebrow\"><i></i>A conversation is a good place to start</span><h2>See AI Receptionist in action. <br><span>Book a demo.</span></h2><p>Tell us what could work better.<br>We'll show you exactly how it fits your workflow.</p><div class=\"actions\"><a class=\"btn light\" href=\"/contact/\">Book a demo<svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn ghost\" href=\"/inquiry/\">Send a project brief<svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></div></section>"
+}

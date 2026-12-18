@@ -1,0 +1,327 @@
+[
+ {
+  "label": "Hardware",
+  "intro": "AI appliances you can plug in today.",
+  "all": "/hardware/",
+  "links": [
+   {
+    "href": "/hardware/on-prem-ai-server/",
+    "title": "On-Prem AI Server",
+    "text": "A preconfigured server with AI models and your software installed. Data never leaves the premises."
+   },
+   {
+    "href": "/hardware/edge-ai-box/",
+    "title": "Edge AI Box",
+    "text": "Plugs into cameras or NVRs a site already has and runs AI analytics on-site. Nothing goes to the cloud."
+   },
+   {
+    "href": "/hardware/pharma-temperature-logger/",
+    "title": "Pharma Temperature Logger",
+    "text": "Tracks temperature and humidity 24/7, alerts when readings drift out of range, and generates compliance reports automatically."
+   },
+   {
+    "href": "/hardware/rfid-inventory-reader/",
+    "title": "RFID Inventory Reader",
+    "text": "Scans tagged stock in bulk within minutes and reconciles it against records."
+   },
+   {
+    "href": "/hardware/ai-call-center-gateway/",
+    "title": "AI Call Center GSM Gateway",
+    "text": "A GSM gateway that records every sales call and runs AI summarization, sentiment analysis, emotion detection, sales forecasting, and automated coaching — all from a compact box on your desk."
+   },
+   {
+    "href": "/hardware/factory-safety-detector/",
+    "title": "Factory Safety Detector",
+    "text": "Detects missing helmets, vests or gloves, fire and smoke, and worker falls — and alerts instantly."
+   }
+  ]
+ },
+ {
+  "label": "Software",
+  "intro": "Purpose-built AI operating systems for every industry.",
+  "all": "/products/",
+  "links": [
+   {
+    "href": "/products/construction-os/",
+    "title": "Construction OS",
+    "text": "AI-powered project & compliance automation"
+   },
+   {
+    "href": "/products/retail-os/",
+    "title": "Retail OS",
+    "text": "Inventory, demand & customer intelligence"
+   },
+   {
+    "href": "/products/telecalling-os/",
+    "title": "Telecalling OS",
+    "text": "Smart dialer & conversation analytics"
+   },
+   {
+    "href": "/products/on-prem-os/",
+    "title": "On-Prem OS",
+    "text": "Air-gapped AI for secure environments"
+   },
+   {
+    "href": "/products/cctv-os/",
+    "title": "CCTV OS",
+    "text": "Intelligent video analytics & alerts"
+   },
+   {
+    "href": "/products/healthcare-os/",
+    "title": "Healthcare OS",
+    "text": "Patient workflow & clinical automation"
+   },
+   {
+    "href": "/products/longevity-os/",
+    "title": "Longevity OS",
+    "text": "Preventive health & wellness intelligence"
+   },
+   {
+    "href": "/products/banking-os/",
+    "title": "Banking OS",
+    "text": "Core banking AI & risk automation"
+   },
+   {
+    "href": "/products/realestate-os/",
+    "title": "Real Estate OS",
+    "text": "Lead, lease & property management AI"
+   },
+   {
+    "href": "/products/aml-transaction-monitoring/",
+    "title": "AML Transaction Monitoring",
+    "text": "Real-time suspicious activity detection"
+   },
+   {
+    "href": "/products/compliance-os/",
+    "title": "Compliance OS",
+    "text": "Automated regulatory monitoring & reporting"
+   },
+   {
+    "href": "/products/jewelcrm/",
+    "title": "JewelCRM",
+    "text": "CRM for Indian jewellery retailers"
+   },
+   {
+    "href": "/products/ai-receptionist/",
+    "title": "AI Receptionist",
+    "text": "24/7 AI call answering in 3 languages"
+   },
+   {
+    "href": "/products/sitetrack/",
+    "title": "SiteTrack",
+    "text": "Construction site progress & compliance"
+   },
+   {
+    "href": "/products/quotationbox/",
+    "title": "QuotationBox",
+    "text": "AI-powered BOQ & estimation"
+   },
+   {
+    "href": "/products/labmind/",
+    "title": "LabMind",
+    "text": "AI lab OS for diagnostics"
+   }
+  ]
+ },
+ {
+  "label": "Services",
+  "intro": "The engineering behind your AI ambition.",
+  "all": "/services/",
+  "links": [
+   {
+    "href": "/services/ai-strategy/",
+    "title": "AI strategy & consulting",
+    "text": "Find the opportunity worth building."
+   },
+   {
+    "href": "/services/custom-ai-development/",
+    "title": "Custom AI development",
+    "text": "Intelligence designed around your product."
+   },
+   {
+    "href": "/services/ai-automation/",
+    "title": "Intelligent automation",
+    "text": "Make the handoffs happen."
+   },
+   {
+    "href": "/services/business-ai-automation/",
+    "title": "Business AI automation",
+    "text": "Answer every WhatsApp & Instagram lead."
+   },
+   {
+    "href": "/services/real-estate-ai-agent/",
+    "title": "Real estate AI agent",
+    "text": "Aurelle on WhatsApp & calls."
+   },
+   {
+    "href": "/services/data-engineering/",
+    "title": "Data engineering & analytics",
+    "text": "Give intelligence a dependable foundation."
+   },
+   {
+    "href": "/services/cloud-transformation/",
+    "title": "Cloud transformation",
+    "text": "Build infrastructure for what comes next."
+   },
+   {
+    "href": "/services/ai-governance/",
+    "title": "Security & AI governance",
+    "text": "Keep accountability in the workflow."
+   },
+   {
+    "href": "/services/product-engineering/",
+    "title": "Product design & engineering",
+    "text": "Good software is still the foundation."
+   },
+   {
+    "href": "/services/managed-ai-operations/",
+    "title": "Managed AI & ML operations",
+    "text": "Keep the system useful after launch."
+   },
+   {
+    "href": "/services/managed-cloud-operations/",
+    "title": "Managed cloud operations",
+    "text": "A steadier foundation for your team."
+   },
+   {
+    "href": "/services/geo-optimization/",
+    "title": "Generative Engine Optimization (GEO)",
+    "text": "Get your brand cited by AI."
+   }
+  ]
+ },
+ {
+  "label": "Solutions",
+  "intro": "Make intelligence part of the everyday.",
+  "all": "/solutions/",
+  "links": [
+   {
+    "href": "/solutions/voice-ai/",
+    "title": "Voice & conversational AI",
+    "text": "Every conversation, connected to action."
+   },
+   {
+    "href": "/solutions/agentic-workflows/",
+    "title": "Agentic workflows",
+    "text": "Give repetitive work a smarter path."
+   },
+   {
+    "href": "/solutions/ai-infrastructure/",
+    "title": "AI infrastructure",
+    "text": "A platform your intelligence can grow on."
+   },
+   {
+    "href": "/solutions/ai-governance/",
+    "title": "AI governance",
+    "text": "Autonomy with a clear line of control."
+   },
+   {
+    "href": "/solutions/continuous-learning/",
+    "title": "Continuous AI improvement",
+    "text": "Turn feedback into a better next release."
+   },
+   {
+    "href": "/solutions/enterprise-knowledge/",
+    "title": "Enterprise knowledge AI",
+    "text": "Find the answer. See where it came from."
+   }
+  ]
+ },
+ {
+  "label": "Industries",
+  "intro": "Built around the way your business works.",
+  "all": "/industries/",
+  "links": [
+   {
+    "href": "/industries/construction/",
+    "title": "Construction",
+    "text": ""
+   },
+   {
+    "href": "/industries/healthcare/",
+    "title": "Healthcare",
+    "text": ""
+   },
+   {
+    "href": "/industries/fintech/",
+    "title": "Fintech",
+    "text": ""
+   },
+   {
+    "href": "/industries/banking/",
+    "title": "Banking",
+    "text": ""
+   },
+   {
+    "href": "/industries/real-estate/",
+    "title": "Real estate",
+    "text": ""
+   },
+   {
+    "href": "/industries/retail/",
+    "title": "Retail & e-commerce",
+    "text": ""
+   },
+   {
+    "href": "/industries/contact-centers/",
+    "title": "Contact centers",
+    "text": ""
+   },
+   {
+    "href": "/industries/manufacturing/",
+    "title": "Manufacturing",
+    "text": ""
+   },
+   {
+    "href": "/industries/logistics/",
+    "title": "Logistics",
+    "text": ""
+   },
+   {
+    "href": "/industries/technology-saas/",
+    "title": "Technology & SaaS",
+    "text": ""
+   }
+  ]
+ },
+ {
+  "label": "Resources",
+  "intro": "A clearer path from curiosity to capability.",
+  "all": "/resources/",
+  "links": [
+   {
+    "href": "/use-cases/",
+    "title": "AI use cases",
+    "text": "Explore practical solution blueprints"
+   },
+   {
+    "href": "/insights/",
+    "title": "Insights",
+    "text": "Ideas for building useful AI"
+   },
+   {
+    "href": "/technology/",
+    "title": "Technology ecosystem",
+    "text": "The platforms we build with"
+   },
+   {
+    "href": "/faqs/",
+    "title": "FAQs",
+    "text": "A little clarity before we build"
+   },
+   {
+    "href": "/guides/",
+    "title": "Guides",
+    "text": "Pricing and implementation guides"
+   }
+  ]
+ },
+ {
+  "label": "Studio",
+  "href": "/studio/"
+ },
+ {
+  "label": "Company",
+  "href": "/about/"
+ }
+]

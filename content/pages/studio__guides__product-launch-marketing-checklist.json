@@ -1,0 +1,115 @@
+{
+ "route": "/studio/guides/product-launch-marketing-checklist/",
+ "template": "guide",
+ "meta": {
+  "title": "Product Launch Marketing Checklist | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/studio/guides/product-launch-marketing-checklist/",
+  "tags": {
+   "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+   "description": "A product launch marketing checklist for the creative side: 30 assets across video, site, social, ads, press and email, and when to make each one.",
+   "robots": "index, follow, max-image-preview:large",
+   "og:type": "article",
+   "og:site_name": "Velozity Global",
+   "og:title": "Product Launch Marketing Checklist: 30 Creative Assets to Ship on Day One",
+   "og:description": "A product launch marketing checklist for the creative side: 30 assets across video, site, social, ads, press and email, and when to make each one.",
+   "og:url": "https://www.velozityglobal.com/studio/guides/product-launch-marketing-checklist/",
+   "og:image": "https://www.velozityglobal.com/studio/assets/og/product-launch-marketing-checklist.jpg",
+   "og:image:width": "1200",
+   "og:image:height": "630",
+   "og:image:alt": "Product Launch Marketing Checklist: 30 Creative Assets to Ship on Day One",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Product Launch Marketing Checklist: 30 Creative Assets to Ship on Day One",
+   "twitter:description": "A product launch marketing checklist for the creative side: 30 assets across video, site, social, ads, press and email, and when to make each one.",
+   "twitter:image": "https://www.velozityglobal.com/studio/assets/og/product-launch-marketing-checklist.jpg",
+   "theme-color": "#0A0A0B"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "BlogPosting",
+   "headline": "Product Launch Marketing Checklist: 30 Creative Assets to Ship on Day One",
+   "description": "A product launch marketing checklist for the creative side: 30 assets across video, site, social, ads, press and email, and when to make each one.",
+   "datePublished": "2026-12-07",
+   "dateModified": "2026-12-07",
+   "mainEntityOfPage": "https://www.velozityglobal.com/studio/guides/product-launch-marketing-checklist/",
+   "keywords": "product launch marketing checklist",
+   "image": "https://www.velozityglobal.com/studio/assets/og/product-launch-marketing-checklist.jpg",
+   "author": {
+    "@type": "Organization",
+    "name": "Velozity Global"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Velozity Global",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://www.velozityglobal.com/studio/assets/brand/velozity-icon-512.png"
+    }
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/studio/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://www.velozityglobal.com/studio/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Product Launch Marketing Checklist: 30 Creative Assets to Ship on Day One",
+     "item": "https://www.velozityglobal.com/studio/guides/product-launch-marketing-checklist/"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What are the most important assets for a product launch?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A key visual and a hero video. Almost every other asset on a launch checklist is an adaptation of those two, so getting them right first saves time and keeps everything consistent."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How early should I start creating launch assets?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "For a funded launch with paid ads and press, four to six weeks ahead is comfortable. A smaller launch can be done in two to three weeks if the key visual and video are prioritised. Leave at least a couple of days at the end for checking every file and link."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need all 30 assets?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. A solo founder launching a software product might need a dozen. A D2C brand with paid ads, retail partners and press needs most of them. Start from your channels and remove everything that doesn't serve one."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What's most often forgotten on launch day?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The Open Graph share image, updated profile banners, press-ready logo files and vertical versions of the video. They're small, but they're seen constantly during launch week."
+     }
+    }
+   ]
+  }
+ ],
+ "html": "<header class=\"wrap post-head\">\n      <div class=\"post-head__inner\">\n        <ol class=\"crumbs\"><li><a href=\"/studio/\">Home</a></li><li><a href=\"/studio/guides/\">Guides</a></li><li>Product Launch</li></ol>\n        <span class=\"chip-cat\">Product Launch</span>\n        <h1 class=\"post-title\">Product Launch Marketing Checklist: 30 Creative Assets to Ship on Day One</h1>\n        <p class=\"post-dek\">Strategy decks list channels. This list is the actual files your team will need open on launch morning, grouped by where they'll be used.</p>\n        <div class=\"post-meta\">\n          <span class=\"post-meta__by\"><img src=\"/studio/assets/brand/velozity-icon-512.png\" alt=\"\" width=\"34\" height=\"34\">Velozity Global Studio</span>\n          <span>Updated 7 December 2026</span>\n          <span>6 min read</span>\n        </div>\n      </div>\n      <div class=\"post-hero\">\n        <div class=\"post-hero__bg\" style=\"background-image:url('../../assets/work/full/midnight-electric-08.webp')\"></div>\n        <img src=\"/studio/assets/work/full/midnight-electric-08.webp\" alt=\"Every Direction for Your Brand for Stage 1\" width=\"1080\" height=\"1350\" loading=\"lazy\">\n        <span class=\"post-hero__label\">A campaign visual from one coherent system, the kind of key visual that every launch asset can borrow from</span>\n      </div>\n    </header>\n    <div class=\"wrap post-layout\">\n      <nav class=\"toc\" aria-label=\"On this page\">\n        <p class=\"toc__title\">On this page</p>\n        <ol><li><a href=\"#the-two-assets-everything-else-depends-on\">The two assets everything else depends on</a></li><li><a href=\"#video-assets-38\">Video (assets 3–8)</a></li><li><a href=\"#website-and-landing-page-assets-913\">Website and landing page (assets 9–13)</a></li><li><a href=\"#social-organic-assets-1419\">Social organic (assets 14–19)</a></li><li><a href=\"#paid-ads-assets-2024\">Paid ads (assets 20–24)</a></li><li><a href=\"#launch-platforms-assets-2526\">Launch platforms (assets 25–26)</a></li><li><a href=\"#press-partners-and-email-assets-2730\">Press, partners and email (assets 27–30)</a></li><li><a href=\"#when-to-make-each-group\">When to make each group</a></li><li><a href=\"#the-quick-consistency-check\">The quick consistency check</a></li><li><a href=\"#frequently-asked-questions\">Frequently asked questions</a></li></ol>\n        <div class=\"toc__progress\" aria-hidden=\"true\"><i></i></div>\n      </nav>\n      <article class=\"prose\" id=\"article\">\n        <div class=\"takeaways\"><p class=\"takeaways__title\">✦ Key takeaways</p><ul><li>A launch fails quietly when assets are <strong>missing, inconsistent or the wrong size</strong>. This checklist is about the files, not the strategy.</li><li>Build <strong>one key visual and one hero video first</strong>. Most of the other 28 assets are adaptations of those two.</li><li>Cut what you don't need. A solo founder launching on Product Hunt needs maybe 12 of these; a funded D2C brand needs most of them.</li></ul></div>\n        <p>Most launch plans we see are strong on channels and weak on files. The plan says \"LinkedIn, Product Hunt, paid social, PR, email\". Then on launch morning someone realises there's no square version of the video, the press kit logo is a screenshot, and the email header is a different colour from the website.</p>\n<p>So this <strong>product launch marketing checklist</strong> is deliberately narrow. It's the creative assets: the actual images, videos and documents you need ready on day one. Thirty of them, grouped by where they'll live. Not every launch needs all thirty. Tick off what applies, delete the rest, and start from the top, because the first two make everything else easier.</p>\n<h2 id=\"the-two-assets-everything-else-depends-on\">The two assets everything else depends on</h2>\n<p><strong>1. Key visual.</strong> One hero image that defines the launch: product, headline, colour, typography. Every banner, social post and ad below is an adaptation of it. We've written about this in key visuals for launch campaigns.</p>\n<p><strong>2. Hero launch video.</strong> The master film, usually 30 to 90 seconds, that tells the story. Plan its cut-downs before production, not after. Our <a href=\"/studio/guides/product-launch-video/\">product launch video guide</a> covers scripting and length.</p>\n<p>If you only have the budget or time for two things, make these two well. A strong key visual and a clear hero film, reused cleverly, beats thirty rushed assets.</p>\n<figure class=\"media\"><div class=\"media__frame\"><img src=\"/studio/assets/work/full/midnight-electric-07.webp\" alt=\"Elevate Your Identity for The Zubix\" width=\"1080\" height=\"1350\" loading=\"lazy\"></div><figcaption><strong>One system, many placements.</strong> A campaign visual built so the type, colour and composition can stretch across formats.</figcaption></figure>\n<h2 id=\"video-assets-38\">Video (assets 3–8)</h2>\n<ol start=\"3\">\n<li><strong>Social cut, 15–30 seconds.</strong> The hero's best moment, captioned, for organic posts.</li>\n<li><strong>Vertical cut, 9:16.</strong> Reframed natively, not cropped, for Reels, TikTok and Shorts.</li>\n<li><strong>Teaser clips, 6–10 seconds.</strong> Two or three for the run-up. See our <a href=\"/studio/guides/product-launch-teaser-video/\">teaser campaign timeline</a>.</li>\n<li><strong>Feature clips.</strong> One short clip per key feature, for follow-up posts and docs.</li>\n<li><strong>Founder clip.</strong> Thirty to sixty seconds of the founder explaining why. Rough is fine; real is essential.</li>\n<li><strong>Demo or walkthrough.</strong> Longer, for the website, sales and onboarding.</li>\n</ol>\n<div class=\"callout callout--tip\">\n<p>Ask for clean exports without burned-in text as well as the captioned versions. Text-free footage is what lets you make new ad variants later without going back to production.</p>\n</div>\n<h2 id=\"website-and-landing-page-assets-913\">Website and landing page (assets 9–13)</h2>\n<ol start=\"9\">\n<li><strong>Hero section visual or looping video.</strong> Short, silent, loop-friendly.</li>\n<li><strong>Product imagery.</strong> Packshots, UI screenshots or both, consistent lighting and framing.</li>\n<li><strong>Feature illustrations or icons.</strong> In your brand style, not a mismatched icon pack.</li>\n<li><strong>Open Graph image.</strong> The preview card that appears when your link is shared. Easy to forget, seen constantly.</li>\n<li><strong>Favicon and app icon, updated.</strong> If the launch includes a rebrand, these need to change on the same day.</li>\n</ol>\n<h2 id=\"social-organic-assets-1419\">Social organic (assets 14–19)</h2>\n<ol start=\"14\">\n<li><strong>Launch announcement post.</strong> Key visual plus a clear caption, sized for each platform you use.</li>\n<li><strong>Launch carousel.</strong> Five to eight slides: problem, product, how it works, proof, CTA. Our guide to <a href=\"/studio/guides/carousel-posts-that-convert/\">carousels that convert</a> has the structure.</li>\n<li><strong>Profile updates.</strong> New banner images and profile pictures across channels.</li>\n<li><strong>Story frames.</strong> Three to five vertical frames for Instagram Stories with a link sticker.</li>\n<li><strong>Team share kit.</strong> Pre-written posts and images your team and friends can share.</li>\n<li><strong>Pinned post or highlight cover.</strong> So anyone visiting your profile after launch sees the news first.</li>\n</ol>\n<aside class=\"cta-inline\"><div><p class=\"cta-inline__t\">Want this made for your brand?</p><p class=\"cta-inline__s\">Tell us what you're launching. You'll get ideas, a timeline and a quote within one business day.</p></div><a class=\"btn\" href=\"/studio/#contact\" data-open-brief=\"\">Get a quote <span class=\"btn__arrow\" aria-hidden=\"true\">→</span></a></aside>\n<h2 id=\"paid-ads-assets-2024\">Paid ads (assets 20–24)</h2>\n<ol start=\"20\">\n<li><strong>Static ad set.</strong> Three to five variations of the key visual with different headlines.</li>\n<li><strong>Video ad set.</strong> Three to six short cuts with different hooks, built from the hero footage.</li>\n<li><strong>Retargeting creative.</strong> For people who visited but didn't convert, with a different angle (proof, offer, FAQ).</li>\n<li><strong>All sizes.</strong> At minimum 1:1, 4:5 and 9:16, plus 16:9 for YouTube.</li>\n<li><strong>Ad copy variants.</strong> Primary text and headlines written in sets, matched to each creative.</li>\n</ol>\n<p>For how many variants you actually need, see <a href=\"/studio/guides/how-many-ad-creatives-per-week/\">how many ad creatives per week</a>.</p>\n<h2 id=\"launch-platforms-assets-2526\">Launch platforms (assets 25–26)</h2>\n<ol start=\"25\">\n<li><strong>Product Hunt kit.</strong> Gallery images at the recommended size, a demo video, a thumbnail and a tagline. Our <a href=\"/studio/guides/product-hunt-launch-video/\">Product Hunt launch video guide</a> lists the specs.</li>\n<li><strong>App store or marketplace listing assets.</strong> Screenshots, previews and feature graphics, if relevant.</li>\n</ol>\n<h2 id=\"press-partners-and-email-assets-2730\">Press, partners and email (assets 27–30)</h2>\n<ol start=\"27\">\n<li><strong>Press kit.</strong> Logo files (SVG and PNG, light and dark), product images, founder photos, a one-page fact sheet.</li>\n<li><strong>Partner and investor share pack.</strong> A short email blurb, one image and the video link, so supporters can share in two minutes.</li>\n<li><strong>Launch email.</strong> Header image or GIF, body copy and a single clear CTA, tested on mobile and dark mode.</li>\n<li><strong>Email signature banner.</strong> Small, but every email your team sends on launch week becomes an ad.</li>\n</ol>\n<h2 id=\"when-to-make-each-group\">When to make each group</h2>\n<p>Working backwards from launch day, this is the order that tends to cause the fewest last-minute panics:</p>\n<ul>\n<li><strong>Four to six weeks out:</strong> key visual and hero video in production. Brand assets checked and updated.</li>\n<li><strong>Three weeks out:</strong> teasers ready. Website visuals and Open Graph image done.</li>\n<li><strong>Two weeks out:</strong> social posts, carousel, story frames and team share kit drafted.</li>\n<li><strong>One week out:</strong> ad sets, press kit and launch email finished. Product Hunt kit uploaded as a draft.</li>\n<li><strong>Two days out:</strong> every link clicked, every file opened on a phone, every size checked.</li>\n</ul>\n<h2 id=\"the-quick-consistency-check\">The quick consistency check</h2>\n<p>Before launch, put every asset on one board, side by side. Check:</p>\n<ul>\n<li>Same logo version everywhere.</li>\n<li>Same headline or a deliberate variation of it.</li>\n<li>Same colours, matched in screen and print profiles where both are used.</li>\n<li>Same product imagery, not an old prototype in one place and the final in another.</li>\n<li>Same CTA and the same link destination.</li>\n</ul>\n<p>Inconsistency doesn't usually wreck a launch on its own. It just makes everything work a bit less well, everywhere at once.</p>\n<p>If this list looks like a lot, it is. That's why we offer launch packages that start with the key visual and hero film and adapt them across everything else. Tell us what you're launching and when, and we'll tell you which of these thirty you actually need.</p>\n<h2 id=\"frequently-asked-questions\">Frequently asked questions</h2><div class=\"faq\"><details><summary>What are the most important assets for a product launch?</summary><div class=\"faq__a\"><p>A key visual and a hero video. Almost every other asset on a launch checklist is an adaptation of those two, so getting them right first saves time and keeps everything consistent.</p></div></details><details><summary>How early should I start creating launch assets?</summary><div class=\"faq__a\"><p>For a funded launch with paid ads and press, four to six weeks ahead is comfortable. A smaller launch can be done in two to three weeks if the key visual and video are prioritised. Leave at least a couple of days at the end for checking every file and link.</p></div></details><details><summary>Do I need all 30 assets?</summary><div class=\"faq__a\"><p>No. A solo founder launching a software product might need a dozen. A D2C brand with paid ads, retail partners and press needs most of them. Start from your channels and remove everything that doesn't serve one.</p></div></details><details><summary>What's most often forgotten on launch day?</summary><div class=\"faq__a\"><p>The Open Graph share image, updated profile banners, press-ready logo files and vertical versions of the video. They're small, but they're seen constantly during launch week.</p></div></details></div>\n        <div class=\"author\"><img src=\"/studio/assets/brand/velozity-icon-512.png\" alt=\"\" width=\"54\" height=\"54\"><p><b>Written by the Velozity Global studio</b>Designers, editors and AI video producers who make launch videos, product ads, carousels and brand identities for brands that move fast.</p></div>\n      </article>\n      <aside class=\"side-cta\" aria-label=\"Work with us\">\n        <span class=\"chip-cat\">Work with us</span>\n        <h3>Get AI video and design made for your brand</h3>\n        <p>Launch videos, AI product films, carousels and brand identities, made by hand, with AI, or both.</p>\n        <ul><li>Reply within one business day</li><li>Ideas, timeline and a quote</li><li>AI and non-AI production</li></ul>\n        <a class=\"btn btn--accent\" href=\"/studio/#contact\" data-open-brief=\"\">Start a project <span class=\"btn__arrow\" aria-hidden=\"true\">→</span></a>\n      </aside>\n    </div>\n    <section class=\"related\" aria-labelledby=\"rel-title\">\n      <div class=\"wrap\">\n        <div class=\"related__head\"><h2 id=\"rel-title\">Keep reading</h2><a class=\"btn btn--ghost btn--sm\" href=\"/studio/guides/\">All guides</a></div>\n        <div class=\"post-cards\"><a class=\"post-card\" href=\"/studio/guides/product-launch-teaser-video/\" data-cat=\"Product Launch\" data-text=\"how to run a product launch teaser video campaign with ai in three weeks a week-by-week plan for a product launch teaser video campaign built with ai: what to post, how each teaser is made, prompts, and the rules for revealing. product launch teaser video product launch\">\n        <div class=\"post-card__img\"><img src=\"/studio/assets/video/posters/sony-alpha-camera-reveal.webp\" alt=\"\" width=\"480\" height=\"853\" loading=\"lazy\"></div>\n        <div class=\"post-card__body\">\n          <span class=\"post-card__cat\">Product Launch</span>\n          <h3>How to Run a Product Launch Teaser Video Campaign with AI in Three Weeks</h3>\n          <p>A week-by-week plan for a product launch teaser video campaign built with AI: what to post, how each teaser is made, prompts, and the rules for revealing.</p>\n          <span class=\"post-card__meta\">7 min read</span>\n        </div>\n      </a><a class=\"post-card\" href=\"/studio/guides/product-hunt-launch-video/\" data-cat=\"Product Launch\" data-text=\"your product hunt launch video: length, hook and gallery specs how to make a product hunt launch video that works in the gallery: ideal length, the first five seconds, official specs, and when a screen recording is enough. product hunt launch video product launch\">\n        <div class=\"post-card__img\"><img src=\"/studio/assets/video/posters/framer-email-template-promo.webp\" alt=\"\" width=\"480\" height=\"384\" loading=\"lazy\"></div>\n        <div class=\"post-card__body\">\n          <span class=\"post-card__cat\">Product Launch</span>\n          <h3>Your Product Hunt Launch Video: Length, Hook and Gallery Specs</h3>\n          <p>How to make a Product Hunt launch video that works in the gallery: ideal length, the first five seconds, official specs, and when a screen recording is enough.</p>\n          <span class=\"post-card__meta\">6 min read</span>\n        </div>\n      </a><a class=\"post-card\" href=\"/studio/guides/product-launch-video-cost/\" data-cat=\"Product Launch\" data-text=\"what does a product launch video cost? freelancer vs agency vs ai studio product launch video cost depends on who makes it and what has to be real. sourced market ranges for freelancers, agencies and ai studios, plus the line items. product launch video cost product launch\">\n        <div class=\"post-card__img\"><img src=\"/studio/assets/video/posters/finqube-waitlist-launch.webp\" alt=\"\" width=\"480\" height=\"853\" loading=\"lazy\"></div>\n        <div class=\"post-card__body\">\n          <span class=\"post-card__cat\">Product Launch</span>\n          <h3>What Does a Product Launch Video Cost? Freelancer vs Agency vs AI Studio</h3>\n          <p>Product launch video cost depends on who makes it and what has to be real. Sourced market ranges for freelancers, agencies and AI studios, plus the line items.</p>\n          <span class=\"post-card__meta\">7 min read</span>\n        </div>\n      </a></div>\n      </div>\n    </section>\n    <section class=\"end-cta\">\n      <div class=\"wrap\">\n        <h2>Ready to <em>launch</em> something people actually watch?</h2>\n        <p>AI video, videography and design for launches, products and feeds. Tell us what you're building.</p>\n        <a class=\"btn btn--accent\" href=\"/studio/#contact\" data-open-brief=\"\">Start a project <span class=\"btn__arrow\" aria-hidden=\"true\">→</span></a>\n      </div>\n    </section>"
+}

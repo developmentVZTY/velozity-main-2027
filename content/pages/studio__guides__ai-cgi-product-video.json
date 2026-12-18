@@ -1,0 +1,115 @@
+{
+ "route": "/studio/guides/ai-cgi-product-video/",
+ "template": "guide",
+ "meta": {
+  "title": "AI CGI Product Videos Without a 3D Budget | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/studio/guides/ai-cgi-product-video/",
+  "tags": {
+   "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+   "description": "How an AI CGI product video gets the glossy 3D look for beauty, fragrance and gadget brands, where AI falls short of true 3D, and the hybrid workflow.",
+   "robots": "index, follow, max-image-preview:large",
+   "og:type": "article",
+   "og:site_name": "Velozity Global",
+   "og:title": "AI CGI Product Videos: Studio-Grade 3D Looks Without a 3D Budget",
+   "og:description": "How an AI CGI product video gets the glossy 3D look for beauty, fragrance and gadget brands, where AI falls short of true 3D, and the hybrid workflow.",
+   "og:url": "https://www.velozityglobal.com/studio/guides/ai-cgi-product-video/",
+   "og:image": "https://www.velozityglobal.com/studio/assets/og/ai-cgi-product-video.jpg",
+   "og:image:width": "1200",
+   "og:image:height": "630",
+   "og:image:alt": "AI CGI Product Videos: Studio-Grade 3D Looks Without a 3D Budget",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "AI CGI Product Videos: Studio-Grade 3D Looks Without a 3D Budget",
+   "twitter:description": "How an AI CGI product video gets the glossy 3D look for beauty, fragrance and gadget brands, where AI falls short of true 3D, and the hybrid workflow.",
+   "twitter:image": "https://www.velozityglobal.com/studio/assets/og/ai-cgi-product-video.jpg",
+   "theme-color": "#0A0A0B"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "BlogPosting",
+   "headline": "AI CGI Product Videos: Studio-Grade 3D Looks Without a 3D Budget",
+   "description": "How an AI CGI product video gets the glossy 3D look for beauty, fragrance and gadget brands, where AI falls short of true 3D, and the hybrid workflow.",
+   "datePublished": "2026-12-07",
+   "dateModified": "2026-12-07",
+   "mainEntityOfPage": "https://www.velozityglobal.com/studio/guides/ai-cgi-product-video/",
+   "keywords": "ai cgi product video",
+   "image": "https://www.velozityglobal.com/studio/assets/og/ai-cgi-product-video.jpg",
+   "author": {
+    "@type": "Organization",
+    "name": "Velozity Global"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Velozity Global",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://www.velozityglobal.com/studio/assets/brand/velozity-icon-512.png"
+    }
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/studio/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://www.velozityglobal.com/studio/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "AI CGI Product Videos: Studio-Grade 3D Looks Without a 3D Budget",
+     "item": "https://www.velozityglobal.com/studio/guides/ai-cgi-product-video/"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is an AI CGI product video?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It's a product film with the glossy, controlled look of 3D animation, made by generating scenes with AI video models and compositing your real product into them. It gives you much of the CGI style without building and rendering everything in 3D software."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is AI CGI as good as real 3D animation?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "For environments, effects and mood, it can look just as good and is far faster to change. For exact product geometry, mechanisms and precise repeatable camera paths, true 3D still wins. Most premium work now uses both."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need a 3D model of my product?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not always. Good packshots from several angles are enough for many films. A 3D model helps for rotating hero shots, exploded views and anything where the product must move precisely."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why does my product look different in AI-generated shots?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "AI models redraw objects every time, so labels, shapes and colours drift. The professional fix is to composite or track the real product back in during post-production rather than trying to prompt the model into accuracy."
+     }
+    }
+   ]
+  }
+ ],
+ "html": "<header class=\"wrap post-head\">\n      <div class=\"post-head__inner\">\n        <ol class=\"crumbs\"><li><a href=\"/studio/\">Home</a></li><li><a href=\"/studio/guides/\">Guides</a></li><li>AI Video</li></ol>\n        <span class=\"chip-cat\">AI Video</span>\n        <h1 class=\"post-title\">AI CGI Product Videos: Studio-Grade 3D Looks Without a 3D Budget</h1>\n        <p class=\"post-dek\">The glossy, impossible-physics look used to need a 3D studio and weeks of rendering. Here's how much of it AI can do now, and the parts that still need a real 3D model.</p>\n        <div class=\"post-meta\">\n          <span class=\"post-meta__by\"><img src=\"/studio/assets/brand/velozity-icon-512.png\" alt=\"\" width=\"34\" height=\"34\">Velozity Global Studio</span>\n          <span>Updated 7 December 2026</span>\n          <span>6 min read</span>\n        </div>\n      </div>\n      <div class=\"post-hero\">\n        <div class=\"post-hero__bg\" style=\"background-image:url('../../assets/video/posters/sony-alpha-camera-reveal.webp')\"></div>\n        <video src=\"/studio/assets/video/sony-alpha-camera-reveal.mp4\" poster=\"/studio/assets/video/posters/sony-alpha-camera-reveal.webp\" muted=\"\" loop=\"\" playsinline=\"\" preload=\"metadata\" data-autoplay=\"\" width=\"720\" height=\"1280\"></video>\n        <span class=\"post-hero__label\">A camera body orbiting in hard studio light, the classic CGI reveal made with AI and compositing</span>\n      </div>\n    </header>\n    <div class=\"wrap post-layout\">\n      <nav class=\"toc\" aria-label=\"On this page\">\n        <p class=\"toc__title\">On this page</p>\n        <ol><li><a href=\"#what-the-cgi-look-actually-is\">What \"the CGI look\" actually is</a></li><li><a href=\"#true-3d-vs-ai-cgi-vs-hybrid\">True 3D vs AI CGI vs hybrid</a></li><li><a href=\"#where-ai-still-struggles\">Where AI still struggles</a></li><li><a href=\"#how-we-build-an-ai-cgi-product-video\">How we build an AI CGI product video</a></li><li><a href=\"#category-notes-beauty-fragrance-gadgets\">Category notes: beauty, fragrance, gadgets</a></li><li><a href=\"#what-to-give-your-studio\">What to give your studio</a></li><li><a href=\"#frequently-asked-questions\">Frequently asked questions</a></li></ol>\n        <div class=\"toc__progress\" aria-hidden=\"true\"><i></i></div>\n      </nav>\n      <article class=\"prose\" id=\"article\">\n        \n        <p>You've seen the look. A perfume bottle hangs in mid-air while liquid gold spirals around it. A serum drop falls in perfect slow motion onto glass. A pair of earbuds splits apart, floats and snaps back together. For years that meant a 3D studio, a modelled product, simulations and render farms. Now a lot of it can be done as an <strong>AI CGI product video</strong>: generated scenes with your real product built in, at a fraction of the time.</p>\n<p>A lot of it, not all of it. If you sell beauty, fragrance or gadgets, the difference matters, because those are the categories where a slightly wrong bottle or a melting logo kills the premium feel. This guide is about where that line is.</p>\n<h2 id=\"what-the-cgi-look-actually-is\">What \"the CGI look\" actually is</h2>\n<p>When brands ask for \"CGI\", they usually mean some combination of:</p>\n<ul>\n<li><strong>Controlled, perfect light.</strong> Rim lights, soft gradients, reflections placed exactly where they flatter the product.</li>\n<li><strong>Impossible physics.</strong> Floating products, liquid that behaves like ribbon, slow motion that never ends.</li>\n<li><strong>Flawless surfaces.</strong> No dust, no fingerprints, no wobble in the glass.</li>\n<li><strong>Abstract worlds.</strong> Infinite colour backdrops, plinths, geometric sets, surreal landscapes.</li>\n<li><strong>Smooth, motivated camera moves.</strong> Orbits, push-ins, crane moves with no shake.</li>\n</ul>\n<p>AI video models are very good at the first, second, fourth and fifth. They're inconsistent at the third, and that's mostly about your product, not the scene.</p>\n<h2 id=\"true-3d-vs-ai-cgi-vs-hybrid\">True 3D vs AI CGI vs hybrid</h2>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th></th>\n<th>True 3D / CGI</th>\n<th>AI-generated</th>\n<th>Hybrid (what we usually do)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Product accuracy</td>\n<td>Exact, from a model</td>\n<td>Unreliable: labels and shapes drift</td>\n<td>Exact, from real packshots or a model</td>\n</tr>\n<tr>\n<td>Environments and effects</td>\n<td>Built and simulated by hand</td>\n<td>Generated quickly, huge range</td>\n<td>Generated, then graded to match</td>\n</tr>\n<tr>\n<td>Camera control</td>\n<td>Total</td>\n<td>Good, but not frame-precise</td>\n<td>Good, with real product tracked in</td>\n</tr>\n<tr>\n<td>Change requests</td>\n<td>Slow (re-render)</td>\n<td>Fast (regenerate)</td>\n<td>Fast for scenes, careful for product</td>\n</tr>\n<tr>\n<td>Best for</td>\n<td>Engineering reveals, exploded views, exact packaging animation</td>\n<td>Mood, worlds, effects, teasers</td>\n<td>Most product films for social and web</td>\n</tr>\n</tbody>\n</table></div>\n<p>The hybrid column is where most beauty and fragrance work ends up. Generate the world, keep the product real.</p>\n<h2 id=\"where-ai-still-struggles\">Where AI still struggles</h2>\n<p>Being honest about this is how you avoid an expensive surprise.</p>\n<h3 id=\"text-and-logos\">Text and logos</h3>\n<p>AI models redraw text. Your label will wobble, letters will swap, and tiny legal copy turns to soup. The fix is compositing: the real label, from a real photo or a 3D model, tracked onto the product in every shot.</p>\n<h3 id=\"glass-and-liquids-inside-glass\">Glass and liquids inside glass</h3>\n<p>Transparent bottles are hard. The model has to guess refraction and what's behind the glass, and it often changes its mind between frames. Perfume and serum bottles need the most clean-up of anything we make.</p>\n<h3 id=\"precise-mechanical-movement\">Precise mechanical movement</h3>\n<p>A product that opens, folds or clicks together in a specific way. AI will invent a mechanism. If the real hinge matters, use a 3D model for that shot.</p>\n<h3 id=\"exact-repeatability\">Exact repeatability</h3>\n<p>If you need the same shot in five colourways with identical camera paths, true 3D does it in one setup. AI gives you five slightly different shots.</p>\n<figure class=\"media\"><div class=\"media__frame\"><video src=\"/studio/assets/video/sprite-kraken-product-film.mp4\" poster=\"/studio/assets/video/posters/sprite-kraken-product-film.webp\" muted=\"\" loop=\"\" playsinline=\"\" preload=\"metadata\" data-autoplay=\"\" width=\"720\" height=\"1280\"></video></div><figcaption><strong>Sprite × Kraken.</strong> A hybrid build: the can is real and composited, the creature, water and camera move are generated.</figcaption></figure>\n<h2 id=\"how-we-build-an-ai-cgi-product-video\">How we build an AI CGI product video</h2>\n<p>Here's our workflow for a typical 10 to 20 second hero film.</p>\n<ol>\n<li><strong>One idea, one sentence.</strong> \"The bottle rises out of a still black lake at dawn.\" If you can't say it in one line, the film will be muddled.</li>\n<li><strong>Product capture.</strong> Evenly lit packshots from several angles, or the 3D file if your packaging designer has one. Ask them, they often do.</li>\n<li><strong>Styleframes.</strong> Still images of the key moments, built with image models. You approve the world, colour and light before we animate anything.</li>\n<li><strong>Shot-by-shot generation.</strong> Each shot is generated separately, with camera direction in the prompt. Usually three to eight seconds per shot.</li>\n<li><strong>Product pass.</strong> The real product composited or tracked into each shot, with reflections and shadows matched.</li>\n<li><strong>Grade, edit and sound.</strong> A single colour grade across all shots, then sound design. CGI-style films live or die on sound: the clink, the whoosh, the drip.</li>\n<li><strong>Cut-downs and ratios.</strong> A 6-second version, a 15-second version, 9:16 and 4:5 at minimum.</li>\n</ol>\n<p>Here's an example of how we'd prompt a single shot in step 4. The product is described loosely because it gets replaced in step 5.</p>\n<div class=\"prompt\"><div class=\"prompt__bar\"><span><b>●</b> Prompt</span><button type=\"button\" class=\"prompt__copy\">Copy prompt</button></div><pre><code>Shot 3 of 6. A tall rectangular glass bottle with amber liquid rises slowly out of a perfectly still black lake at dawn.\nCamera: low angle, locked off, very slow push-in, 85mm lens look, shallow depth of field.\nLight: pale pink sky behind, soft rim light tracing the bottle edges, mist hanging just above the water.\nMotion: water sheets off the bottle in clean ribbons, concentric ripples spread outward, droplets in slow motion.\nStyle: high-end fragrance commercial, photoreal CGI look, deep blacks, muted warm highlights.\nConstraints: no text, no logos, no people, bottle shape stays rigid, 9:16 vertical, 6 seconds.\n</code></pre></div>\n<p>Prompting is one layer of this. The fuller technique for keeping a product steady is in our guide to <a href=\"/studio/guides/consistent-product-in-ai-video/\">consistent products across AI video shots</a>, and model-by-model differences are in <a href=\"/studio/guides/sora-vs-veo-vs-kling-for-product-ads/\">Sora vs Veo vs Kling vs Runway for product ads</a>.</p>\n<aside class=\"cta-inline\"><div><p class=\"cta-inline__t\">Want this made for your brand?</p><p class=\"cta-inline__s\">Tell us what you're launching. You'll get ideas, a timeline and a quote within one business day.</p></div><a class=\"btn\" href=\"/studio/#contact\" data-open-brief=\"\">Get a quote <span class=\"btn__arrow\" aria-hidden=\"true\">→</span></a></aside>\n<h2 id=\"category-notes-beauty-fragrance-gadgets\">Category notes: beauty, fragrance, gadgets</h2>\n<p><strong>Beauty.</strong> The most-requested shots are texture falls, droplets and swirls. Watch shade accuracy: AI will drift your foundation colour. Build swatches from real photos.</p>\n<p><strong>Fragrance.</strong> Bottles are the hardest objects we deal with, so budget extra time for them. The upside is that fragrance sells mood, and AI is excellent at mood. We wrote a whole guide on <a href=\"/studio/guides/ai-perfume-ad/\">making AI perfume ads that don't look like AI slop</a>.</p>\n<p><strong>Gadgets.</strong> Hard surfaces and reflections suit the CGI look perfectly. For exploded views and precise mechanisms, use a real 3D model for those shots and AI for everything around them.</p>\n<h2 id=\"what-to-give-your-studio\">What to give your studio</h2>\n<ul>\n<li>The 3D file of your product or packaging, if one exists</li>\n<li>High-resolution packshots on a neutral background, from front, back, three-quarter and top</li>\n<li>Exact brand colours (and the Pantone or hex for packaging)</li>\n<li>Two or three CGI references you love, and one you hate</li>\n<li>Where the film will run, so the first edit is made for that placement</li>\n</ul>\n<p>If you want this look for your product, our <a href=\"/studio/#ai-video\">AI video work</a> shows what we make, and we're happy to mock up a styleframe from your packshots before you commit.</p>\n<h2 id=\"frequently-asked-questions\">Frequently asked questions</h2><div class=\"faq\"><details><summary>What is an AI CGI product video?</summary><div class=\"faq__a\"><p>It's a product film with the glossy, controlled look of 3D animation, made by generating scenes with AI video models and compositing your real product into them. It gives you much of the CGI style without building and rendering everything in 3D software.</p></div></details><details><summary>Is AI CGI as good as real 3D animation?</summary><div class=\"faq__a\"><p>For environments, effects and mood, it can look just as good and is far faster to change. For exact product geometry, mechanisms and precise repeatable camera paths, true 3D still wins. Most premium work now uses both.</p></div></details><details><summary>Do I need a 3D model of my product?</summary><div class=\"faq__a\"><p>Not always. Good packshots from several angles are enough for many films. A 3D model helps for rotating hero shots, exploded views and anything where the product must move precisely.</p></div></details><details><summary>Why does my product look different in AI-generated shots?</summary><div class=\"faq__a\"><p>AI models redraw objects every time, so labels, shapes and colours drift. The professional fix is to composite or track the real product back in during post-production rather than trying to prompt the model into accuracy.</p></div></details></div>\n        <div class=\"author\"><img src=\"/studio/assets/brand/velozity-icon-512.png\" alt=\"\" width=\"54\" height=\"54\"><p><b>Written by the Velozity Global studio</b>Designers, editors and AI video producers who make launch videos, product ads, carousels and brand identities for brands that move fast.</p></div>\n      </article>\n      <aside class=\"side-cta\" aria-label=\"Work with us\">\n        <span class=\"chip-cat\">Work with us</span>\n        <h3>Get AI video and design made for your brand</h3>\n        <p>Launch videos, AI product films, carousels and brand identities, made by hand, with AI, or both.</p>\n        <ul><li>Reply within one business day</li><li>Ideas, timeline and a quote</li><li>AI and non-AI production</li></ul>\n        <a class=\"btn btn--accent\" href=\"/studio/#contact\" data-open-brief=\"\">Start a project <span class=\"btn__arrow\" aria-hidden=\"true\">→</span></a>\n      </aside>\n    </div>\n    <section class=\"related\" aria-labelledby=\"rel-title\">\n      <div class=\"wrap\">\n        <div class=\"related__head\"><h2 id=\"rel-title\">Keep reading</h2><a class=\"btn btn--ghost btn--sm\" href=\"/studio/guides/\">All guides</a></div>\n        <div class=\"post-cards\"><a class=\"post-card\" href=\"/studio/guides/ai-video-production-agency/\" data-cat=\"AI Video\" data-text=\"should you hire an ai video production agency, build in-house or diy? ai video production agency, in-house team or diy tools? a practical way to choose based on volume, quality bar, skills and how fast you need ads live. ai video production agency ai video\">\n        <div class=\"post-card__img\"><img src=\"/studio/assets/video/posters/brand-square-they-built-stories.webp\" alt=\"\" width=\"480\" height=\"853\" loading=\"lazy\"></div>\n        <div class=\"post-card__body\">\n          <span class=\"post-card__cat\">AI Video</span>\n          <h3>Should You Hire an AI Video Production Agency, Build In-House or DIY?</h3>\n          <p>AI video production agency, in-house team or DIY tools? A practical way to choose based on volume, quality bar, skills and how fast you need ads live.</p>\n          <span class=\"post-card__meta\">7 min read</span>\n        </div>\n      </a><a class=\"post-card\" href=\"/studio/guides/ai-ad-disclosure-meta-tiktok/\" data-cat=\"AI Video\" data-text=\"ai ad labels on meta, tiktok and youtube: a brand-safety rulebook for 2027 ai ad disclosure on meta, tiktok and youtube, plus google ads and the eu ai act. what triggers a label, where it shows and a pre-flight checklist for brands. ai ad disclosure meta tiktok ai video\">\n        <div class=\"post-card__img\"><img src=\"/studio/assets/work/thumb/ember-campaigns-03.webp\" alt=\"\" width=\"480\" height=\"600\" loading=\"lazy\"></div>\n        <div class=\"post-card__body\">\n          <span class=\"post-card__cat\">AI Video</span>\n          <h3>AI Ad Labels on Meta, TikTok and YouTube: A Brand-Safety Rulebook for 2027</h3>\n          <p>AI ad disclosure on Meta, TikTok and YouTube, plus Google Ads and the EU AI Act. What triggers a label, where it shows and a pre-flight checklist for brands.</p>\n          <span class=\"post-card__meta\">8 min read</span>\n        </div>\n      </a><a class=\"post-card\" href=\"/studio/guides/ai-perfume-ad/\" data-cat=\"AI Video\" data-text=\"how to make a luxury ai perfume ad that doesn't look like ai slop how to make a luxury ai perfume ad step by step: find one idea, keep the bottle exact, prompt each shot and edit so it never looks generated. ai perfume ad ai video\">\n        <div class=\"post-card__img\"><img src=\"/studio/assets/video/posters/tangerine-boy-perfume-film.webp\" alt=\"\" width=\"480\" height=\"853\" loading=\"lazy\"></div>\n        <div class=\"post-card__body\">\n          <span class=\"post-card__cat\">AI Video</span>\n          <h3>How to Make a Luxury AI Perfume Ad That Doesn't Look Like AI Slop</h3>\n          <p>How to make a luxury AI perfume ad step by step: find one idea, keep the bottle exact, prompt each shot and edit so it never looks generated.</p>\n          <span class=\"post-card__meta\">7 min read</span>\n        </div>\n      </a></div>\n      </div>\n    </section>\n    <section class=\"end-cta\">\n      <div class=\"wrap\">\n        <h2>Ready to <em>launch</em> something people actually watch?</h2>\n        <p>AI video, videography and design for launches, products and feeds. Tell us what you're building.</p>\n        <a class=\"btn btn--accent\" href=\"/studio/#contact\" data-open-brief=\"\">Start a project <span class=\"btn__arrow\" aria-hidden=\"true\">→</span></a>\n      </div>\n    </section>"
+}

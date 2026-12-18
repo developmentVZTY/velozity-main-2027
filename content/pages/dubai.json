@@ -1,0 +1,139 @@
+{
+ "route": "/dubai/",
+ "template": "page",
+ "meta": {
+  "title": "Software Company in Dubai | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/dubai/",
+  "tags": {
+   "viewport": "width=device-width,initial-scale=1",
+   "description": "Velozity Global is a software company in Dubai. AI development, custom software, and automation from our Sheikh Zayed Road office for UAE businesses.",
+   "theme-color": "#faf9f5",
+   "og:title": "Software Company in Dubai | Velozity Global",
+   "og:description": "Velozity Global's Dubai office at Park Place Tower, Sheikh Zayed Road. AI development, custom software, and digital transformation for UAE businesses.",
+   "og:type": "website",
+   "og:url": "https://www.velozityglobal.com/dubai/",
+   "robots": "index, follow",
+   "og:site_name": "Velozity Global Solutions",
+   "og:image": "https://www.velozityglobal.com/assets/brand/og-default.png",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Software Company in Dubai | Velozity Global",
+   "twitter:description": "Velozity Global is a software company in Dubai. AI development, custom software, and automation from our Sheikh Zayed Road office for UAE businesses.",
+   "twitter:image": "https://www.velozityglobal.com/assets/brand/og-default.png"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "LocalBusiness",
+   "name": "Velozity Global Solutions",
+   "description": "AI development, custom software, and intelligent automation company with offices in Dubai, UAE.",
+   "url": "https://www.velozityglobal.com/dubai/",
+   "email": "contact@velozityglobal.com",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1205, Park Place Tower, Sheikh Zayed Road",
+    "addressLocality": "Dubai",
+    "addressCountry": "AE"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "25.2048",
+    "longitude": "55.2708"
+   },
+   "image": "https://www.velozityglobal.com/assets/brand/logo-dark.webp",
+   "priceRange": "$$$",
+   "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": [
+     "Sunday",
+     "Monday",
+     "Tuesday",
+     "Wednesday",
+     "Thursday"
+    ],
+    "opens": "09:00",
+    "closes": "18:00"
+   },
+   "sameAs": [
+    "https://www.velozityglobal.com/"
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Locations",
+     "item": "https://www.velozityglobal.com/locations/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "UAE & Dubai",
+     "item": "https://www.velozityglobal.com/locations/uae/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Dubai",
+     "item": "https://www.velozityglobal.com/dubai/"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Where is the Velozity Global Dubai office?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Our Dubai office is located at 1205, Park Place Tower, Sheikh Zayed Road, Dubai, UAE. We operate Sunday through Thursday, 9 AM to 6 PM GST."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What services does Velozity Global offer in Dubai?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "From our Dubai office, we offer AI development, custom software, digital transformation consulting, UI/UX design, cloud solutions, and Arabic-language AI products for businesses across the UAE and GCC."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does Velozity Global understand UAE compliance requirements?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. We have experience with UAE data residency requirements, DIFC regulations, and regional compliance frameworks. Our solutions are built to meet local regulatory standards."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I visit the Velozity Global Dubai office?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Our Park Place Tower office is open Sunday through Thursday, 9 AM to 6 PM GST. Contact us at contact@velozityglobal.com or call +91 80720 64524 to arrange a meeting."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does Velozity Global serve businesses outside Dubai in the UAE?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. From our Dubai office, we serve clients across Abu Dhabi, Sharjah, and the wider GCC region. We also have engineering teams in Chennai, India that support project delivery."
+     }
+    }
+   ]
+  }
+ ],
+ "html": "<section class=\"page-hero\" style=\"position:relative;overflow:hidden;padding-bottom:120px\"><div class=\"wrap\"><div class=\"breadcrumbs\"><a href=\"/\">Home</a><span>/</span><a href=\"/locations/\">Locations</a><span>/</span><a href=\"/locations/uae/\">UAE &amp; Dubai</a><span>/</span><span aria-current=\"page\">Dubai</span></div><span class=\"eyebrow\"><i></i>Velozity Global in Dubai</span><h1>Software company in Dubai.</h1><p>Velozity Global is a software company in Dubai with offices at Park Place Tower, Sheikh Zayed Road. We serve businesses across the UAE with AI development, custom software, and intelligent automation, backed by our 50-person engineering team in Chennai.</p><div class=\"actions\"><a data-track=\"location_cta_click\" class=\"btn\" href=\"/contact/\">Talk to our team<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a data-track=\"location_cta_click\" class=\"btn secondary\" href=\"/case-studies/\">See our work<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div><img src=\"/assets/locations/velozity-dubai-background.webp\" alt=\"\" aria-hidden=\"true\" style=\"position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:1100px;height:auto;opacity:.22;pointer-events:none\" loading=\"eager\"></div></section>\n<section class=\"section wrap\"><div class=\"detail-intro\"><div><span class=\"eyebrow\"><i></i>Dubai</span><h2>Marhaba, Dubai.</h2><p>Our Dubai office brings local presence with the engineering depth of our 50-person Chennai headquarters.</p><ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Physical office on Sheikh Zayed Road for client meetings and consultation</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Active projects across Dubai, Abu Dhabi, and Sharjah</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Experience with UAE compliance, data residency, and DIFC regulations</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Arabic language support in AI products</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Engineering delivery backed by 50+ person team in Chennai</span></li></ul></div><div class=\"visual\"><div class=\"grid two\" style=\"gap:16px\"><div class=\"card\" style=\"text-align:center;padding:28px 20px\"><span style=\"font-size:32px;font-weight:600;color:var(--ink);display:block\">SZR</span><span style=\"font-size:13px;color:var(--muted)\">Office on Sheikh Zayed Rd</span></div><div class=\"card\" style=\"text-align:center;padding:28px 20px\"><span style=\"font-size:32px;font-weight:600;color:var(--ink);display:block\">UAE</span><span style=\"font-size:13px;color:var(--muted)\">Compliance ready</span></div><div class=\"card\" style=\"text-align:center;padding:28px 20px\"><span style=\"font-size:32px;font-weight:600;color:var(--ink);display:block\">3</span><span style=\"font-size:13px;color:var(--muted)\">Emirates served</span></div><div class=\"card\" style=\"text-align:center;padding:28px 20px\"><span style=\"font-size:32px;font-weight:600;color:var(--ink);display:block\">50+</span><span style=\"font-size:13px;color:var(--muted)\">Team in Chennai</span></div></div></div></div></section>\n<section class=\"section cream-dark\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Our services</span><h2>What we deliver from Dubai.</h2></div><div class=\"grid two\"><a class=\"card \" href=\"/services/ai-development/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l2.7 6.3L21 12l-6.3 2.7L12 21l-2.7-6.3L3 12l6.3-2.7L12 3z\"></path></svg></span><h3>AI Development</h3><p>Custom AI agents, chatbots, document processing, and intelligent automation built around your business logic and data.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: AI Development</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card \" href=\"/services/software-development/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 6l-6 6 6 6M16 6l6 6-6 6M14 3l-4 18\"></path></svg></span><h3>Custom Software</h3><p>End-to-end web, mobile, and enterprise application development. From MVPs to production platforms used by thousands.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Custom Software</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card \" href=\"/services/ui-ux-design/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 4h6v6H4zM14 14h6v6h-6zM7 10v7h7M14 7h6M17 4v6\"></path></svg></span><h3>UI/UX Design</h3><p>User research, interface design, prototyping, and design systems for web and mobile products that convert and retain users.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: UI/UX Design</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card \" href=\"/services/cloud-devops/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 6c0-4 16-4 16 0s-16 4-16 0zM4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0\"></path></svg></span><h3>Cloud &amp; DevOps</h3><p>Cloud architecture, migration, CI/CD pipelines, and infrastructure automation on AWS, Azure, and Google Cloud.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Cloud &amp; DevOps</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a></div></div></section>\n<section class=\"section wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Our products</span><h2>Products built and supported here.</h2></div><div class=\"grid two\"><a class=\"card \" href=\"/products/jewelcrm/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l2.7 6.3L21 12l-6.3 2.7L12 21l-2.7-6.3L3 12l6.3-2.7L12 3z\"></path></svg></span><h3>JewelCRM</h3><p>Purpose-built CRM for jewellery retailers and wholesalers. Customer management, inventory tracking, order processing, and automated follow-ups.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: JewelCRM</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card \" href=\"/products/quotationbox/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 6c0-4 16-4 16 0s-16 4-16 0zM4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0\"></path></svg></span><h3>QuotationBox</h3><p>BOQ and quotation management platform for construction. Generate accurate estimates, track revisions, and win more projects.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: QuotationBox</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card \" href=\"/products/ai-receptionist/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 5a3 3 0 0 1 6 0v7a3 3 0 0 1-6 0V5zM5 10v2a7 7 0 0 0 14 0v-2M12 19v3M8 22h8\"></path></svg></span><h3>AI Receptionist</h3><p>AI-powered virtual receptionist for businesses. Handles inbound calls, qualifies leads, books appointments, and integrates with your calendar and CRM.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: AI Receptionist</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card \" href=\"/products/sitetrack/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2 11l10-9 10 9M5 9v13h14V9M9 22v-8h6v8\"></path></svg></span><h3>SiteTrack</h3><p>Construction site management platform. Progress tracking, worker management, material monitoring, and field reporting in one mobile-first tool.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: SiteTrack</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a></div></section>\n<section class=\"section cream-dark\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Visit us</span><h2>Our Dubai office.</h2></div><div class=\"grid two\"><div class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z\"></path><circle cx=\"12\" cy=\"10\" r=\"3\"></circle></svg></span><h3>Office address</h3><p><strong>Velozity Global Solutions</strong><br>1205, Park Place Tower<br>Sheikh Zayed Road<br>Dubai, UAE</p></div><div class=\"card\"><span class=\"card-icon\"><svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.97.36 1.91.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.84.57 2.81.7a2 2 0 0 1 1.72 2.03z\"></path></svg></span><h3>Get in touch</h3><p><a href=\"tel:+918072064524\">+91 80720 64524</a><br><a href=\"mailto:contact@velozityglobal.com\">contact@velozityglobal.com</a><br><br>Sunday – Thursday, 9 AM – 6 PM GST</p></div></div></div></section>\n<section class=\"section wrap\"><div class=\"faq-category\"><h2>Common questions</h2><div class=\"faq-list\"><details><summary>Where is the Velozity Global Dubai office?<span>+</span></summary><p>Our Dubai office is located at 1205, Park Place Tower, Sheikh Zayed Road, Dubai, UAE. We operate Sunday through Thursday, 9 AM to 6 PM GST.</p></details><details><summary>What services does Velozity Global offer in Dubai?<span>+</span></summary><p>From our Dubai office, we offer AI development, custom software, digital transformation consulting, UI/UX design, cloud solutions, and Arabic-language AI products for businesses across the UAE and GCC.</p></details><details><summary>Does Velozity Global understand UAE compliance requirements?<span>+</span></summary><p>Yes. We have experience with UAE data residency requirements, DIFC regulations, and regional compliance frameworks. Our solutions are built to meet local regulatory standards.</p></details><details><summary>Can I visit the Velozity Global Dubai office?<span>+</span></summary><p>Yes. Our Park Place Tower office is open Sunday through Thursday, 9 AM to 6 PM GST. Contact us at contact@velozityglobal.com or call +91 80720 64524 to arrange a meeting.</p></details><details><summary>Does Velozity Global serve businesses outside Dubai in the UAE?<span>+</span></summary><p>Yes. From our Dubai office, we serve clients across Abu Dhabi, Sharjah, and the wider GCC region. We also have engineering teams in Chennai, India that support project delivery.</p></details></div></div></section>\n<section class=\"section wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Dubai expertise</span><h2>Explore our Dubai services.</h2></div><div class=\"grid two\"><a class=\"card\" href=\"/software-development-dubai/\"><h3>Software Development Company Dubai</h3><span class=\"card-link\">Learn more<span class=\"sr-only\"> about Software Development Company Dubai</span></span></a><a class=\"card\" href=\"/mobile-app-development-dubai/\"><h3>Mobile App Development Company Dubai</h3><span class=\"card-link\">Learn more<span class=\"sr-only\"> about Mobile App Development Company Dubai</span></span></a><a class=\"card\" href=\"/website-development-dubai/\"><h3>Website Development Company Dubai</h3><span class=\"card-link\">Learn more<span class=\"sr-only\"> about Website Development Company Dubai</span></span></a></div></section><section class=\"cta-section dark\"><div class=\"wrap cta-grid\"><div><span class=\"eyebrow\"><i></i>A conversation is a good place to start</span><h2>Let's build something <br><span>from Dubai.</span></h2><p>Tell us what could work better.<br>We'll help you find the intelligent way forward.</p><div class=\"actions\"><a data-track=\"location_cta_click\" class=\"btn light\" href=\"/contact/\">Talk to our team<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a data-track=\"location_cta_click\" class=\"btn ghost\" href=\"/contact/\">Send a project brief<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></div></section>"
+}

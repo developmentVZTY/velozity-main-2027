@@ -1,0 +1,123 @@
+{
+ "route": "/studio/guides/how-to-choose-a-branding-agency/",
+ "template": "guide",
+ "meta": {
+  "title": "How to Choose a Branding Agency | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/studio/guides/how-to-choose-a-branding-agency/",
+  "tags": {
+   "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+   "description": "How to choose a branding agency without being dazzled by the portfolio: 12 questions to ask, what good answers sound like, and red flags small businesses miss.",
+   "robots": "index, follow, max-image-preview:large",
+   "og:type": "article",
+   "og:site_name": "Velozity Global",
+   "og:title": "How to Choose a Branding Agency: 12 Questions to Ask Before You Sign",
+   "og:description": "How to choose a branding agency without being dazzled by the portfolio: 12 questions to ask, what good answers sound like, and red flags small businesses miss.",
+   "og:url": "https://www.velozityglobal.com/studio/guides/how-to-choose-a-branding-agency/",
+   "og:image": "https://www.velozityglobal.com/studio/assets/og/how-to-choose-a-branding-agency.jpg",
+   "og:image:width": "1200",
+   "og:image:height": "630",
+   "og:image:alt": "How to Choose a Branding Agency: 12 Questions to Ask Before You Sign",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "How to Choose a Branding Agency: 12 Questions to Ask Before You Sign",
+   "twitter:description": "How to choose a branding agency without being dazzled by the portfolio: 12 questions to ask, what good answers sound like, and red flags small businesses miss.",
+   "twitter:image": "https://www.velozityglobal.com/studio/assets/og/how-to-choose-a-branding-agency.jpg",
+   "theme-color": "#0A0A0B"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "BlogPosting",
+   "headline": "How to Choose a Branding Agency: 12 Questions to Ask Before You Sign",
+   "description": "How to choose a branding agency without being dazzled by the portfolio: 12 questions to ask, what good answers sound like, and red flags small businesses miss.",
+   "datePublished": "2026-12-14",
+   "dateModified": "2026-12-14",
+   "mainEntityOfPage": "https://www.velozityglobal.com/studio/guides/how-to-choose-a-branding-agency/",
+   "keywords": "how to choose a branding agency",
+   "image": "https://www.velozityglobal.com/studio/assets/og/how-to-choose-a-branding-agency.jpg",
+   "author": {
+    "@type": "Organization",
+    "name": "Velozity Global"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Velozity Global",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://www.velozityglobal.com/studio/assets/brand/velozity-icon-512.png"
+    }
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/studio/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://www.velozityglobal.com/studio/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "How to Choose a Branding Agency: 12 Questions to Ask Before You Sign",
+     "item": "https://www.velozityglobal.com/studio/guides/how-to-choose-a-branding-agency/"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How many branding agencies should I talk to?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Three is a good number. It gives you enough to compare process and pricing without turning the search into a second job. Shortlist on relevant work and size fit first."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should I choose an agency that specialises in my industry?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It helps, but it's not essential. Industry specialists know the conventions, which is useful in regulated sectors. Generalists sometimes bring a fresher view. Look for experience with similar business problems."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is it reasonable to ask for references?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Ask to speak to a past client of a similar size. Questions to put to them: did the project run on time, were there surprises on cost, and do they still use the brand as delivered?"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What should a branding proposal include?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Scope, deliverables listed file by file, number of directions and revision rounds, timeline with milestones, the team, payment terms and ownership terms. If any of those are missing, ask before signing."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I spot a branding agency that's overpromising?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Watch for guaranteed outcomes like specific sales increases, unlimited revisions, very fast timelines for big scopes, and vague deliverables. Good agencies are confident about the process and careful about promises."
+     }
+    }
+   ]
+  }
+ ],
+ "html": "<header class=\"wrap post-head\">\n      <div class=\"post-head__inner\">\n        <ol class=\"crumbs\"><li><a href=\"/studio/\">Home</a></li><li><a href=\"/studio/guides/\">Guides</a></li><li>Branding</li></ol>\n        <span class=\"chip-cat\">Branding</span>\n        <h1 class=\"post-title\">How to Choose a Branding Agency: 12 Questions to Ask Before You Sign</h1>\n        <p class=\"post-dek\">The portfolio tells you what an agency made for someone else. These questions tell you what it'll be like to work with them on yours.</p>\n        <div class=\"post-meta\">\n          <span class=\"post-meta__by\"><img src=\"/studio/assets/brand/velozity-icon-512.png\" alt=\"\" width=\"34\" height=\"34\">Velozity Global Studio</span>\n          <span>Updated 14 December 2026</span>\n          <span>7 min read</span>\n        </div>\n      </div>\n      <div class=\"post-hero\">\n        <div class=\"post-hero__bg\" style=\"background-image:url('../../assets/work/full/ember-campaigns-09.webp')\"></div>\n        <img src=\"/studio/assets/work/full/ember-campaigns-09.webp\" alt=\"Our Framework for NMCo\" width=\"736\" height=\"920\" loading=\"lazy\">\n        <span class=\"post-hero__label\">A campaign visual laying out an agency framework, the kind of process you should ask to see before you sign</span>\n      </div>\n    </header>\n    <div class=\"wrap post-layout\">\n      <nav class=\"toc\" aria-label=\"On this page\">\n        <p class=\"toc__title\">On this page</p>\n        <ol><li><a href=\"#before-the-questions-build-a-shortlist-of-three\">Before the questions: build a shortlist of three</a></li><li><a href=\"#how-to-choose-a-branding-agency-the-12-questions\">How to choose a branding agency: the 12 questions</a></li><li><a href=\"#two-things-you-shouldnt-ask-for\">Two things you shouldn't ask for</a></li><li><a href=\"#scoring-your-shortlist\">Scoring your shortlist</a></li><li><a href=\"#frequently-asked-questions\">Frequently asked questions</a></li></ol>\n        <div class=\"toc__progress\" aria-hidden=\"true\"><i></i></div>\n      </nav>\n      <article class=\"prose\" id=\"article\">\n        \n        <p>A portfolio is the worst way to choose a branding agency, and almost everyone uses it. You scroll, you fall for a beautiful identity for a coffee brand, and you sign. Then the project starts and it turns out the person who designed that coffee brand left two years ago, the process involves six weeks of workshops you didn't budget time for, and the \"final files\" don't include the templates your team actually needs.</p>\n<p>A portfolio shows taste. It doesn't show process, fit or what happens when things go sideways. So if you're working out <strong>how to choose a branding agency</strong>, treat the portfolio as the shortlist filter and these twelve questions as the real interview. We've included what a good answer sounds like, because a question is only useful if you know how to judge the reply.</p>\n<h2 id=\"before-the-questions-build-a-shortlist-of-three\">Before the questions: build a shortlist of three</h2>\n<p>Three is enough. More and you'll spend weeks in calls. Fewer and you have nothing to compare.</p>\n<p>Filter on:</p>\n<ul>\n<li><strong>Relevant work.</strong> Not necessarily your industry, but similar <em>problems</em>: a small business going upmarket, a product brand that lives on social, a B2B company that needs to look bigger.</li>\n<li><strong>Size match.</strong> A huge agency may hand a small account to juniors. A one-person shop may not cope with a multi-location rollout.</li>\n<li><strong>Budget realism.</strong> Agency rates differ by region; Clutch's data shows hourly averages from <a href=\"https://clutch.co/agencies/branding/pricing\">$25 to $49 in India up to $100 to $149 in the US</a>. Know roughly where your budget sits before you start conversations. Our <a href=\"/studio/guides/brand-identity-design-cost/\">brand identity cost guide</a> can help.</li>\n</ul>\n<h2 id=\"how-to-choose-a-branding-agency-the-12-questions\">How to choose a branding agency: the 12 questions</h2>\n<h3 id=\"1-who-exactly-will-work-on-our-project\">1. Who exactly will work on our project?</h3>\n<p><strong>Good answer:</strong> names and roles. \"Priya leads strategy, Tom is lead designer, and our motion designer joins in week four.\"</p>\n<p><strong>Red flag:</strong> \"Our team.\" Ask whether the people who pitched will do the work.</p>\n<h3 id=\"2-can-you-walk-me-through-one-project-from-brief-to-handover\">2. Can you walk me through one project from brief to handover?</h3>\n<p><strong>Good answer:</strong> a specific story, including what went wrong and how they fixed it. You want to hear how many directions they presented and how the client chose.</p>\n<p><strong>Red flag:</strong> a polished case study with no mention of process or setbacks.</p>\n<h3 id=\"3-what-do-you-need-from-us-and-when\">3. What do you need from us, and when?</h3>\n<p><strong>Good answer:</strong> a clear list. A kick-off workshop, access to customer data or a few customers to interview, one decision-maker for approvals, feedback turnaround within a set number of days.</p>\n<p><strong>Red flag:</strong> \"Nothing really, we'll handle it.\" Branding without your input produces a brand that isn't yours.</p>\n<h3 id=\"4-how-do-you-handle-strategy-before-design\">4. How do you handle strategy before design?</h3>\n<p><strong>Good answer:</strong> a defined step, sized to your budget. For a small business it might be one workshop and a positioning page. For bigger projects, interviews and an audit.</p>\n<p><strong>Red flag:</strong> jumping straight to logos, or a strategy phase so long it eats the design budget.</p>\n<h3 id=\"5-how-many-design-directions-and-how-many-revision-rounds\">5. How many design directions, and how many revision rounds?</h3>\n<p><strong>Good answer:</strong> a number. Two or three directions, then two or three rounds of refinement on the chosen one, is a common studio rhythm.</p>\n<p><strong>Red flag:</strong> \"Unlimited revisions.\" It sounds generous, but it usually signals there's no decision process, and projects drift.</p>\n<h3 id=\"6-what-exactly-will-we-receive-at-the-end\">6. What exactly will we receive at the end?</h3>\n<p><strong>Good answer:</strong> a file list. Logo suite in SVG, PNG and PDF, colour values for screen and print, font files or licence details, a guidelines document, editable templates.</p>\n<p><strong>Red flag:</strong> a vague \"brand package\". Get the list in the contract.</p>\n<h3 id=\"7-who-owns-the-work-including-source-files\">7. Who owns the work, including source files?</h3>\n<p><strong>Good answer:</strong> you do, in full, once paid, with editable source files included. Any stock, fonts or AI-generated elements should be listed with their licence terms.</p>\n<p><strong>Red flag:</strong> the agency retains rights, or source files cost extra and that's only mentioned later.</p>\n<div class=\"callout callout--warn\">\n<p>If an agency uses AI image or video tools in the identity work, ask how they handle originality and licensing for those assets. A good team will have a clear answer. We cover the wider issues in our guide to brand-safe AI video.</p>\n</div>\n<h3 id=\"8-how-will-the-brand-work-where-we-actually-market\">8. How will the brand work where we actually market?</h3>\n<p><strong>Good answer:</strong> they ask where you spend. Instagram, LinkedIn, packaging, a shopfront, paid ads. Then they show you mock-ups in those formats, not just on a business card.</p>\n<p><strong>Red flag:</strong> every presentation slide shows the logo on a tote bag and a billboard you'll never buy.</p>\n<p>This question matters more each year. If most of your marketing is short video and carousels, the identity has to hold up in motion, in 9:16, at thumbnail size. It's why our team designs identities alongside the <a href=\"/studio/#work\">social and video work</a> they'll end up in.</p>\n<h3 id=\"9-what-happens-if-we-dont-like-any-of-the-directions\">9. What happens if we don't like any of the directions?</h3>\n<p><strong>Good answer:</strong> a clear policy. Usually a structured reset conversation, then a revised round, with any extra cost stated upfront.</p>\n<p><strong>Red flag:</strong> defensiveness, or no plan at all.</p>\n<aside class=\"cta-inline\"><div><p class=\"cta-inline__t\">Want this made for your brand?</p><p class=\"cta-inline__s\">Tell us what you're launching. You'll get ideas, a timeline and a quote within one business day.</p></div><a class=\"btn\" href=\"/studio/#contact\" data-open-brief=\"\">Get a quote <span class=\"btn__arrow\" aria-hidden=\"true\">→</span></a></aside>\n<h3 id=\"10-how-do-you-handle-disagreements-between-our-decision-makers\">10. How do you handle disagreements between our decision-makers?</h3>\n<p><strong>Good answer:</strong> they've seen it before. Co-founders disagree, owners and marketing managers disagree. Good agencies anchor feedback to the strategy agreed earlier, not to personal taste.</p>\n<p><strong>Red flag:</strong> \"The client is always right.\" That's how you end up with a committee logo.</p>\n<h3 id=\"11-whats-the-timeline-and-what-typically-slows-it-down\">11. What's the timeline, and what typically slows it down?</h3>\n<p><strong>Good answer:</strong> a week-by-week plan and an honest note that client feedback delays are the most common cause of slippage. Our week-by-week branding timeline shows what a realistic schedule looks like.</p>\n<p><strong>Red flag:</strong> a timeline that seems too fast for the scope, or no plan at all.</p>\n<h3 id=\"12-what-support-do-you-offer-after-handover\">12. What support do you offer after handover?</h3>\n<p><strong>Good answer:</strong> options. A rollout check-in, a small block of hours for questions, or ongoing design support on a retainer.</p>\n<p><strong>Red flag:</strong> the relationship ends the day files are sent, with no way to ask a question when your printer asks for a CMYK file you don't have.</p>\n<h2 id=\"two-things-you-shouldnt-ask-for\">Two things you shouldn't ask for</h2>\n<p><strong>Free spec work.</strong> Asking three agencies to design concepts before you hire them gets you rushed, uninformed ideas, and good studios often decline. Pay for a small paid discovery phase if you want to test the relationship.</p>\n<p><strong>A fixed price before scope.</strong> Any number given before the agency understands your needs is a guess. Expect a proposal after a proper conversation.</p>\n<h2 id=\"scoring-your-shortlist\">Scoring your shortlist</h2>\n<p>After the calls, score each agency from one to five on: the relevance of their work, clarity of process, the people you met, how well they listened, and how specific their proposal was. Price comes last, because the cheapest proposal with vague deliverables usually costs the most in the end.</p>\n<p>If you're still deciding whether an agency is right at all, read our comparison of <a href=\"/studio/guides/branding-agency-vs-freelancer/\">branding agencies vs freelancers vs Fiverr</a> first. And if you're a small business owner trying to understand what a studio would deliver for you specifically, this guide to branding for small businesses goes through it.</p>\n<h2 id=\"frequently-asked-questions\">Frequently asked questions</h2><div class=\"faq\"><details><summary>How many branding agencies should I talk to?</summary><div class=\"faq__a\"><p>Three is a good number. It gives you enough to compare process and pricing without turning the search into a second job. Shortlist on relevant work and size fit first.</p></div></details><details><summary>Should I choose an agency that specialises in my industry?</summary><div class=\"faq__a\"><p>It helps, but it's not essential. Industry specialists know the conventions, which is useful in regulated sectors. Generalists sometimes bring a fresher view. Look for experience with similar business problems.</p></div></details><details><summary>Is it reasonable to ask for references?</summary><div class=\"faq__a\"><p>Yes. Ask to speak to a past client of a similar size. Questions to put to them: did the project run on time, were there surprises on cost, and do they still use the brand as delivered?</p></div></details><details><summary>What should a branding proposal include?</summary><div class=\"faq__a\"><p>Scope, deliverables listed file by file, number of directions and revision rounds, timeline with milestones, the team, payment terms and ownership terms. If any of those are missing, ask before signing.</p></div></details><details><summary>How do I spot a branding agency that's overpromising?</summary><div class=\"faq__a\"><p>Watch for guaranteed outcomes like specific sales increases, unlimited revisions, very fast timelines for big scopes, and vague deliverables. Good agencies are confident about the process and careful about promises.</p></div></details></div>\n        <div class=\"author\"><img src=\"/studio/assets/brand/velozity-icon-512.png\" alt=\"\" width=\"54\" height=\"54\"><p><b>Written by the Velozity Global studio</b>Designers, editors and AI video producers who make launch videos, product ads, carousels and brand identities for brands that move fast.</p></div>\n      </article>\n      <aside class=\"side-cta\" aria-label=\"Work with us\">\n        <span class=\"chip-cat\">Work with us</span>\n        <h3>Get AI video and design made for your brand</h3>\n        <p>Launch videos, AI product films, carousels and brand identities, made by hand, with AI, or both.</p>\n        <ul><li>Reply within one business day</li><li>Ideas, timeline and a quote</li><li>AI and non-AI production</li></ul>\n        <a class=\"btn btn--accent\" href=\"/studio/#contact\" data-open-brief=\"\">Start a project <span class=\"btn__arrow\" aria-hidden=\"true\">→</span></a>\n      </aside>\n    </div>\n    <section class=\"related\" aria-labelledby=\"rel-title\">\n      <div class=\"wrap\">\n        <div class=\"related__head\"><h2 id=\"rel-title\">Keep reading</h2><a class=\"btn btn--ghost btn--sm\" href=\"/studio/guides/\">All guides</a></div>\n        <div class=\"post-cards\"><a class=\"post-card\" href=\"/studio/guides/brand-identity-design-cost/\" data-cat=\"Branding\" data-text=\"brand identity design cost and what you actually get at each budget brand identity design cost by deliverable: what's in the folder at each budget, from marketplace packs to full studio systems, with sourced price ranges. brand identity design cost branding\">\n        <div class=\"post-card__img\"><img src=\"/studio/assets/work/thumb/athletic-pulse-01.webp\" alt=\"\" width=\"480\" height=\"595\" loading=\"lazy\"></div>\n        <div class=\"post-card__body\">\n          <span class=\"post-card__cat\">Branding</span>\n          <h3>Brand Identity Design Cost and What You Actually Get at Each Budget</h3>\n          <p>Brand identity design cost by deliverable: what's in the folder at each budget, from marketplace packs to full studio systems, with sourced price ranges.</p>\n          <span class=\"post-card__meta\">6 min read</span>\n        </div>\n      </a><a class=\"post-card\" href=\"/studio/guides/branding-agency-vs-freelancer/\" data-cat=\"Branding\" data-text=\"branding agency vs freelancer vs fiverr: which one fits your stage? branding agency vs freelancer vs fiverr, compared honestly on cost, risk, speed and what you get, with a simple way to pick the right one for your stage. branding agency vs freelancer branding\">\n        <div class=\"post-card__img\"><img src=\"/studio/assets/work/thumb/acid-lime-03.webp\" alt=\"\" width=\"480\" height=\"640\" loading=\"lazy\"></div>\n        <div class=\"post-card__body\">\n          <span class=\"post-card__cat\">Branding</span>\n          <h3>Branding Agency vs Freelancer vs Fiverr: Which One Fits Your Stage?</h3>\n          <p>Branding agency vs freelancer vs Fiverr, compared honestly on cost, risk, speed and what you get, with a simple way to pick the right one for your stage.</p>\n          <span class=\"post-card__meta\">6 min read</span>\n        </div>\n      </a><a class=\"post-card\" href=\"/studio/guides/fintech-branding/\" data-cat=\"Branding\" data-text=\"fintech branding: how to look trustworthy on day one fintech branding for early-stage founders: design signals that build trust before you have a track record, what to avoid, and how regulation shapes your look. fintech branding branding\">\n        <div class=\"post-card__img\"><img src=\"/studio/assets/video/posters/finqube-waitlist-launch.webp\" alt=\"\" width=\"480\" height=\"853\" loading=\"lazy\"></div>\n        <div class=\"post-card__body\">\n          <span class=\"post-card__cat\">Branding</span>\n          <h3>Fintech Branding: How to Look Trustworthy on Day One</h3>\n          <p>Fintech branding for early-stage founders: design signals that build trust before you have a track record, what to avoid, and how regulation shapes your look.</p>\n          <span class=\"post-card__meta\">7 min read</span>\n        </div>\n      </a></div>\n      </div>\n    </section>\n    <section class=\"end-cta\">\n      <div class=\"wrap\">\n        <h2>Ready to <em>launch</em> something people actually watch?</h2>\n        <p>AI video, videography and design for launches, products and feeds. Tell us what you're building.</p>\n        <a class=\"btn btn--accent\" href=\"/studio/#contact\" data-open-brief=\"\">Start a project <span class=\"btn__arrow\" aria-hidden=\"true\">→</span></a>\n      </div>\n    </section>"
+}

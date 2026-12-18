@@ -1,0 +1,164 @@
+{
+ "route": "/services/ai-agents/customer-support/",
+ "template": "page",
+ "meta": {
+  "title": "AI Agents for Customer Support | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/services/ai-agents/customer-support/",
+  "tags": {
+   "viewport": "width=device-width,initial-scale=1",
+   "description": "AI agents for customer support that resolve tickets, look up orders and hand over with full context, on WhatsApp, chat, email and phone. Builds from ₹5 Lakhs.",
+   "robots": "index, follow",
+   "theme-color": "#faf9f5",
+   "og:title": "AI Agents for Customer Support | Velozity Global",
+   "og:description": "AI agents for customer support that resolve tickets, look up orders and hand over with full context, on WhatsApp, chat, email and phone. Builds from ₹5 Lakhs.",
+   "og:type": "website",
+   "og:url": "https://www.velozityglobal.com/services/ai-agents/customer-support/",
+   "og:site_name": "Velozity Global Solutions",
+   "og:image": "https://www.velozityglobal.com/assets/brand/og-default.png",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "AI Agents for Customer Support | Velozity Global",
+   "twitter:description": "AI agents for customer support that resolve tickets, look up orders and hand over with full context, on WhatsApp, chat, email and phone. Builds from ₹5 Lakhs.",
+   "twitter:image": "https://www.velozityglobal.com/assets/brand/og-default.png"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Services",
+     "item": "https://www.velozityglobal.com/services/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "AI Agents",
+     "item": "https://www.velozityglobal.com/services/ai-agents/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Customer Support"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "name": "AI Customer Support Agent Development",
+   "description": "AI agents for customer support that resolve tickets, look up orders and hand over with full context, on WhatsApp, chat, email and phone. Builds from ₹5 Lakhs.",
+   "areaServed": [
+    {
+     "@type": "Country",
+     "name": "India"
+    },
+    {
+     "@type": "Country",
+     "name": "United Arab Emirates"
+    }
+   ],
+   "provider": {
+    "@type": "Organization",
+    "name": "Velozity Global Solutions",
+    "url": "https://www.velozityglobal.com/",
+    "telephone": "+91-80720-64524",
+    "address": [
+     {
+      "@type": "PostalAddress",
+      "streetAddress": "No.43, Padmanaba Nagar, Choolaimedu",
+      "addressLocality": "Chennai",
+      "addressRegion": "Tamil Nadu",
+      "postalCode": "600094",
+      "addressCountry": "IN"
+     },
+     {
+      "@type": "PostalAddress",
+      "streetAddress": "1205, Park Place Tower, Sheikh Zayed Road",
+      "addressLocality": "Dubai",
+      "addressCountry": "AE"
+     }
+    ],
+    "sameAs": [
+     "https://www.linkedin.com/company/velozityglobal/",
+     "https://clutch.co/profile/velozity-global-solutions-india",
+     "https://www.trustpilot.com/review/velozityglobal.com",
+     "https://www.crunchbase.com/organization/velozity-global-solutions",
+     "https://www.instagram.com/velozityglobalsolutions/"
+    ]
+   },
+   "url": "https://www.velozityglobal.com/services/ai-agents/customer-support/"
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What can AI agents for customer support handle on their own?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Repeatable intents with clear rules: order and delivery status, account questions, policy answers, address changes, appointment rebooking, invoice copies and small refunds. Complaints, negotiations and anything outside the rules go to a person with a summary."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will the AI agent make up answers?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We ground every answer in your approved content and live data, and the agent is instructed to escalate when it cannot find a source. We also test it against real past tickets before launch and keep a log of wrong answers so they can be fixed at the source."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can it work inside Freshdesk, Zendesk or Zoho Desk?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The agent can read and update tickets through the helpdesk API, draft replies for agent approval, or reply automatically on selected intents. Custom helpdesks work too if they have an API or database we can connect to safely."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which languages can the support agent use?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "English, Hindi, Tamil, Telugu, Malayalam, Kannada, Arabic and mixed-language messages are all workable. Each additional language needs its own testing on your real conversations, which adds to the build effort."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How is this different from a chatbot?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A chatbot answers questions from a fixed set of content. A support agent also reads your systems and takes permitted actions, so it can resolve the ticket rather than describe the process. Our guide on AI agents vs chatbots covers when each one fits."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do we have to replace our support team?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Most teams use the agent to clear repetitive tickets and draft replies so their people spend time on complex and high-value customers. You decide which intents run automatically and which stay assisted."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long until a support agent is live?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A knowledge agent on chat and WhatsApp takes four to six weeks. An agent that takes actions in your order and ticket systems takes six to ten weeks, mostly for integration and testing."
+     }
+    }
+   ]
+  }
+ ],
+ "html": "<section class=\"pp-hero\"><div class=\"wrap\"><div class=\"pp-hero-text\">\n<div class=\"breadcrumbs\"><a href=\"/\">Home</a><span>/</span><a href=\"/services/\">Services</a><span>/</span><a href=\"/services/ai-agents/\">AI Agents</a><span>/</span><span aria-current=\"page\">Customer Support</span></div>\n<span class=\"eyebrow\"><i></i>AI Agents · Customer Support</span>\n<h1>AI agents for customer support that actually resolve tickets.</h1>\n<p class=\"pp-hero-outcome\">Most support bots deflect questions. The AI agents for customer support we build look up the order, check the policy, take the permitted action and close the ticket, on WhatsApp, web chat, email and phone. When a case needs a person, the agent hands it over with a summary so the customer never repeats themselves. Part of our <a href=\"/services/ai-agents/\">AI agent development</a> practice.</p>\n<div class=\"actions\"><a class=\"btn light\" href=\"/inquiry/?interest=AI%20Agents%20for%20Customer%20Support\">Get a quote <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a>\n<a class=\"btn ghost\" href=\"https://wa.me/918072064524?text=Hi%20Velozity,%20I%20am%20interested%20in%20AI%20Agents%20for%20Customer%20Support.\" target=\"_blank\" rel=\"noopener\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\" width=\"16\" height=\"16\" style=\"display:inline-block;vertical-align:middle;margin-right:6px\"><path d=\"M17.47 14.38c-.28-.14-1.65-.82-1.9-.91-.26-.1-.44-.14-.63.14-.19.28-.73.91-.89 1.1-.16.19-.33.21-.6.07-.28-.14-1.17-.43-2.23-1.37-.82-.74-1.38-1.65-1.54-1.93-.16-.28-.02-.43.12-.57.13-.13.28-.33.42-.5.14-.16.19-.28.28-.47.1-.19.05-.35-.02-.5-.07-.14-.63-1.52-.86-2.08-.23-.55-.46-.47-.63-.48h-.54c-.19 0-.5.07-.76.35-.26.28-1 .98-1 2.38s1.02 2.76 1.17 2.95c.14.19 2.01 3.07 4.88 4.3.68.3 1.21.47 1.63.6.68.22 1.3.19 1.79.12.55-.08 1.65-.67 1.88-1.33.23-.65.23-1.21.16-1.33-.07-.12-.26-.19-.54-.33zM12.05 21.5c-1.77 0-3.5-.48-5.02-1.38l-.36-.21-3.73.98.99-3.63-.24-.37A9.43 9.43 0 0 1 2.5 12.05C2.5 6.8 6.8 2.5 12.05 2.5c2.55 0 4.95 1 6.76 2.8a9.5 9.5 0 0 1 2.8 6.75c0 5.25-4.3 9.55-9.56 9.55zM12.05.5C5.7.5.5 5.7.5 12.05c0 2.05.54 4.05 1.56 5.82L.5 23.5l5.78-1.52a11.5 11.5 0 0 0 5.77 1.55C18.4 23.53 23.6 18.33 23.6 12.05 23.6 5.77 18.4.5 12.05.5z\"></path></svg>WhatsApp us</a></div>\n</div></div></section><section class=\"pp-audience\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Who it is for</span>\n<h2>Who uses AI agents in their support team.</h2></div>\n<ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Support managers with a queue full of “where is my order”, “how do I reset” and “what is your refund policy” tickets that take a human two minutes each and add up to whole shifts.</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>D2C brands, fintechs and SaaS companies whose customers expect WhatsApp replies at 11 pm, not an email auto-reply promising contact within 48 hours.</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Contact centres that want an agent-assist layer: suggested replies, policy lookups and auto-filled ticket fields for human agents, before handing anything fully to AI.</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Companies already on Freshdesk, Zendesk, Zoho Desk or a custom helpdesk who want AI inside the tool their team uses, not another inbox.</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Businesses serving customers in Hindi, Tamil, Telugu, Malayalam, Arabic or mixed English who cannot staff every language on every shift.</span></li></ul></div></section><section class=\"pp-problem\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>The problem</span>\n<h2>Why support bots frustrate customers.</h2></div>\n<div class=\"pp-problem-grid\"><div class=\"pp-pain\"><div class=\"pp-pain-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M10 18a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM16 16l6 6\"></path></svg></div><h3>They answer, but cannot act</h3><p>A bot that explains the refund policy but cannot check whether this order qualifies just sends the customer to a human anyway. Resolution needs read access to orders, accounts and tickets, plus permission to do a few safe things.</p></div><div class=\"pp-pain\"><div class=\"pp-pain-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM12 6v6l4 2\"></path></svg></div><h3>Handover loses the context</h3><p>When the bot gives up, the customer lands in a queue and a human asks for the order number again. Every repeated question costs patience and a little bit of the customer’s trust.</p></div><div class=\"pp-pain\"><div class=\"pp-pain-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z\"></path></svg></div><h3>Wrong answers stated with confidence</h3><p>A model without grounding invents a delivery date or a policy clause. In support, one invented refund promise creates a dispute that costs more than the ticket it saved.</p></div></div></div></section><section class=\"pp-features\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>What we build</span>\n<h2>What our customer support agents do.</h2></div>\n<div class=\"grid two\"><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 6c0-4 16-4 16 0s-16 4-16 0zM4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0\"></path></svg></span><h3>Answers grounded in your knowledge base</h3><p>The agent retrieves from your help centre, policy documents, product manuals and past resolved tickets, and replies only from approved sources. If it cannot find an answer, it says so and escalates rather than guessing. Read how this works in our guide to <a href=\"/blog/what-is-rag-in-ai-chatbots/\">RAG in AI chatbots</a>.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 2L3 14h9l-1 10 10-12h-9l1-10z\"></path></svg></span><h3>Actions, not just replies</h3><p>Within limits you set, the agent checks order and shipment status, resends invoices, updates addresses before dispatch, books service visits, raises replacement requests and issues refunds below a threshold. Anything above the threshold goes to an approval queue.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z\"></path></svg></span><h3>Every channel, one memory</h3><p>WhatsApp Business, website chat, Instagram DMs, email and phone share the same agent and the same customer history. A customer who emailed yesterday and messages on WhatsApp today is recognised. This builds on our <a href=\"/services/business-ai-automation/\">business AI automation</a> channels.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75\"></path></svg></span><h3>Handover with a summary</h3><p>When the agent escalates, your human agent gets the conversation, the customer record, what was already checked and the suggested next step. Angry customers, legal threats and high-value accounts are routed to people immediately.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z\"></path></svg></span><h3>Ticket triage and agent assist</h3><p>For email and form tickets, the agent classifies the intent, sets priority, fills the ticket fields and drafts a reply for a human to approve. Teams often start here, because nothing reaches the customer without review.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 3v18h18M7 15l4-5 4 3 6-8\"></path></svg></span><h3>Quality you can measure</h3><p>You see resolution rate, escalation reasons, wrong-answer reports and customer ratings per intent. Every conversation is traced, so when an answer is wrong you can see which source or step caused it and fix that, not just the prompt.</p></article></div></div></section><section class=\"pp-steps\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>How it works</span>\n<h2>How we roll out a support agent.</h2></div>\n<div class=\"pipeline\"><div><span>01</span><h3>Read the last three months of tickets</h3><p>We cluster your historical tickets by intent and measure volume and handling time. That shows which ten or fifteen intents are worth automating first and which should stay human.</p></div><div><span>02</span><h3>Build on the top intents</h3><p>We connect the knowledge base and the systems behind those intents, write the action rules and build the evaluation set from real tickets. You review the answers before any customer sees them.</p></div><div><span>03</span><h3>Agent assist, then autopilot</h3><p>The agent first drafts replies for your team inside the helpdesk. Once accuracy on each intent is proven, those intents switch to automatic replies while the rest stay assisted.</p></div><div><span>04</span><h3>Expand channels and intents</h3><p>We add WhatsApp, voice or new intents based on the escalation data. Monthly reviews show where the agent is failing and what to fix next.</p></div></div></div></section><section class=\"pp-pricing\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Pricing</span>\n<h2>What a customer support AI agent costs.</h2></div><div class=\"pp-pricing-grid\"><div class=\"pricing-tier\"><h3>Knowledge agent</h3><div class=\"tier-meta\"><strong>₹5–8 Lakhs</strong><span>4–6 weeks</span></div><p>Grounded answers on web chat and WhatsApp with clean handover.</p><ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Help centre and policy retrieval</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>WhatsApp Business and website chat</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Human handover with summary</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>English plus one Indian language</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Conversation analytics</span></li></ul></div><div class=\"pricing-tier\"><h3>Resolution agent</h3><div class=\"tier-meta\"><strong>₹8–25 Lakhs</strong><span>6–10 weeks</span></div><p>Takes actions in your order, billing and ticketing systems.</p><ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Order, account and ticket lookups</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Refunds, rebookings and updates within limits</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Helpdesk integration (Freshdesk, Zendesk, Zoho Desk or custom)</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Approval queue for high-risk actions</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Evaluation suite per intent</span></li></ul></div><div class=\"pricing-tier\"><h3>Omnichannel with voice</h3><div class=\"tier-meta\"><strong>₹25–50 Lakhs</strong><span>10–16 weeks</span></div><p>Chat, email and phone on one agent with shared memory.</p><ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Voice agent over your phone lines</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Email triage and drafting</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Multiple Indian languages</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Agent-assist panel for human staff</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Managed operations option</span></li></ul></div></div><p style=\"margin-top:20px;color:var(--muted);font-size:.92rem\">Model usage and messaging charges (for example WhatsApp conversation fees) are billed at cost on top. If you only need phone answering, our <a href=\"/products/ai-receptionist/\">AI Receptionist</a> is a faster, lower-cost starting point.</p></div></section><section class=\"pp-compare\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Comparison</span>\n<h2>Velozity support agents vs scripted chatbots.</h2></div>\n<div style=\"overflow-x:auto\"><table class=\"compare-table\"><thead><tr><th>Feature</th><th>Velozity</th><th>Typical alternatives</th></tr></thead><tbody><tr><td>Understands free text and mixed languages</td><td><strong>Yes, including Hinglish and Tanglish</strong></td><td>Keyword menus; fails off-script</td></tr><tr><td>Looks up live order or account data</td><td><strong>Yes, through your APIs</strong></td><td>Rarely; usually static FAQs</td></tr><tr><td>Takes actions such as refunds or rebooking</td><td><strong>Yes, within limits with approvals</strong></td><td>No</td></tr><tr><td>Handover to a human</td><td><strong>With summary and checks already done</strong></td><td>Customer starts again</td></tr><tr><td>Answers grounded in approved sources</td><td><strong>Yes, with source citations for your team</strong></td><td>Pre-written answers only</td></tr><tr><td>Measured accuracy per intent</td><td><strong>Yes, evaluation suite re-run on changes</strong></td><td>Not measured</td></tr></tbody></table></div></div></section><section class=\"pp-results\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Proof</span>\n<h2>Built on agents we already run.</h2></div>\n<div class=\"article-callout\"><h3>Conversations that end in an action, not a dead end.</h3><p>Our <a href=\"/products/ai-receptionist/\">AI Receptionist</a> answers calls in Hindi and English, books appointments against live calendars and sends a call summary on WhatsApp after every call; read the <a href=\"/case-studies/ai-receptionist-healthcare/\">healthcare case study</a>. Our <a href=\"/services/business-ai-automation/\">business AI automation</a> runs one AI assistant across WhatsApp, Instagram, Facebook, web chat and email with human handover. Support agents reuse the same channel, handover and CRM plumbing, so you are not paying for it to be invented again.</p>\n<a class=\"text-link\" href=\"/case-studies/ai-receptionist-healthcare/\">Read the case study <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></section><section class=\"pp-faq\"><div class=\"wrap\"><div class=\"faq-grid\"><div><span class=\"eyebrow\"><i></i>FAQ</span>\n<h2>AI agents for customer support — FAQs.</h2></div>\n<div class=\"faq-list\"><details><summary>What can AI agents for customer support handle on their own?<span>+</span></summary><p>Repeatable intents with clear rules: order and delivery status, account questions, policy answers, address changes, appointment rebooking, invoice copies and small refunds. Complaints, negotiations and anything outside the rules go to a person with a summary.</p></details><details><summary>Will the AI agent make up answers?<span>+</span></summary><p>We ground every answer in your approved content and live data, and the agent is instructed to escalate when it cannot find a source. We also test it against real past tickets before launch and keep a log of wrong answers so they can be fixed at the source.</p></details><details><summary>Can it work inside Freshdesk, Zendesk or Zoho Desk?<span>+</span></summary><p>Yes. The agent can read and update tickets through the helpdesk API, draft replies for agent approval, or reply automatically on selected intents. Custom helpdesks work too if they have an API or database we can connect to safely.</p></details><details><summary>Which languages can the support agent use?<span>+</span></summary><p>English, Hindi, Tamil, Telugu, Malayalam, Kannada, Arabic and mixed-language messages are all workable. Each additional language needs its own testing on your real conversations, which adds to the build effort.</p></details><details><summary>How is this different from a chatbot?<span>+</span></summary><p>A chatbot answers questions from a fixed set of content. A support agent also reads your systems and takes permitted actions, so it can resolve the ticket rather than describe the process. Our guide on <a href=\"/blog/ai-agents-vs-chatbots/\">AI agents vs chatbots</a> covers when each one fits.</p></details><details><summary>Do we have to replace our support team?<span>+</span></summary><p>No. Most teams use the agent to clear repetitive tickets and draft replies so their people spend time on complex and high-value customers. You decide which intents run automatically and which stay assisted.</p></details><details><summary>How long until a support agent is live?<span>+</span></summary><p>A knowledge agent on chat and WhatsApp takes four to six weeks. An agent that takes actions in your order and ticket systems takes six to ten weeks, mostly for integration and testing.</p></details></div></div></div></section><section class=\"pp-guides\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Related</span>\n<h2>Explore more.</h2></div><div class=\"grid two\"><a class=\"card\" href=\"/services/ai-agents/\"><h3>AI agent development</h3><p>Our full agent practice: frameworks, guardrails, evals and integrations.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: AI agent development</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card\" href=\"/blog/ai-agent-development-cost/\"><h3>AI agent development cost</h3><p>Build and running costs for AI agents in India.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: AI agent development cost</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card\" href=\"/blog/ai-agents-vs-chatbots/\"><h3>AI agents vs chatbots</h3><p>When an answer bot is enough and when you need an agent.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: AI agents vs chatbots</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card\" href=\"/services/ai-agents/voice/\"><h3>AI voice agents</h3><p>Take the same support agent onto your phone lines.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: AI voice agents</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a></div></div></section><section class=\"cta-section dark\"><div class=\"wrap cta-grid\"><div><span class=\"eyebrow\"><i></i>A conversation is a good place to start</span>\n<h2>Send us your top ticket types. <br><span>We will show what an agent can close.</span></h2>\n<p>Share a sample of anonymised tickets and your helpdesk setup. We will tell you which intents are worth automating and what it will cost.<br>Call us: <a href=\"tel:+918072064524\" style=\"color:#fff\">+91 80720 64524</a></p>\n<div class=\"actions\"><a class=\"btn light\" href=\"/contact/\">Talk to our team <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a>\n<a class=\"btn ghost\" href=\"/inquiry/?interest=AI%20Agents%20for%20Customer%20Support\">Send a project brief <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div>\n</div></section>"
+}

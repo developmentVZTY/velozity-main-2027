@@ -1,0 +1,61 @@
+{
+ "route": "/services/cloud-devops/",
+ "template": "page",
+ "meta": {
+  "title": "Cloud & DevOps Services India | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/services/cloud-devops/",
+  "tags": {
+   "viewport": "width=device-width,initial-scale=1",
+   "description": "Cloud architecture, migration, and DevOps automation on AWS, Azure, and GCP. Reduce costs, improve uptime, and ship faster with Velozity Global.",
+   "theme-color": "#faf9f5",
+   "og:title": "Cloud & DevOps Services India | Velozity Global",
+   "og:description": "Cloud architecture, migration, and DevOps automation on AWS, Azure, and GCP. Reduce costs, improve uptime, and ship faster with Velozity Global.",
+   "og:type": "website",
+   "og:url": "https://www.velozityglobal.com/services/cloud-devops/",
+   "robots": "index, follow",
+   "og:site_name": "Velozity Global Solutions",
+   "og:image": "https://www.velozityglobal.com/assets/brand/og-default.png",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Cloud & DevOps Services India | Velozity Global",
+   "twitter:description": "Cloud architecture, migration, and DevOps automation on AWS, Azure, and GCP. Reduce costs, improve uptime, and ship faster with Velozity Global.",
+   "twitter:image": "https://www.velozityglobal.com/assets/brand/og-default.png"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "WebPage",
+   "name": "Cloud & DevOps Services India",
+   "description": "Cloud architecture, migration, and DevOps automation on AWS, Azure, and GCP. Reduce costs, improve uptime, and ship faster with Velozity Global.",
+   "url": "https://www.velozityglobal.com/services/cloud-devops/",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Velozity Global"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Services",
+     "item": "https://www.velozityglobal.com/services/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Cloud & DevOps Services India"
+    }
+   ]
+  }
+ ],
+ "html": "<section class=\"page-hero\"><div class=\"wrap\"><div class=\"breadcrumbs\"><a href=\"/\">Home</a><span>/</span><a href=\"/services/\">Services</a><span>/</span><span aria-current=\"page\">Cloud &amp; DevOps</span></div><span class=\"eyebrow\"><i></i>Cloud &amp; DevOps</span><h1>Cloud and DevOps services. <br><span>Infrastructure that scales with you.</span></h1><p>Cloud architecture, CI/CD pipelines, and DevOps automation that keeps your team shipping and your systems running.</p><div class=\"actions\"><a class=\"btn\" href=\"/contact/\">Talk to our team<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn secondary\" href=\"/case-studies/\">See our work<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></section>\n<section class=\"section wrap detail-intro\"><div><span class=\"eyebrow\"><i></i>What we build</span><h2>Infrastructure that scales with you.</h2><p>From setting up your first cloud environment to managing complex multi-region architectures. We handle the infrastructure so your developers can focus on building product.</p></div></section>\n<section class=\"section dark\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Capabilities</span><h2>The detail behind the service.</h2></div><div class=\"grid two\"><article class=\"feature-card\"><span class=\"step-label\">01</span><h3>Cloud Architecture</h3><p>Right-sized infrastructure on AWS, Azure, or GCP. Designed for performance, security, and cost efficiency from day one.</p></article><article class=\"feature-card\"><span class=\"step-label\">02</span><h3>CI/CD &amp; Automation</h3><p>Automated build, test, and deployment pipelines. Ship multiple times a day with confidence using GitHub Actions, GitLab CI, or Jenkins.</p></article><article class=\"feature-card\"><span class=\"step-label\">03</span><h3>Container Orchestration</h3><p>Docker and Kubernetes for consistent, scalable deployments. Managed clusters with auto-scaling, monitoring, and self-healing.</p></article><article class=\"feature-card\"><span class=\"step-label\">04</span><h3>Monitoring &amp; Reliability</h3><p>Observability with Datadog, Grafana, or CloudWatch. Alerting, logging, and incident response that keeps your uptime high.</p></article></div></div></section>\n\n<section class=\"section cream-dark\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Related products</span><h2>Products we have built in this space.</h2></div><div class=\"grid two\"><a class=\"card \" href=\"/products/sitetrack/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2 11l10-9 10 9M5 9v13h14V9M9 22v-8h6v8\"></path></svg></span><h3>SiteTrack</h3><p>Construction site management platform. Progress tracking, worker management, material monitoring, and field reporting in one mobile-first tool.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: SiteTrack</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a></div></div></section>\n<section class=\"section wrap\"><div class=\"faq-grid\"><div><span class=\"eyebrow\"><i></i>Questions</span><h2>Before we begin.</h2></div><div class=\"faq-list\"><details><summary>What services does Velozity Global offer?<span>+</span></summary><p>We offer AI development and integration, custom software development, UI/UX design, and cloud/DevOps services. We also build and maintain our own products: JewelCRM, QuotationBox, AI Receptionist, and SiteTrack.</p></details><details><summary>What services does Velozity Global offer?<span>+</span></summary><p>We offer AI development and integration, custom software development, UI/UX design, and cloud/DevOps services. We also build and maintain our own products: JewelCRM, QuotationBox, AI Receptionist, and SiteTrack.</p></details><details><summary>Where is Velozity Global located?<span>+</span></summary><p>Our only headquarters is in Chennai, Tamil Nadu, India (No.43, Padmanaba Nagar, Choolaimedu), where our full engineering team works. We serve clients across India, the UAE (Dubai, Abu Dhabi), and the United States.</p></details></div></div></section>\n<section class=\"section wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Related guide</span><h2>Explore more.</h2></div><div class=\"grid two\"><a class=\"card\" href=\"/cloud-migration-services-india/\"><h3>Cloud Migration Services India</h3><p>AWS, Azure, GCP migration with zero downtime.</p><span class=\"card-link\">Read more<span class=\"sr-only\"> about Cloud Migration Services India</span></span></a></div></section><section class=\"cta-section dark\"><div class=\"wrap cta-grid\"><div><span class=\"eyebrow\"><i></i>A conversation is a good place to start</span><h2>Audit your cloud setup. <br><span>Let’s talk.</span></h2><p>Tell us what could work better.<br>We’ll help you find the intelligent way forward.</p><div class=\"actions\"><a class=\"btn light\" href=\"/contact/\">Talk to our team<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn ghost\" href=\"/contact/\">Send a project brief<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></div></section>"
+}

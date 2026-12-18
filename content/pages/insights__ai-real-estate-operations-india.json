@@ -1,0 +1,72 @@
+{
+ "route": "/insights/ai-real-estate-operations-india/",
+ "template": "page",
+ "meta": {
+  "title": "AI in Real Estate Operations in India | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/insights/ai-real-estate-operations-india/",
+  "tags": {
+   "viewport": "width=device-width,initial-scale=1",
+   "description": "How Indian real estate developers and brokers use AI for lead management, tenant communication, RERA compliance, and property operations automation.",
+   "robots": "index, follow",
+   "theme-color": "#faf9f5",
+   "og:title": "AI in Real Estate Operations India | Velozity Global",
+   "og:description": "How Indian real estate developers and brokers use AI for lead management, tenant communication, RERA compliance, and property operations automation.",
+   "og:type": "website",
+   "og:url": "https://www.velozityglobal.com/insights/ai-real-estate-operations-india/",
+   "og:site_name": "Velozity Global Solutions",
+   "og:image": "https://www.velozityglobal.com/assets/brand/og-default.png",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "AI in Real Estate Operations India | Velozity Global",
+   "twitter:description": "How Indian real estate developers and brokers use AI for lead management, tenant communication, RERA compliance, and property operations automation.",
+   "twitter:image": "https://www.velozityglobal.com/assets/brand/og-default.png"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "headline": "AI in Real Estate Operations in India | Velozity Global",
+   "description": "How Indian real estate developers and brokers use AI for lead management, tenant communication, RERA compliance, and property operations automation.",
+   "articleSection": "Construction & real estate",
+   "author": {
+    "@type": "Organization",
+    "name": "Velozity Global Solutions"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Velozity Global Solutions",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://www.velozityglobal.com/assets/brand/og-default.png"
+    }
+   },
+   "datePublished": "2026-09-23",
+   "dateModified": "2026-09-23",
+   "url": "https://www.velozityglobal.com/insights/ai-real-estate-operations-india/"
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Insights",
+     "item": "https://www.velozityglobal.com/insights/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "AI in Real Estate Operations in India"
+    }
+   ]
+  }
+ ],
+ "html": "<section class=\"article-hero\"><div class=\"wrap\"><div class=\"breadcrumbs\"><a href=\"/\">Home</a><span>/</span><a href=\"/insights/\">Insights</a><span>/</span><span aria-current=\"page\">Real Estate</span></div><span class=\"eyebrow\"><i></i>Real Estate · Velozity perspectives</span><h1>How AI is transforming real estate operations in India</h1><p>How Indian real estate developers and brokers use AI for lead management, tenant communication, RERA compliance, and property operations automation.</p><div class=\"article-meta\"><span class=\"author-mark\">V</span><span>Velozity Global Solutions<br><small>Engineering perspectives · 5 min read</small></span></div></div></section><section class=\"section wrap article-layout section-topless\"><aside><span class=\"small-label\">IN THIS ARTICLE</span><a href=\"#section-0\">Real estate is high-value, low-efficiency</a><a href=\"#section-1\">Lead management with AI</a><a href=\"#section-2\">Tenant and property operations</a><a href=\"#section-3\">Starting with one workflow</a><a class=\"text-link\" href=\"/insights/\">All insights<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></aside><article class=\"prose\"><div class=\"article-cover\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 4h6v6H4zM14 14h6v6h-6zM7 10v7h7M14 7h6M17 4v6\"></path></svg><span>Real Estate<br><b>Velozity perspectives.</b></span></div><h2 id=\"section-0\">Real estate is high-value, low-efficiency</h2><p>Indian real estate generates crores per transaction but runs on spreadsheets, WhatsApp groups, and manual follow-ups. A single broker manages 50-100 active leads across phone calls, site visits, and negotiations with no system connecting the dots.</p><p>Developers spend lakhs on digital advertising but lose leads because follow-up calls happen too late, inquiry forms are not triaged, and site visit scheduling is manual.</p><h2 id=\"section-1\">Lead management with AI</h2><p>AI-powered lead scoring analyses inquiry source, budget range, location preference, and engagement history to prioritise the leads most likely to convert. Sales teams focus on the top 20% instead of calling everyone.</p><p>Automatic follow-up sequences trigger WhatsApp messages, emails, and call reminders based on lead behaviour. A lead who viewed the pricing page twice gets a call within 10 minutes. A lead who downloaded the brochure gets a personalised WhatsApp message with virtual tour links.</p><p>Voice AI handles initial inquiry calls, qualifies leads with standard questions (budget, location, timeline), and books site visits on the sales team's calendar. No lead goes unanswered, even at 11 PM on a Sunday.</p><h2 id=\"section-2\">Tenant and property operations</h2><p>For commercial real estate and property management companies, AI automates tenant communication, maintenance request routing, lease renewal reminders, and rent collection follow-ups.</p><p>Document processing AI extracts key terms from lease agreements, rent escalation clauses, and maintenance contracts. RERA compliance documents are generated automatically from project data without manual compilation.</p><h2 id=\"section-3\">Starting with one workflow</h2><p>The highest-impact starting point for most real estate businesses is lead response time. If your average response to a new inquiry is more than 30 minutes, you are losing deals to competitors who respond faster.</p><p>Deploy an AI receptionist or chatbot that responds instantly to website and phone inquiries. Measure lead-to-site-visit conversion before and after. Most businesses see a 30-50% improvement in the first month.</p><div class=\"article-callout\"><h3>Related products</h3><p><a href=\"/products/realestate-os/\">Real Estate OS</a> · <a href=\"/products/ai-receptionist/\">AI Receptionist</a> · <a href=\"/products/telecalling-os/\">Telecalling OS</a></p></div><div class=\"article-callout\"><h3>Want AI for real estate?</h3><p>Velozity's Real Estate OS handles lead management, tenant comms, and RERA compliance for Indian developers and brokers.</p><a class=\"text-link\" href=\"/contact/\">Book a demo<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></article></section><section class=\"section cream-dark\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Keep exploring</span><h2>More from the engineering desk.</h2></div><div class=\"grid three\"><a class=\"resource-card\" href=\"/insights/designing-useful-voice-agents/\"><div class=\"resource-art editorial-art\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 5a3 3 0 0 1 6 0v7a3 3 0 0 1-6 0V5zM5 10v2a7 7 0 0 0 14 0v-2M12 19v3M8 22h8\"></path></svg><span>Velozity perspectives</span><div class=\"art-line\"></div></div><div class=\"resource-content\"><span class=\"small-label\">Voice AI · 3 min read</span><h3>A useful voice agent starts with the handoff</h3><p>Conversation design is about completing the next step.</p><span class=\"card-link\">Read the insight <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></div></a><a class=\"resource-card\" href=\"/insights/choose-your-first-ai-workflow/\"><div class=\"resource-art editorial-art\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM16 8l-3 5-5 3 3-5 5-3z\"></path></svg><span>Velozity perspectives</span><div class=\"art-line\"></div></div><div class=\"resource-content\"><span class=\"small-label\">Strategy · 3 min read</span><h3>How to choose your first AI workflow</h3><p>A practical way to move from ideas to a first project.</p><span class=\"card-link\">Read the insight <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></div></a><a class=\"resource-card\" href=\"/insights/make-ai-feedback-actionable/\"><div class=\"resource-art editorial-art\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2 12h5l3-8 4 16 3-8h5\"></path></svg><span>Velozity perspectives</span><div class=\"art-line\"></div></div><div class=\"resource-content\"><span class=\"small-label\">Operations · 3 min read</span><h3>Make AI feedback actionable</h3><p>How to turn model outputs into operational improvements.</p><span class=\"card-link\">Read the insight <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></div></a></div></div></section><div class=\"article-callout\" id=\"product-callout-ai-real-estate-operations-india\"><h3>Related product</h3><p>This guide relates to <a href=\"/products/realestate-os/\">Real Estate OS</a> — see how it works, pricing, and results.</p><a class=\"text-link\" href=\"/products/realestate-os/\">Explore Real Estate OS →</a></div><section class=\"cta-section dark\"><div class=\"wrap cta-grid\"><div><span class=\"eyebrow\"><i></i>A conversation is a good place to start</span><h2>Your next big idea. <br><span>Let's make it work.</span></h2><p>Tell us what could work better.<br>We'll help you find the intelligent way forward.</p><div class=\"actions\"><a class=\"btn light\" href=\"/contact/\">Talk to our team<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn ghost\" href=\"/inquiry/\">Send a project brief<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></div></section>"
+}

@@ -1,0 +1,123 @@
+{
+ "route": "/studio/guides/ai-perfume-ad/",
+ "template": "guide",
+ "meta": {
+  "title": "How to Make a Luxury AI Perfume Ad | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/studio/guides/ai-perfume-ad/",
+  "tags": {
+   "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+   "description": "How to make a luxury AI perfume ad step by step: find one idea, keep the bottle exact, prompt each shot and edit so it never looks generated.",
+   "robots": "index, follow, max-image-preview:large",
+   "og:type": "article",
+   "og:site_name": "Velozity Global",
+   "og:title": "How to Make a Luxury AI Perfume Ad That Doesn't Look Like AI Slop",
+   "og:description": "How to make a luxury AI perfume ad step by step: find one idea, keep the bottle exact, prompt each shot and edit so it never looks generated.",
+   "og:url": "https://www.velozityglobal.com/studio/guides/ai-perfume-ad/",
+   "og:image": "https://www.velozityglobal.com/studio/assets/og/ai-perfume-ad.jpg",
+   "og:image:width": "1200",
+   "og:image:height": "630",
+   "og:image:alt": "How to Make a Luxury AI Perfume Ad That Doesn't Look Like AI Slop",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "How to Make a Luxury AI Perfume Ad That Doesn't Look Like AI Slop",
+   "twitter:description": "How to make a luxury AI perfume ad step by step: find one idea, keep the bottle exact, prompt each shot and edit so it never looks generated.",
+   "twitter:image": "https://www.velozityglobal.com/studio/assets/og/ai-perfume-ad.jpg",
+   "theme-color": "#0A0A0B"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "BlogPosting",
+   "headline": "How to Make a Luxury AI Perfume Ad That Doesn't Look Like AI Slop",
+   "description": "How to make a luxury AI perfume ad step by step: find one idea, keep the bottle exact, prompt each shot and edit so it never looks generated.",
+   "datePublished": "2026-12-07",
+   "dateModified": "2026-12-07",
+   "mainEntityOfPage": "https://www.velozityglobal.com/studio/guides/ai-perfume-ad/",
+   "keywords": "ai perfume ad",
+   "image": "https://www.velozityglobal.com/studio/assets/og/ai-perfume-ad.jpg",
+   "author": {
+    "@type": "Organization",
+    "name": "Velozity Global"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Velozity Global",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://www.velozityglobal.com/studio/assets/brand/velozity-icon-512.png"
+    }
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/studio/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://www.velozityglobal.com/studio/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "How to Make a Luxury AI Perfume Ad That Doesn't Look Like AI Slop",
+     "item": "https://www.velozityglobal.com/studio/guides/ai-perfume-ad/"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Can AI make a perfume ad that looks genuinely luxurious?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, if it starts from a specific idea, keeps the real bottle composited in, holds a tight palette and has proper sound design. The generic look comes from vague prompts and over-editing, not from AI itself."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why does my perfume bottle look wrong in AI videos?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Glass, liquids and embossed logos are among the hardest things for AI models to render consistently. The reliable fix is to generate the scene and composite photos or a 3D model of your real bottle into it."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should I use an AI model (person) in my fragrance ad?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Partial figures like hands, hair and silhouettes work well with AI. Full faces are where viewers are most critical, so many brands use a real model for those shots and AI for the worlds around them. Never generate a lookalike of a real person."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long should an AI perfume ad be?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "For paid social, 6 to 15 seconds. For a launch film on your website or YouTube, 20 to 30 seconds can work, as long as every shot earns its place."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need to disclose that my perfume ad uses AI?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Platforms including Meta, TikTok and YouTube have rules on labelling realistic AI-generated content, and they change regularly. Check each platform's current advertising policy before launching."
+     }
+    }
+   ]
+  }
+ ],
+ "html": "<header class=\"wrap post-head\">\n      <div class=\"post-head__inner\">\n        <ol class=\"crumbs\"><li><a href=\"/studio/\">Home</a></li><li><a href=\"/studio/guides/\">Guides</a></li><li>AI Video</li></ol>\n        <span class=\"chip-cat\">AI Video</span>\n        <h1 class=\"post-title\">How to Make a Luxury AI Perfume Ad That Doesn't Look Like AI Slop</h1>\n        <p class=\"post-dek\">Fragrance is the category AI should be best at, and the one where it most often looks cheap. Here's how we make AI perfume films that feel like they cost a fortune.</p>\n        <div class=\"post-meta\">\n          <span class=\"post-meta__by\"><img src=\"/studio/assets/brand/velozity-icon-512.png\" alt=\"\" width=\"34\" height=\"34\">Velozity Global Studio</span>\n          <span>Updated 7 December 2026</span>\n          <span>7 min read</span>\n        </div>\n      </div>\n      <div class=\"post-hero\">\n        <div class=\"post-hero__bg\" style=\"background-image:url('../../assets/video/posters/tangerine-boy-perfume-film.webp')\"></div>\n        <video src=\"/studio/assets/video/tangerine-boy-perfume-film.mp4\" poster=\"/studio/assets/video/posters/tangerine-boy-perfume-film.webp\" muted=\"\" loop=\"\" playsinline=\"\" preload=\"metadata\" data-autoplay=\"\" width=\"720\" height=\"1280\"></video>\n        <span class=\"post-hero__label\">A fragrance film set in a sunlit citrus world, built around the real bottle</span>\n      </div>\n    </header>\n    <div class=\"wrap post-layout\">\n      <nav class=\"toc\" aria-label=\"On this page\">\n        <p class=\"toc__title\">On this page</p>\n        <ol><li><a href=\"#why-ai-perfume-ads-look-cheap\">Why AI perfume ads look cheap</a></li><li><a href=\"#step-1-find-the-one-idea\">Step 1: find the one idea</a></li><li><a href=\"#step-2-protect-the-bottle\">Step 2: protect the bottle</a></li><li><a href=\"#step-3-build-styleframes-first\">Step 3: build styleframes first</a></li><li><a href=\"#step-4-prompt-shot-by-shot\">Step 4: prompt shot by shot</a></li><li><a href=\"#step-5-be-careful-with-people\">Step 5: be careful with people</a></li><li><a href=\"#step-6-edit-like-a-fragrance-film-not-a-showreel\">Step 6: edit like a fragrance film, not a showreel</a></li><li><a href=\"#step-7-spend-on-sound\">Step 7: spend on sound</a></li><li><a href=\"#step-8-make-the-versions\">Step 8: make the versions</a></li><li><a href=\"#a-short-checklist-before-you-approve\">A short checklist before you approve</a></li><li><a href=\"#frequently-asked-questions\">Frequently asked questions</a></li></ol>\n        <div class=\"toc__progress\" aria-hidden=\"true\"><i></i></div>\n      </nav>\n      <article class=\"prose\" id=\"article\">\n        \n        <p>Picture it. A bottle on black volcanic sand. Gold liquid spirals upward. A woman in silk turns her head in slow motion. Petals. Smoke. A drone shot over the sea. Fifteen seconds, beautifully lit, and the top comment says \"AI slop\".</p>\n<p>The problem with most AI perfume ads isn't the technology. It's that they're made of the average of every perfume ad ever made, because that's what the model gives you when you don't tell it something specific. Fragrance should be the perfect category for AI: you can't smell through a screen, so you sell a world, and AI can build any world. Here's how to make an <strong>AI perfume ad</strong> that feels considered, expensive and yours.</p>\n<h2 id=\"why-ai-perfume-ads-look-cheap\">Why AI perfume ads look cheap</h2>\n<p>Before the how-to, the tells. If your film has three or more of these, viewers will clock it.</p>\n<ul>\n<li><strong>Generic luxury.</strong> Silk, gold, smoke, petals, black backgrounds. All at once.</li>\n<li><strong>The drifting bottle.</strong> The cap changes shape between shots, the label shimmers, the glass thickens.</li>\n<li><strong>The perfect, empty face.</strong> A generated model with poreless skin and no expression.</li>\n<li><strong>Nothing happens.</strong> Twelve slow-motion shots with no idea connecting them.</li>\n<li><strong>Stock-library sound.</strong> A swelling cinematic track that could sit under any ad.</li>\n<li><strong>Too many effects.</strong> Particles, lens flares and glows layered until nothing is in focus.</li>\n</ul>\n<p>Every step below is designed to remove one of these.</p>\n<h2 id=\"step-1-find-the-one-idea\">Step 1: find the one idea</h2>\n<p>Start from the scent, not the visuals. Take the note pyramid and the story the perfumer tells, and find one image that captures it. Not a mood board of twenty. One.</p>\n<p>Some examples of what we mean:</p>\n<ul>\n<li>A citrus scent with a bitter edge: <em>a single orange being peeled in harsh noon light, the zest spraying in slow motion.</em></li>\n<li>A smoky vetiver: <em>a bottle standing in a field just after a grass fire, embers still glowing.</em></li>\n<li>A clean musk: <em>white sheets on a line, wind, the bottle on a stone wall beside them.</em></li>\n</ul>\n<p>Each of those is specific. You could only make that film for that scent. That specificity is the entire difference between luxury and slop. If you're still defining what the fragrance stands for, our guide to <a href=\"/studio/guides/fragrance-branding/\">fragrance branding</a> helps.</p>\n<figure class=\"media\"><div class=\"media__frame\"><img src=\"/studio/assets/work/full/crimson-beauty-16.webp\" alt=\"Hands Off for Contraband\" width=\"736\" height=\"1104\" loading=\"lazy\"></div><figcaption><strong>A fragrance product ad.</strong> One bold idea and a strict palette, with the bottle shown exactly as it is.</figcaption></figure>\n<h2 id=\"step-2-protect-the-bottle\">Step 2: protect the bottle</h2>\n<p>Perfume bottles are the hardest objects for AI. Glass, liquid inside glass, metal caps, embossed logos: all the things models get wrong. Don't fight that with prompts. Plan around it.</p>\n<ol>\n<li><strong>Photograph the real bottle properly.</strong> Front, back, three-quarter, top, on a neutral background, with and without the cap. If your packaging designer has a 3D file, get it.</li>\n<li><strong>Decide which shots show the bottle in detail.</strong> Usually two or three. Those get the real bottle composited in.</li>\n<li><strong>Let the other shots be about the world.</strong> No bottle, or the bottle soft and small in frame.</li>\n<li><strong>Match the light.</strong> When the real bottle goes into a generated scene, reflections and shadows must match the scene's light direction. This is where most of the craft is.</li>\n</ol>\n<p>The technique is covered in more depth in our <a href=\"/studio/guides/ai-cgi-product-video/\">AI CGI product video guide</a>.</p>\n<h2 id=\"step-3-build-styleframes-first\">Step 3: build styleframes first</h2>\n<p>Before anything moves, make still frames of your four to six key moments. Lock three things in them:</p>\n<ul>\n<li><strong>Palette.</strong> Two or three colours, drawn from the bottle and juice. Not everything gold.</li>\n<li><strong>Light.</strong> One time of day and one direction, kept across the whole film.</li>\n<li><strong>Lens.</strong> Decide if this is a long-lens, compressed, voyeuristic film or a wide, immersive one. Mixing both looks like stock.</li>\n</ul>\n<p>Approve the styleframes, then generate motion from them. It's the cheapest stage to change your mind.</p>\n<h2 id=\"step-4-prompt-shot-by-shot\">Step 4: prompt shot by shot</h2>\n<p>Write one prompt per shot, each three to eight seconds long. Describe the camera like a cinematographer and the light like a gaffer. Here's a shot from the citrus idea above:</p>\n<div class=\"prompt\"><div class=\"prompt__bar\"><span><b>●</b> Prompt</span><button type=\"button\" class=\"prompt__copy\">Copy prompt</button></div><pre><code>Shot 2 of 5. Close-up of hands peeling a ripe Seville orange in harsh midday sun on a white stone terrace.\nCamera: 85mm lens look, slight handheld drift, shallow depth of field, slow motion at the moment of the peel.\nLight: hard overhead sun, deep crisp shadows, warm bounce from the stone.\nMotion: the peel tears, a fine mist of zest oil sprays outward and catches the light.\nStyle: European fragrance commercial shot on 35mm film, natural grain, restrained grade, bitter-orange and chalk-white palette.\nConstraints: no bottle in this shot, no text, no faces, hands look natural with correct fingers, 9:16 vertical, 5 seconds.\n</code></pre></div>\n<p>And the bottle shot that follows it, generated as a plate for the real bottle to be composited into:</p>\n<div class=\"prompt\"><div class=\"prompt__bar\"><span><b>●</b> Prompt</span><button type=\"button\" class=\"prompt__copy\">Copy prompt</button></div><pre><code>Shot 3 of 5. A white stone wall ledge in harsh midday sun, a cut orange half beside an empty space where a bottle will stand.\nCamera: locked off, eye level, 50mm lens look, gentle slow push-in.\nLight: hard sun from top left, crisp shadow falling to the right, warm bounce.\nMotion: a few drops of juice slide down the orange, heat shimmer in the background, nothing else moves.\nStyle: matches shot 2, 35mm film grain, restrained grade.\nConstraints: no bottle, no text, no logos, leave clear space centre-frame, 9:16 vertical, 4 seconds.\n</code></pre></div>\n<p>Generating the plate empty and adding the real bottle afterwards is far more reliable than asking the model to draw the bottle.</p>\n<h2 id=\"step-5-be-careful-with-people\">Step 5: be careful with people</h2>\n<p>Fragrance has a long tradition of faces, and AI faces are where viewers are least forgiving. Our advice:</p>\n<ul>\n<li><strong>Prefer partial figures.</strong> Hands, a shoulder, hair moving, a silhouette. They carry emotion without inviting scrutiny.</li>\n<li><strong>If you need a face, consider a real one.</strong> A half-day shoot with one model, combined with AI worlds, often looks more expensive than a fully generated film.</li>\n<li><strong>Never generate a lookalike</strong> of a real person. Likeness rights apply, and the backlash is worse than the legal risk.</li>\n</ul>\n<h2 id=\"step-6-edit-like-a-fragrance-film-not-a-showreel\">Step 6: edit like a fragrance film, not a showreel</h2>\n<p>This is where most AI perfume ads fall apart. You've generated forty beautiful clips and you want to use them all. Don't.</p>\n<ul>\n<li><strong>Five to seven shots</strong> for a 15-second film. Each one earns its place.</li>\n<li><strong>Let shots breathe.</strong> Luxury is slow. Hold on the bottle longer than feels comfortable.</li>\n<li><strong>Cut on motion.</strong> The zest spray cuts to the drip on the orange; the movement carries the eye.</li>\n<li><strong>One title, at the end.</strong> Brand, scent name, maybe one line. No feature lists.</li>\n</ul>\n<figure class=\"media\"><div class=\"media__frame\"><img src=\"/studio/assets/work/full/amber-fragrance-01.webp\" alt=\"The Lineup for Stronger With You\" width=\"736\" height=\"981\" loading=\"lazy\"></div><figcaption><strong>A fragrance line-up carousel.</strong> The same discipline applies to stills: one palette, one light, the bottles exact.</figcaption></figure>\n<h2 id=\"step-7-spend-on-sound\">Step 7: spend on sound</h2>\n<p>If you only upgrade one thing, make it this. Real fragrance commercials sound expensive: close, textured, specific. The tear of orange peel, the tap of glass on stone, wind, a single sustained note. Stock \"epic\" music is the fastest route to looking like AI slop. Commission a short original track or choose something sparse, and build the sound design shot by shot.</p>\n<aside class=\"cta-inline\"><div><p class=\"cta-inline__t\">Want this made for your brand?</p><p class=\"cta-inline__s\">Tell us what you're launching. You'll get ideas, a timeline and a quote within one business day.</p></div><a class=\"btn\" href=\"/studio/#contact\" data-open-brief=\"\">Get a quote <span class=\"btn__arrow\" aria-hidden=\"true\">→</span></a></aside>\n<h2 id=\"step-8-make-the-versions\">Step 8: make the versions</h2>\n<p>Once the hero film is locked, make:</p>\n<ul>\n<li>a <strong>6-second</strong> version (one world shot, the bottle, the name) for ads and teasers</li>\n<li>a <strong>4:5</strong> reframe for feed</li>\n<li>a <strong>16:9</strong> version for your website and YouTube</li>\n<li><strong>stills</strong> from the styleframes for carousels and product pages, which pairs naturally with good product key visuals</li>\n</ul>\n<p>Label AI-generated elements according to each platform's current policy before you publish.</p>\n<h2 id=\"a-short-checklist-before-you-approve\">A short checklist before you approve</h2>\n<ul>\n<li>Does the film only make sense for this scent?</li>\n<li>Is the bottle identical in every shot it appears in?</li>\n<li>Is the palette two or three colours, not ten?</li>\n<li>Are there fewer than eight shots?</li>\n<li>Would the sound make you look up from your phone?</li>\n<li>Is there anything a viewer might call \"creepy\"? Cut it.</li>\n</ul>\n<p>If you'd like us to build a fragrance film from your bottle, we make these regularly. Have a look at <a href=\"/studio/#work\">our work</a> and send us the scent's story.</p>\n<h2 id=\"frequently-asked-questions\">Frequently asked questions</h2><div class=\"faq\"><details><summary>Can AI make a perfume ad that looks genuinely luxurious?</summary><div class=\"faq__a\"><p>Yes, if it starts from a specific idea, keeps the real bottle composited in, holds a tight palette and has proper sound design. The generic look comes from vague prompts and over-editing, not from AI itself.</p></div></details><details><summary>Why does my perfume bottle look wrong in AI videos?</summary><div class=\"faq__a\"><p>Glass, liquids and embossed logos are among the hardest things for AI models to render consistently. The reliable fix is to generate the scene and composite photos or a 3D model of your real bottle into it.</p></div></details><details><summary>Should I use an AI model (person) in my fragrance ad?</summary><div class=\"faq__a\"><p>Partial figures like hands, hair and silhouettes work well with AI. Full faces are where viewers are most critical, so many brands use a real model for those shots and AI for the worlds around them. Never generate a lookalike of a real person.</p></div></details><details><summary>How long should an AI perfume ad be?</summary><div class=\"faq__a\"><p>For paid social, 6 to 15 seconds. For a launch film on your website or YouTube, 20 to 30 seconds can work, as long as every shot earns its place.</p></div></details><details><summary>Do I need to disclose that my perfume ad uses AI?</summary><div class=\"faq__a\"><p>Platforms including Meta, TikTok and YouTube have rules on labelling realistic AI-generated content, and they change regularly. Check each platform's current advertising policy before launching.</p></div></details></div>\n        <div class=\"author\"><img src=\"/studio/assets/brand/velozity-icon-512.png\" alt=\"\" width=\"54\" height=\"54\"><p><b>Written by the Velozity Global studio</b>Designers, editors and AI video producers who make launch videos, product ads, carousels and brand identities for brands that move fast.</p></div>\n      </article>\n      <aside class=\"side-cta\" aria-label=\"Work with us\">\n        <span class=\"chip-cat\">Work with us</span>\n        <h3>Get AI video and design made for your brand</h3>\n        <p>Launch videos, AI product films, carousels and brand identities, made by hand, with AI, or both.</p>\n        <ul><li>Reply within one business day</li><li>Ideas, timeline and a quote</li><li>AI and non-AI production</li></ul>\n        <a class=\"btn btn--accent\" href=\"/studio/#contact\" data-open-brief=\"\">Start a project <span class=\"btn__arrow\" aria-hidden=\"true\">→</span></a>\n      </aside>\n    </div>\n    <section class=\"related\" aria-labelledby=\"rel-title\">\n      <div class=\"wrap\">\n        <div class=\"related__head\"><h2 id=\"rel-title\">Keep reading</h2><a class=\"btn btn--ghost btn--sm\" href=\"/studio/guides/\">All guides</a></div>\n        <div class=\"post-cards\"><a class=\"post-card\" href=\"/studio/guides/ai-video-production-agency/\" data-cat=\"AI Video\" data-text=\"should you hire an ai video production agency, build in-house or diy? ai video production agency, in-house team or diy tools? a practical way to choose based on volume, quality bar, skills and how fast you need ads live. ai video production agency ai video\">\n        <div class=\"post-card__img\"><img src=\"/studio/assets/video/posters/brand-square-they-built-stories.webp\" alt=\"\" width=\"480\" height=\"853\" loading=\"lazy\"></div>\n        <div class=\"post-card__body\">\n          <span class=\"post-card__cat\">AI Video</span>\n          <h3>Should You Hire an AI Video Production Agency, Build In-House or DIY?</h3>\n          <p>AI video production agency, in-house team or DIY tools? A practical way to choose based on volume, quality bar, skills and how fast you need ads live.</p>\n          <span class=\"post-card__meta\">7 min read</span>\n        </div>\n      </a><a class=\"post-card\" href=\"/studio/guides/ai-ad-disclosure-meta-tiktok/\" data-cat=\"AI Video\" data-text=\"ai ad labels on meta, tiktok and youtube: a brand-safety rulebook for 2027 ai ad disclosure on meta, tiktok and youtube, plus google ads and the eu ai act. what triggers a label, where it shows and a pre-flight checklist for brands. ai ad disclosure meta tiktok ai video\">\n        <div class=\"post-card__img\"><img src=\"/studio/assets/work/thumb/ember-campaigns-03.webp\" alt=\"\" width=\"480\" height=\"600\" loading=\"lazy\"></div>\n        <div class=\"post-card__body\">\n          <span class=\"post-card__cat\">AI Video</span>\n          <h3>AI Ad Labels on Meta, TikTok and YouTube: A Brand-Safety Rulebook for 2027</h3>\n          <p>AI ad disclosure on Meta, TikTok and YouTube, plus Google Ads and the EU AI Act. What triggers a label, where it shows and a pre-flight checklist for brands.</p>\n          <span class=\"post-card__meta\">8 min read</span>\n        </div>\n      </a><a class=\"post-card\" href=\"/studio/guides/ai-cgi-product-video/\" data-cat=\"AI Video\" data-text=\"ai cgi product videos: studio-grade 3d looks without a 3d budget how an ai cgi product video gets the glossy 3d look for beauty, fragrance and gadget brands, where ai falls short of true 3d, and the hybrid workflow. ai cgi product video ai video\">\n        <div class=\"post-card__img\"><img src=\"/studio/assets/video/posters/sony-alpha-camera-reveal.webp\" alt=\"\" width=\"480\" height=\"853\" loading=\"lazy\"></div>\n        <div class=\"post-card__body\">\n          <span class=\"post-card__cat\">AI Video</span>\n          <h3>AI CGI Product Videos: Studio-Grade 3D Looks Without a 3D Budget</h3>\n          <p>How an AI CGI product video gets the glossy 3D look for beauty, fragrance and gadget brands, where AI falls short of true 3D, and the hybrid workflow.</p>\n          <span class=\"post-card__meta\">6 min read</span>\n        </div>\n      </a></div>\n      </div>\n    </section>\n    <section class=\"end-cta\">\n      <div class=\"wrap\">\n        <h2>Ready to <em>launch</em> something people actually watch?</h2>\n        <p>AI video, videography and design for launches, products and feeds. Tell us what you're building.</p>\n        <a class=\"btn btn--accent\" href=\"/studio/#contact\" data-open-brief=\"\">Start a project <span class=\"btn__arrow\" aria-hidden=\"true\">→</span></a>\n      </div>\n    </section>"
+}

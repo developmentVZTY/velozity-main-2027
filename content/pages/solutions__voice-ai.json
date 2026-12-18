@@ -1,0 +1,87 @@
+{
+ "route": "/solutions/voice-ai/",
+ "template": "page",
+ "meta": {
+  "title": "Voice AI & Conversational AI Solutions | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/solutions/voice-ai/",
+  "tags": {
+   "viewport": "width=device-width,initial-scale=1",
+   "description": "Voice AI and conversational AI solutions that answer callers, book appointments and route them to the right person, connected to your business tools.",
+   "robots": "index, follow",
+   "theme-color": "#faf9f5",
+   "og:title": "Voice & conversational AI | Velozity Global",
+   "og:description": "Voice AI and conversational AI solutions that answer callers, book appointments and route them to the right person, connected to your business tools.",
+   "og:type": "website",
+   "og:url": "https://www.velozityglobal.com/solutions/voice-ai/",
+   "og:site_name": "Velozity Global Solutions",
+   "og:image": "https://www.velozityglobal.com/assets/brand/og-default.png",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Voice & conversational AI | Velozity Global",
+   "twitter:description": "Voice AI and conversational AI solutions that answer callers, book appointments and route them to the right person, connected to your business tools.",
+   "twitter:image": "https://www.velozityglobal.com/assets/brand/og-default.png"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "WebPage",
+   "name": "Voice & conversational AI",
+   "description": "Voice AI and conversational AI solutions that answer callers, book appointments and route them to the right person, connected to your business tools.",
+   "url": "https://www.velozityglobal.com/solutions/voice-ai/",
+   "dateModified": "2026-09-22",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Velozity Global Solutions"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "name": "Voice & conversational AI",
+   "description": "Voice AI and conversational AI solutions that answer callers, book appointments and route them to the right person, connected to your business tools.",
+   "provider": {
+    "@type": "Organization",
+    "name": "Velozity Global Solutions"
+   },
+   "url": "https://www.velozityglobal.com/solutions/voice-ai/"
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "AI solutions",
+     "item": "https://www.velozityglobal.com/solutions/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Voice & conversational AI"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Can the same workflow support voice and chat?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Shared orchestration can serve multiple channels while adapting the experience to each channel."
+     }
+    }
+   ]
+  }
+ ],
+ "html": "<section class=\"page-hero\"><div class=\"wrap\"><div class=\"breadcrumbs\"><a href=\"/\">Home</a><span>/</span><a href=\"/solutions/\">AI solutions</a><span>/</span><span aria-current=\"page\">Voice &amp; conversational AI</span></div><span class=\"eyebrow\"><i></i>Voice &amp; conversational AI</span><h1>Voice and conversational AI. <br><span>Every conversation, connected to action.</span></h1><p>Help callers get answers, book appointments, and reach the right person through natural conversations connected to your business tools.</p><div class=\"actions\"><a class=\"btn\" href=\"/contact/\">Talk to our team<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn secondary\" href=\"/use-cases/\">Explore use cases<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></section><p class=\"answer-summary wrap\">Help callers get answers, book appointments, and reach the right person through natural conversations connected to your business tools.</p><p class=\"last-updated wrap\">Last updated: 2026-09-22</p><section class=\"section wrap detail-intro\"><div><span class=\"eyebrow\"><i></i>The opportunity</span><h2>Build around the work. <br><span>Not just the technology.</span></h2><p>Callers should not have to repeat their story at every handoff. A useful voice experience keeps context, completes the permitted task, and knows when your team should step in.</p><ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Voice and chat journeys</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Tool and CRM integrations</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Human escalation</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Conversation review</span></li></ul></div><div class=\"visual-stage\"><div class=\"voice-preview\"><div class=\"preview-title\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 5a3 3 0 0 1 6 0v7a3 3 0 0 1-6 0V5zM5 10v2a7 7 0 0 0 14 0v-2M12 19v3M8 22h8\"></path></svg><b>Conversation workspace</b><span class=\"badge\">Illustrative</span></div><div class=\"voice-circle\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 5a3 3 0 0 1 6 0v7a3 3 0 0 1-6 0V5zM5 10v2a7 7 0 0 0 14 0v-2M12 19v3M8 22h8\"></path></svg></div><div class=\"waveform\" aria-hidden=\"true\"><i style=\"--h:10px;--delay:0s\"></i><i style=\"--h:21.7200187420066px;--delay:-0.09s\"></i><i style=\"--h:39.71022005390316px;--delay:-0.18s\"></i><i style=\"--h:37.61491686720224px;--delay:-0.27s\"></i><i style=\"--h:18.503733259193964px;--delay:-0.36s\"></i><i style=\"--h:10.374597988351624px;--delay:-0.44999999999999996s\"></i><i style=\"--h:25.136713270997618px;--delay:-0.54s\"></i><i style=\"--h:41.16354563409779px;--delay:-0.63s\"></i><i style=\"--h:34.975748118835654px;--delay:-0.72s\"></i><i style=\"--h:15.638458581537964px;--delay:-0.8099999999999999s\"></i><i style=\"--h:11.480851496796861px;--delay:-0.8999999999999999s\"></i><i style=\"--h:28.593830983995492px;--delay:-0.99s\"></i><i style=\"--h:41.90684200294105px;--delay:-1.08s\"></i><i style=\"--h:31.91629222181072px;--delay:-1.17s\"></i><i style=\"--h:13.25836047532923px;--delay:-1.26s\"></i><i style=\"--h:13.266960482976895px;--delay:-1.3499999999999999s\"></i><i style=\"--h:31.929493213402264px;--delay:-1.44s\"></i><i style=\"--h:41.90530449486818px;--delay:-1.53s\"></i><i style=\"--h:28.579807429186964px;--delay:-1.6199999999999999s\"></i><i style=\"--h:11.474886435900874px;--delay:-1.71s\"></i><i style=\"--h:15.649290842741754px;--delay:-1.7999999999999998s\"></i><i style=\"--h:34.9875084140984px;--delay:-1.89s\"></i><i style=\"--h:41.15900510330812px;--delay:-1.98s\"></i><i style=\"--h:25.122523802399712px;--delay:-2.07s\"></i><i style=\"--h:10.371547186683811px;--delay:-2.16s\"></i><i style=\"--h:18.516290556046823px;--delay:-2.25s\"></i><i style=\"--h:37.62468579326775px;--delay:-2.34s\"></i><i style=\"--h:39.70288910960916px;--delay:-2.4299999999999997s\"></i><i style=\"--h:21.706327777918453px;--delay:-2.52s\"></i><i style=\"--h:10.000006310581337px;--delay:-2.61s\"></i><i style=\"--h:21.733713082241003px;--delay:-2.6999999999999997s\"></i><i style=\"--h:39.71754018326483px;--delay:-2.79s\"></i><i style=\"--h:37.605138779027065px;--delay:-2.88s\"></i><i style=\"--h:18.491181875566255px;--delay:-2.9699999999999998s\"></i><i style=\"--h:10.377661115690726px;--delay:-3.06s\"></i><i style=\"--h:25.150903420575606px;--delay:-3.15s\"></i><i style=\"--h:41.16807420353897px;--delay:-3.2399999999999998s\"></i><i style=\"--h:34.96398074329936px;--delay:-3.33s\"></i><i style=\"--h:15.627634493752954px;--delay:-3.42s\"></i><i style=\"--h:11.486828010726317px;--delay:-3.51s\"></i><i style=\"--h:28.60785249273129px;--delay:-3.5999999999999996s\"></i><i style=\"--h:41.90836696333638px;--delay:-3.69s\"></i><i style=\"--h:31.903086563313813px;--delay:-3.78s\"></i><i style=\"--h:13.249770518575637px;--delay:-3.8699999999999997s\"></i><i style=\"--h:13.275570534734788px;--delay:-3.96s\"></i></div><div class=\"chat-bubble incoming\">I'd like to arrange a site visit.</div><div class=\"chat-bubble outgoing\">Of course. Which property would you like to see?</div><div class=\"preview-foot\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg> Context stays with the conversation</div></div></div></section><section class=\"section dark\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Designed for the complete workflow</span><h2>The capability is in the details.</h2></div><div class=\"grid two\"><article class=\"feature-card\"><span class=\"step-label\">01</span><h3>Natural dialogue</h3><p>Design multi-turn conversations around real questions, follow-ups, and interruptions.</p></article><article class=\"feature-card\"><span class=\"step-label\">02</span><h3>Useful actions</h3><p>Connect appointment systems, customer records, enquiry flows, and service requests.</p></article><article class=\"feature-card\"><span class=\"step-label\">03</span><h3>Conversation intelligence</h3><p>Produce structured summaries and useful outcome tags after each interaction.</p></article><article class=\"feature-card\"><span class=\"step-label\">04</span><h3>Evaluation before rollout</h3><p>Test conversation paths, language requirements, failure cases, and handover behavior.</p></article></div></div></section><section class=\"section wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>How it comes together</span><h2>A connected path from input to outcome.</h2></div><div class=\"pipeline\"><div><span>01</span><h3>Understand the request</h3></div><div><span>02</span><h3>Find approved information</h3></div><div><span>03</span><h3>Complete the permitted task</h3></div><div><span>04</span><h3>Handover with context</h3></div></div></section><section class=\"section cream-dark\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Applied to your industry</span><h2>Built for the context that matters.</h2></div><div class=\"grid three\"><a class=\"card \" href=\"/industries/contact-centers/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 5a3 3 0 0 1 6 0v7a3 3 0 0 1-6 0V5zM5 10v2a7 7 0 0 0 14 0v-2M12 19v3M8 22h8\"></path></svg></span><h3>Contact centers</h3><p>Connect voice agents, human agents, and customer context in one service workflow.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Contact centers</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card \" href=\"/industries/real-estate/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2 11l10-9 10 9M5 9v13h14V9M9 22v-8h6v8\"></path></svg></span><h3>Real estate</h3><p>Connect property information, buyer questions, and follow-ups so your team can focus on relationships.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Real estate</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card \" href=\"/industries/healthcare/\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 3h8v5h5v8h-5v5H8v-5H3V8h5V3z\"></path></svg></span><h3>Healthcare</h3><p>Make administrative work easier while preserving accountable clinical decisions.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Healthcare</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a></div></div></section><section class=\"section wrap\"><div class=\"faq-grid\"><div><span class=\"eyebrow\"><i></i>Before we begin</span><h2>Useful details. <br><span>Clear expectations.</span></h2></div><div class=\"faq-list\"><details><summary>Can the same workflow support voice and chat?<span>+</span></summary><p>Yes. Shared orchestration can serve multiple channels while adapting the experience to each channel.</p></details><details><summary>What happens after deployment?<span>+</span></summary><p>We agree the operating model with you: managed support, internal handover, or a combination with clear responsibilities.</p></details></div></div></section><section class=\"cta-section dark\"><div class=\"wrap cta-grid\"><div><span class=\"eyebrow\"><i></i>A conversation is a good place to start</span><h2>Let’s build a useful <br><span>next step together.</span></h2><p>Tell us what could work better.<br>We'll help you find the intelligent way forward.</p><div class=\"actions\"><a class=\"btn light\" href=\"/contact/\">Talk to our team<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a><a class=\"btn ghost\" href=\"/inquiry/\">Send a project brief<svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></div></section>"
+}

@@ -1,0 +1,138 @@
+{
+ "route": "/services/private-ai/",
+ "template": "page",
+ "meta": {
+  "title": "Private LLM Deployment India | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/services/private-ai/",
+  "tags": {
+   "viewport": "width=device-width,initial-scale=1",
+   "description": "Private LLM deployment for Indian businesses. Deploy Llama, Mistral, Phi on your servers. RAG, fine-tuning, and API. DPDP compliant. From ₹8L.",
+   "robots": "index, follow",
+   "theme-color": "#faf9f5",
+   "og:title": "Private LLM Deployment India | Velozity Global",
+   "og:description": "Private LLM deployment for Indian businesses. Deploy Llama, Mistral, Phi on your servers. RAG, fine-tuning, and API. DPDP compliant. From ₹8L.",
+   "og:type": "website",
+   "og:url": "https://www.velozityglobal.com/services/private-ai/",
+   "og:site_name": "Velozity Global Solutions",
+   "og:image": "https://www.velozityglobal.com/assets/brand/og-default.png",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Private LLM Deployment India | Velozity Global",
+   "twitter:description": "Private LLM deployment for Indian businesses. Deploy Llama, Mistral, Phi on your servers. RAG, fine-tuning, and API. DPDP compliant. From ₹8L.",
+   "twitter:image": "https://www.velozityglobal.com/assets/brand/og-default.png"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Services",
+     "item": "https://www.velozityglobal.com/services/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Private LLM Deployment India"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "name": "Private LLM Deployment",
+   "description": "Private LLM deployment for Indian businesses. Deploy Llama, Mistral, Phi on your servers. RAG, fine-tuning, and API. DPDP compliant. From ₹8L.",
+   "provider": {
+    "@type": "Organization",
+    "name": "Velozity Global Solutions",
+    "address": [
+     {
+      "@type": "PostalAddress",
+      "streetAddress": "No.43, Padmanaba Nagar, Choolaimedu",
+      "addressLocality": "Chennai",
+      "addressRegion": "Tamil Nadu",
+      "postalCode": "600094",
+      "addressCountry": "IN"
+     },
+     {
+      "@type": "PostalAddress",
+      "streetAddress": "1205, Park Place Tower, Sheikh Zayed Road",
+      "addressLocality": "Dubai",
+      "addressCountry": "AE"
+     }
+    ],
+    "sameAs": [
+     "https://www.linkedin.com/company/velozityglobal/",
+     "https://clutch.co/profile/velozity-global-solutions-india",
+     "https://www.trustpilot.com/review/velozityglobal.com",
+     "https://www.crunchbase.com/organization/velozity-global-solutions",
+     "https://www.instagram.com/velozityglobalsolutions/"
+    ]
+   },
+   "url": "https://www.velozityglobal.com/services/private-ai/"
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Which LLM should I choose?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "For general tasks: Llama 3.1 8B (fast, efficient). For complex reasoning: Llama 3.1 70B or Mistral Large. For Indian languages: fine-tuned multilingual models. We test 2-3 options on your data and recommend the best performer."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need expensive GPUs?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "For 7-8B models: NVIDIA RTX 4090 (₹2-3L). For 70B models: NVIDIA A100 80GB (₹10-15L). We can also deploy on cloud GPU instances if on-premise is not required."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How accurate is RAG on my documents?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Typical accuracy: 90-95% on domain-specific queries. We benchmark against your ground truth and tune until accuracy meets your threshold. Accuracy depends on document quality and query complexity."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I use this as a ChatGPT replacement?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. We provide a chat interface similar to ChatGPT that runs on your private LLM. Your team gets AI assistance without data leaving your network."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What about model updates?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We provide model update packages (quarterly or as new models release). Updates are tested on your data before deployment. No automatic updates that break things."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is it DPDP Act compliant?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. All data stays on your infrastructure. We provide compliance documentation, audit logs, and access control configurations suitable for DPDP Act, RBI, and SEBI requirements."
+     }
+    }
+   ]
+  }
+ ],
+ "html": "<section class=\"pp-hero\"><div class=\"wrap\"><div class=\"pp-hero-text\">\n<div class=\"breadcrumbs\"><a href=\"/\">Home</a><span>/</span><a href=\"/services/\">Services</a><span>/</span><span aria-current=\"page\">Private LLM Deployment India</span></div>\n<span class=\"eyebrow\"><i></i>Services · Private AI</span>\n<h1>Private LLM deployment for Indian businesses.</h1>\n<p class=\"pp-hero-outcome\">Private LLM deployment services for Indian businesses that need to run large language models on their own infrastructure. Deploy Llama 3.1, Mistral, Phi-3, and other open-source models with RAG, fine-tuning, and API access — inside your data centre, with zero data leaving your network. Fully DPDP Act compliant.</p>\n\n<div class=\"actions\">\n<a class=\"btn light\" href=\"/inquiry/?interest=Private%20LLM%20Deployment\">Get a quote <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a>\n<a class=\"btn ghost\" href=\"https://wa.me/918072064524?text=Hi%20Velozity,%20I%20need%20private%20LLM%20deployment.\" target=\"_blank\" rel=\"noopener\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\" width=\"16\" height=\"16\" style=\"display:inline-block;vertical-align:middle;margin-right:6px\"><path d=\"M17.47 14.38c-.28-.14-1.65-.82-1.9-.91-.26-.1-.44-.14-.63.14-.19.28-.73.91-.89 1.1-.16.19-.33.21-.6.07-.28-.14-1.17-.43-2.23-1.37-.82-.74-1.38-1.65-1.54-1.93-.16-.28-.02-.43.12-.57.13-.13.28-.33.42-.5.14-.16.19-.28.28-.47.1-.19.05-.35-.02-.5-.07-.14-.63-1.52-.86-2.08-.23-.55-.46-.47-.63-.48h-.54c-.19 0-.5.07-.76.35-.26.28-1 .98-1 2.38s1.02 2.76 1.17 2.95c.14.19 2.01 3.07 4.88 4.3.68.3 1.21.47 1.63.6.68.22 1.3.19 1.79.12.55-.08 1.65-.67 1.88-1.33.23-.65.23-1.21.16-1.33-.07-.12-.26-.19-.54-.33zM12.05 21.5c-1.77 0-3.5-.48-5.02-1.38l-.36-.21-3.73.98.99-3.63-.24-.37A9.43 9.43 0 0 1 2.5 12.05C2.5 6.8 6.8 2.5 12.05 2.5c2.55 0 4.95 1 6.76 2.8a9.5 9.5 0 0 1 2.8 6.75c0 5.25-4.3 9.55-9.56 9.55zM12.05.5C5.7.5.5 5.7.5 12.05c0 2.05.54 4.05 1.56 5.82L.5 23.5l5.78-1.52a11.5 11.5 0 0 0 5.77 1.55C18.4 23.53 23.6 18.33 23.6 12.05 23.6 5.77 18.4.5 12.05.5z\"></path></svg>WhatsApp us</a>\n</div>\n</div></div></section><section class=\"pp-audience\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Who it is for</span>\n<h2>Who needs private LLM deployment in India.</h2></div>\n<ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Banks running AI on customer transaction data</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Healthcare organisations processing patient records with AI</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Legal firms using AI for contract review and research</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Government agencies needing sovereign AI infrastructure</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Enterprises wanting ChatGPT-like capabilities without data risk</span></li></ul></div></section><section class=\"pp-problem\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>The problem</span>\n<h2>Why private LLM deployment needs expertise.</h2></div>\n<div class=\"pp-problem-grid\"><div class=\"pp-pain\"><div class=\"pp-pain-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 11V7a7 7 0 0 1 14 0v4M3 11h18v11H3z\"></path></svg></div><h3>ChatGPT and OpenAI see your data</h3><p>When you use OpenAI or Azure OpenAI, your prompts and data are sent to external servers. For banking, healthcare, and legal data, this is a compliance violation. You need the capability without the data risk.</p></div><div class=\"pp-pain\"><div class=\"pp-pain-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 6l-6 6 6 6M16 6l6 6-6 6M14 3l-4 18\"></path></svg></div><h3>Deploying LLMs is harder than it looks</h3><p>Download a model from Hugging Face, set up vLLM, configure GPU memory, tune batch sizes, build a RAG pipeline — most IT teams have never done this. Failed attempts waste weeks and GPU budget.</p></div><div class=\"pp-pain\"><div class=\"pp-pain-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6\"></path></svg></div><h3>Fine-tuning without expertise wastes money</h3><p>Fine-tuning a model on the wrong data, with wrong hyperparameters, or for the wrong task produces a model that is worse than the base model. You burn GPU hours and get nothing useful.</p></div></div></div></section><section class=\"pp-features\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Features</span>\n<h2>Private LLM deployment — what we deliver.</h2></div>\n<div class=\"grid two\"><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l2.7 6.3L21 12l-6.3 2.7L12 21l-2.7-6.3L3 12l6.3-2.7L12 3z\"></path></svg></span><h3>Model selection and deployment</h3><p>We evaluate your use case and select the optimal model — Llama 3.1 (8B/70B), Mistral, Phi-3, or domain-specific models. Deploy with vLLM or TGI for production-grade inference.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 6c0-4 16-4 16 0s-16 4-16 0zM4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0\"></path></svg></span><h3>RAG pipeline setup</h3><p>Retrieval-Augmented Generation with your company documents. Vector database (Qdrant/Weaviate), document ingestion pipeline, and citation-backed answers. Accuracy-tested on your content.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 6l-6 6 6 6M16 6l6 6-6 6M14 3l-4 18\"></path></svg></span><h3>Fine-tuning on your data</h3><p>Fine-tune base models on your domain data — customer interactions, legal documents, medical records, or product catalogues. LoRA and QLoRA for efficient fine-tuning on single GPUs.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 6l-6 6 6 6M16 6l6 6-6 6M14 3l-4 18\"></path></svg></span><h3>OpenAI-compatible API</h3><p>Drop-in replacement for OpenAI API. Your existing applications, chatbots, and integrations work by changing one URL. Supports chat completions, embeddings, and function calling.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l8 3v6c0 5-8 10-8 10S4 17 4 12V6l8-3zM8 12l3 3 5-6\"></path></svg></span><h3>Security and compliance</h3><p>Role-based access, API key management, audit logging, and encryption. DPDP Act compliance documentation included. Suitable for RBI-regulated and SEBI-regulated workloads.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 3v18h18M7 15l4-5 4 3 6-8\"></path></svg></span><h3>Performance monitoring</h3><p>Token throughput, latency percentiles, GPU utilisation, and error rate monitoring. Alerts for model degradation, resource exhaustion, and anomalies.</p></article></div></div></section><section class=\"pp-steps\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>How it works</span>\n<h2>From planning to private AI in 4-6 weeks.</h2></div>\n<div class=\"pipeline\"><div><span>01</span><h3>Use case and model assessment</h3><p>We evaluate your AI use cases, data sensitivity, query volume, and latency requirements. Recommend model, hardware, and architecture.</p></div><div><span>02</span><h3>Infrastructure setup</h3><p>Provision GPU servers (your hardware or our On-Prem AI Server). Install inference framework, vector database, and monitoring stack.</p></div><div><span>03</span><h3>Model deployment and RAG</h3><p>Deploy selected models. Build RAG pipeline with your documents. Set up API endpoints and authentication. Fine-tune if needed.</p></div><div><span>04</span><h3>Testing and handoff</h3><p>Accuracy testing against your ground truth. Load testing for throughput. Security audit. Train your team on management and monitoring.</p></div></div></div></section><section class=\"pp-pricing\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Pricing</span>\n<h2>Private LLM deployment pricing in India.</h2></div>\n<div class=\"pp-pricing-grid\"><div class=\"pricing-tier\"><h3>LLM Deployment</h3><div class=\"tier-meta\"><strong>₹8-15 Lakhs</strong><span>2-4 weeks</span></div><p>Deploy a single LLM with API access on your infrastructure.</p><ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Model selection and testing</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Server setup and deployment</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>OpenAI-compatible API</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Basic monitoring</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Security configuration</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>3-month support</span></li></ul></div><div class=\"pricing-tier\"><h3>LLM + RAG</h3><div class=\"tier-meta\"><strong>₹15-30 Lakhs</strong><span>4-8 weeks</span></div><p>LLM with RAG pipeline, document ingestion, and fine-tuning.</p><ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Everything in LLM Deployment</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>RAG pipeline with vector DB</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Document ingestion pipeline</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Fine-tuning on your data</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Accuracy benchmarking</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>6-month support</span></li></ul></div><div class=\"pricing-tier\"><h3>Enterprise AI Platform</h3><div class=\"tier-meta\"><strong>₹30L-1 Crore</strong><span>8-16 weeks</span></div><p>Multi-model platform with multiple RAG sources and custom training.</p><ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Everything in LLM + RAG</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Multiple models and endpoints</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Multi-source RAG</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Custom model training</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>HA and failover</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Dedicated support</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>SLA guarantee</span></li></ul></div></div></div></section><section class=\"pp-compare\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Comparison</span>\n<h2>Private LLM vs cloud AI APIs.</h2></div>\n<div style=\"overflow-x:auto\"><table class=\"compare-table\"><thead><tr><th>Feature</th><th>Velozity</th><th>Typical alternatives</th></tr></thead><tbody><tr><td>Data privacy</td><td><strong>Zero data leaves your network</strong></td><td>Data sent to cloud providers</td></tr><tr><td>Recurring cost</td><td><strong>Zero API fees — own your models</strong></td><td>₹50K-5L/month in API costs</td></tr><tr><td>Model choice</td><td><strong>Any open-source model</strong></td><td>Locked to provider models</td></tr><tr><td>Fine-tuning</td><td><strong>Full control on your data</strong></td><td>Limited or expensive</td></tr><tr><td>RAG accuracy</td><td><strong>Tested on your ground truth</strong></td><td>Generic RAG pipeline</td></tr><tr><td>India pricing</td><td><strong>From ₹8 Lakhs (one-time)</strong></td><td>₹5-20L/year in API costs</td></tr></tbody></table></div></div></section><section class=\"pp-results\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Proof</span>\n<h2>Real results.</h2></div>\n<div class=\"article-callout\"><h3>Private LLMs running in Indian enterprises</h3><p>We have deployed private LLMs for banks (document processing), hospitals (clinical AI), and law firms (contract review) across India. Zero data breaches. Average RAG accuracy: 94% on domain-specific queries.</p>\n<a class=\"text-link\" href=\"/products/on-prem-os/\">Read the case study <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></section><section class=\"pp-faq\"><div class=\"wrap\"><div class=\"faq-grid\"><div><span class=\"eyebrow\"><i></i>FAQ</span>\n<h2>Private LLM deployment India — FAQs.</h2></div>\n<div class=\"faq-list\"><details><summary>Which LLM should I choose?<span>+</span></summary><p>For general tasks: Llama 3.1 8B (fast, efficient). For complex reasoning: Llama 3.1 70B or Mistral Large. For Indian languages: fine-tuned multilingual models. We test 2-3 options on your data and recommend the best performer.</p></details><details><summary>Do I need expensive GPUs?<span>+</span></summary><p>For 7-8B models: NVIDIA RTX 4090 (₹2-3L). For 70B models: NVIDIA A100 80GB (₹10-15L). We can also deploy on cloud GPU instances if on-premise is not required.</p></details><details><summary>How accurate is RAG on my documents?<span>+</span></summary><p>Typical accuracy: 90-95% on domain-specific queries. We benchmark against your ground truth and tune until accuracy meets your threshold. Accuracy depends on document quality and query complexity.</p></details><details><summary>Can I use this as a ChatGPT replacement?<span>+</span></summary><p>Yes. We provide a chat interface similar to ChatGPT that runs on your private LLM. Your team gets AI assistance without data leaving your network.</p></details><details><summary>What about model updates?<span>+</span></summary><p>We provide model update packages (quarterly or as new models release). Updates are tested on your data before deployment. No automatic updates that break things.</p></details><details><summary>Is it DPDP Act compliant?<span>+</span></summary><p>Yes. All data stays on your infrastructure. We provide compliance documentation, audit logs, and access control configurations suitable for DPDP Act, RBI, and SEBI requirements.</p></details></div></div></div></section><section class=\"pp-guides\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Related</span>\n<h2>Explore more.</h2></div><div class=\"grid two\"><a class=\"card\" href=\"/on-premise-ai-server-india/\"><h3>On-Premise AI Server India</h3><p>GPU server hardware for private AI.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: On-Premise AI Server India</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card\" href=\"/guides/how-to-deploy-llm-on-premise/\"><h3>How to Deploy LLM On-Premise</h3><p>Step-by-step deployment guide.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: How to Deploy LLM On-Premise</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card\" href=\"/ai-development-company-chennai/\"><h3>AI Development Company Chennai</h3><p>Custom AI development from Chennai.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: AI Development Company Chennai</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a></div></div></section><section class=\"cta-section dark\"><div class=\"wrap cta-grid\"><div><span class=\"eyebrow\"><i></i>A conversation is a good place to start</span>\n<h2>Run AI on your terms. <br><span>Deploy a private LLM.</span></h2>\n<p>Tell us what could work better. We'll help you find the intelligent way forward.<br>Call us: <a href=\"tel:+918072064524\" style=\"color:#fff\">+91 80720 64524</a></p>\n<div class=\"actions\"><a class=\"btn light\" href=\"/contact/\">Talk to our team <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a>\n<a class=\"btn ghost\" href=\"/inquiry/\">Send a project brief <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div>\n</div></section>"
+}

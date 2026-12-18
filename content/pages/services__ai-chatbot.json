@@ -1,0 +1,158 @@
+{
+ "route": "/services/ai-chatbot/",
+ "template": "page",
+ "meta": {
+  "title": "AI Chatbot Development Company in India | Velozity Global",
+  "canonical": "https://www.velozityglobal.com/services/ai-chatbot/",
+  "tags": {
+   "viewport": "width=device-width,initial-scale=1",
+   "description": "AI chatbot development for WhatsApp, web and voice — Arabic, English and Indian languages, answering from your own documents with RAG. Chatbots from ₹2 Lakhs.",
+   "robots": "index, follow",
+   "theme-color": "#faf9f5",
+   "og:title": "AI Chatbot Development Company in India | Velozity Global",
+   "og:description": "AI chatbot development for WhatsApp, web and voice — Arabic, English and Indian languages, answering from your own documents with RAG. Chatbots from ₹2 Lakhs.",
+   "og:type": "website",
+   "og:url": "https://www.velozityglobal.com/services/ai-chatbot/",
+   "og:site_name": "Velozity Global Solutions",
+   "og:image": "https://www.velozityglobal.com/assets/brand/og-default.png",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "AI Chatbot Development Company in India | Velozity Global",
+   "twitter:description": "AI chatbot development for WhatsApp, web and voice — Arabic, English and Indian languages, answering from your own documents with RAG. Chatbots from ₹2 Lakhs.",
+   "twitter:image": "https://www.velozityglobal.com/assets/brand/og-default.png"
+  }
+ },
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.velozityglobal.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Services",
+     "item": "https://www.velozityglobal.com/services/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "AI Chatbot Development"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "name": "AI Chatbot Development",
+   "description": "AI chatbot development for WhatsApp, web and voice — Arabic, English and Indian languages, answering from your own documents with RAG. Chatbots from ₹2 Lakhs.",
+   "areaServed": [
+    {
+     "@type": "Country",
+     "name": "India"
+    },
+    {
+     "@type": "Country",
+     "name": "United Arab Emirates"
+    }
+   ],
+   "provider": {
+    "@type": "Organization",
+    "name": "Velozity Global Solutions",
+    "url": "https://www.velozityglobal.com/",
+    "telephone": "+91-80720-64524",
+    "address": [
+     {
+      "@type": "PostalAddress",
+      "streetAddress": "No.43, Padmanaba Nagar, Choolaimedu",
+      "addressLocality": "Chennai",
+      "addressRegion": "Tamil Nadu",
+      "postalCode": "600094",
+      "addressCountry": "IN"
+     },
+     {
+      "@type": "PostalAddress",
+      "streetAddress": "1205, Park Place Tower, Sheikh Zayed Road",
+      "addressLocality": "Dubai",
+      "addressCountry": "AE"
+     }
+    ],
+    "sameAs": [
+     "https://www.linkedin.com/company/velozityglobal/",
+     "https://clutch.co/profile/velozity-global-solutions-india",
+     "https://www.trustpilot.com/review/velozityglobal.com",
+     "https://www.crunchbase.com/organization/velozity-global-solutions",
+     "https://www.instagram.com/velozityglobalsolutions/"
+    ]
+   },
+   "url": "https://www.velozityglobal.com/services/ai-chatbot/"
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How much does AI chatbot development cost in India?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A grounded FAQ chatbot on one channel costs ₹2–5 Lakhs. A WhatsApp AI agent with CRM integration and lead qualification costs ₹5–15 Lakhs. Enterprise RAG assistants with voice and access control cost ₹15–50 Lakhs. Running costs for WhatsApp and model usage are separate."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do you do Arabic chatbot development?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Our chatbots converse in Arabic and English and reply in the language the customer uses. For UAE and GCC clients we test with real Gulf-dialect messages and mixed Arabic-English text, which is how most customers actually write."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Are you a WhatsApp chatbot development company?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. We set up the official WhatsApp Business Platform through Meta — number registration, business verification and message templates — and build the AI on top. We do not use unofficial tools that risk your number being banned."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is a RAG chatbot and do we need one?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A RAG chatbot retrieves relevant passages from your documents before answering, so replies are grounded in your content rather than the model's general knowledge. If your answers live in manuals, policies or price lists, you need RAG. Our RAG guide explains it in plain language."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the difference between a chatbot and a WhatsApp AI agent for business?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A chatbot answers questions. An AI agent also takes actions — it qualifies the lead, books the appointment, updates your CRM and follows up. Most businesses start with answers and add actions once the bot has earned trust."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will the chatbot give wrong answers?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We restrict answers to your approved content, add guardrails for prices and policies, and set the bot to hand over when it is unsure. Every conversation is logged, so you can review and correct answers during the pilot."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can the chatbot run on our own servers?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Where data rules are strict — banking, healthcare, government — we can deploy open models on-premise or in your private cloud, so customer data never leaves your environment. See our private LLM deployment work."
+     }
+    }
+   ]
+  }
+ ],
+ "html": "<section class=\"pp-hero\"><div class=\"wrap\"><div class=\"pp-hero-text\">\n<div class=\"breadcrumbs\"><a href=\"/\">Home</a><span>/</span><a href=\"/services/\">Services</a><span>/</span><span aria-current=\"page\">AI Chatbot Development</span></div>\n<span class=\"eyebrow\"><i></i>Services · AI Chatbots</span>\n<h1>AI chatbot development company in India.</h1>\n<p class=\"pp-hero-outcome\">Velozity is an AI chatbot development company in India that builds chatbots which answer from your own content, work on WhatsApp, and know when to hand over to a person. We built <a href=\"/services/real-estate-ai-agent/\">Aurelle</a>, a real estate AI agent that talks to buyers in English and Arabic on WhatsApp and by phone, and our <a href=\"/services/business-ai-automation/\">business AI automation</a> answers enquiries across WhatsApp, Instagram and the web. We build yours from Chennai for businesses in India and the UAE.</p>\n<div class=\"actions\"><a class=\"btn light\" href=\"/inquiry/?interest=AI%20Chatbot%20Development\">Get a quote <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a>\n<a class=\"btn ghost\" href=\"https://wa.me/918072064524?text=Hi%20Velozity,%20I%20am%20interested%20in%20AI%20Chatbot%20Development.\" target=\"_blank\" rel=\"noopener\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\" width=\"16\" height=\"16\" style=\"display:inline-block;vertical-align:middle;margin-right:6px\"><path d=\"M17.47 14.38c-.28-.14-1.65-.82-1.9-.91-.26-.1-.44-.14-.63.14-.19.28-.73.91-.89 1.1-.16.19-.33.21-.6.07-.28-.14-1.17-.43-2.23-1.37-.82-.74-1.38-1.65-1.54-1.93-.16-.28-.02-.43.12-.57.13-.13.28-.33.42-.5.14-.16.19-.28.28-.47.1-.19.05-.35-.02-.5-.07-.14-.63-1.52-.86-2.08-.23-.55-.46-.47-.63-.48h-.54c-.19 0-.5.07-.76.35-.26.28-1 .98-1 2.38s1.02 2.76 1.17 2.95c.14.19 2.01 3.07 4.88 4.3.68.3 1.21.47 1.63.6.68.22 1.3.19 1.79.12.55-.08 1.65-.67 1.88-1.33.23-.65.23-1.21.16-1.33-.07-.12-.26-.19-.54-.33zM12.05 21.5c-1.77 0-3.5-.48-5.02-1.38l-.36-.21-3.73.98.99-3.63-.24-.37A9.43 9.43 0 0 1 2.5 12.05C2.5 6.8 6.8 2.5 12.05 2.5c2.55 0 4.95 1 6.76 2.8a9.5 9.5 0 0 1 2.8 6.75c0 5.25-4.3 9.55-9.56 9.55zM12.05.5C5.7.5.5 5.7.5 12.05c0 2.05.54 4.05 1.56 5.82L.5 23.5l5.78-1.52a11.5 11.5 0 0 0 5.77 1.55C18.4 23.53 23.6 18.33 23.6 12.05 23.6 5.77 18.4.5 12.05.5z\"></path></svg>WhatsApp us</a></div>\n</div></div></section><section class=\"pp-audience\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Who it is for</span>\n<h2>Who needs an AI chatbot built properly.</h2></div>\n<ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Businesses getting more WhatsApp enquiries than the team can answer, especially after hours</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>UAE companies that need an Arabic chatbot that understands Gulf Arabic, not just translated English</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Support teams answering the same fifty questions from manuals, policies and price lists every day</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Companies with internal knowledge — SOPs, contracts, product specs — that staff cannot search quickly</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Teams that tried a rule-based bot, watched customers hit dead ends, and want something that actually understands</span></li></ul></div></section><section class=\"pp-problem\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>The problem</span>\n<h2>Why most chatbots disappoint.</h2></div>\n<div class=\"pp-problem-grid\"><div class=\"pp-pain\"><div class=\"pp-pain-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 4h6v6H4zM14 14h6v6h-6zM7 10v7h7M14 7h6M17 4v6\"></path></svg></div><h3>Menus pretending to be AI</h3><p>Press 1 for sales, press 2 for support. Rule-based bots break the moment a customer types a real question, and the customer leaves more frustrated than if there had been no bot at all.</p></div><div class=\"pp-pain\"><div class=\"pp-pain-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l8 3v6c0 5-8 10-8 10S4 17 4 12V6l8-3zM8 12l3 3 5-6\"></path></svg></div><h3>Confident wrong answers</h3><p>A chatbot wired straight to a language model will invent prices, policies and delivery dates. Without retrieval from your approved content and clear guardrails, one wrong answer costs more than the bot saves.</p></div><div class=\"pp-pain\"><div class=\"pp-pain-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75\"></path></svg></div><h3>No way out to a human</h3><p>Bots that refuse to hand over trap customers in a loop. The best chatbots know their limits and pass the conversation to your team with a summary, so nobody repeats themselves.</p></div></div></div></section><section class=\"pp-features\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>What we build</span>\n<h2>What our AI chatbots do.</h2></div>\n<div class=\"grid two\"><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z\"></path></svg></span><h3>WhatsApp chatbot and AI agent</h3><p>Built on the official WhatsApp Business Platform with a verified profile, approved templates and opt-in management. The bot answers, shares catalogues and brochures, books appointments and sends payment links inside the chat.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z\"></path></svg></span><h3>Arabic and Indian languages</h3><p>Conversations in Arabic, English, Hindi, Tamil, Malayalam, Kannada, Telugu and more, replying in the language the customer writes in. Arabic chatbots are tested with real Gulf-dialect messages, not just Modern Standard Arabic.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 6c0-4 16-4 16 0s-16 4-16 0zM4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0\"></path></svg></span><h3>RAG on your own documents</h3><p>Retrieval-augmented generation grounds every answer in your PDFs, manuals, price lists and policies. The bot cites what it found and says 'I don't know' when the answer is not there. Read <a href=\"/blog/what-is-rag-in-ai-chatbots/\">how RAG works</a>.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 2L3 14h9l-1 10 10-12h-9l1-10z\"></path></svg></span><h3>Actions, not just answers</h3><p>The chatbot can check order status, create a lead in your CRM, book a slot in your calendar or raise a support ticket. This is the step from chatbot to <a href=\"/services/ai-agents/\">AI agent</a>.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 5a3 3 0 0 1 6 0v7a3 3 0 0 1-6 0V5zM5 10v2a7 7 0 0 0 14 0v-2M12 19v3M8 22h8\"></path></svg></span><h3>Voice on the same brain</h3><p>Pair the chatbot with a voice agent so phone callers get the same answers. Our <a href=\"/products/ai-receptionist/\">AI Receptionist</a> handles calls in Hindi and English; Aurelle answers calls in English and Arabic.</p></article><article class=\"feature-card\"><span class=\"card-icon\"><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 3v18h18M7 15l4-5 4 3 6-8\"></path></svg></span><h3>Handover, inbox and analytics</h3><p>One inbox for every conversation, human handover with a summary, and reports on volume, resolution, top questions and lost leads. You see where the bot helps and where it needs more content.</p></article></div></div></section><section class=\"pp-steps\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>How it works</span>\n<h2>How we build your AI chatbot.</h2></div>\n<div class=\"pipeline\"><div><span>01</span><h3>Content and use cases</h3><p>We collect the questions customers actually ask — from WhatsApp exports, emails and call notes — and the documents that answer them. We agree what the bot must never answer on its own.</p></div><div><span>02</span><h3>Build and ground</h3><p>We set up retrieval on your content, connect WhatsApp, web or Instagram, and wire in your CRM or booking system. You test it on your own phone from week one.</p></div><div><span>03</span><h3>Pilot with review</h3><p>The bot goes live on one channel with your team reviewing conversations. We tune answers, tone and handover rules from real traffic.</p></div><div><span>04</span><h3>Scale and maintain</h3><p>Add channels, languages and actions once the pilot proves itself. We update content, monitor answer quality and keep model costs in check.</p></div></div></div></section><section class=\"pp-pricing\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Pricing</span>\n<h2>AI chatbot development cost.</h2></div><div class=\"pp-pricing-grid\"><div class=\"pricing-tier\"><h3>FAQ Chatbot</h3><div class=\"tier-meta\"><strong>₹2–5 Lakhs</strong><span>3–5 weeks</span></div><p>A grounded chatbot on your website or WhatsApp that answers from your content.</p><ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>One channel — web or WhatsApp</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Trained on your FAQs and documents</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Human handover by email or inbox</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>English plus one language</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Conversation analytics</span></li></ul></div><div class=\"pricing-tier\"><h3>WhatsApp AI Agent</h3><div class=\"tier-meta\"><strong>₹5–15 Lakhs</strong><span>6–10 weeks</span></div><p>A multi-channel agent that qualifies leads, books appointments and updates your CRM.</p><ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>WhatsApp, Instagram and web chat</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Lead qualification and scoring</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>CRM and calendar integration</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Arabic or Indian language support</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Shared team inbox</span></li></ul></div><div class=\"pricing-tier\"><h3>Enterprise RAG Assistant</h3><div class=\"tier-meta\"><strong>₹15–50 Lakhs</strong><span>10–16 weeks</span></div><p>A knowledge assistant over large document sets, with access control and voice.</p><ul class=\"check-list\"><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>RAG over thousands of documents</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Role-based access to sources</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Voice agent on the same knowledge</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>On-premise or private cloud option</span></li><li><svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"></path></svg><span>Monitoring and evaluation suite</span></li></ul></div></div><p style=\"margin-top:20px;color:var(--muted);font-size:.92rem\">WhatsApp conversation charges are billed by Meta, and language model usage is billed by the provider or runs on your own server. See our <a href=\"/blog/ai-chatbot-development-cost-india/\">AI chatbot development cost guide</a> for a detailed breakdown.</p></div></section><section class=\"pp-compare\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Comparison</span>\n<h2>Velozity AI chatbot vs a rule-based chatbot builder.</h2></div>\n<div style=\"overflow-x:auto\"><table class=\"compare-table\"><thead><tr><th>Feature</th><th>Velozity</th><th>Typical alternatives</th></tr></thead><tbody><tr><td>Understands free text</td><td><strong>Yes — natural language in many languages</strong></td><td>Keywords and button menus only</td></tr><tr><td>Answers from your documents</td><td><strong>RAG over your PDFs, policies and catalogues</strong></td><td>Pre-written replies only</td></tr><tr><td>Arabic support</td><td><strong>Tested with Gulf-dialect messages</strong></td><td>Translated English scripts</td></tr><tr><td>Takes actions</td><td><strong>Books, updates CRM, raises tickets</strong></td><td>Collects a form, then stops</td></tr><tr><td>Handover</td><td><strong>To a person with a conversation summary</strong></td><td>Dead end or a generic email address</td></tr><tr><td>Data and hosting</td><td><strong>Your cloud or on-premise if required</strong></td><td>Vendor's shared platform</td></tr></tbody></table></div></div></section><section class=\"pp-results\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Proof</span>\n<h2>Chatbots and AI agents we already run.</h2></div>\n<div class=\"article-callout\"><h3>From property enquiries to a dairy co-operative's website</h3><p><a href=\"/services/real-estate-ai-agent/\">Aurelle</a> answers property buyers on WhatsApp and phone in English, Arabic, Russian and Hindi, shares all-in cost breakdowns and books viewings, answering only from approved listings and documents. For KMF Nandini we built the 'Ask Nandini' AI chatbot as part of the platform we run — see the <a href=\"/case-studies/kmf-nandini/\">case study</a>. Our <a href=\"/case-studies/ai-receptionist-healthcare/\">AI Receptionist case study</a> shows the same approach on voice for healthcare.</p>\n<a class=\"text-link\" href=\"/services/business-ai-automation/\">See business AI automation <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div></section><section class=\"pp-faq\"><div class=\"wrap\"><div class=\"faq-grid\"><div><span class=\"eyebrow\"><i></i>FAQ</span>\n<h2>AI chatbot development company — FAQs.</h2></div>\n<div class=\"faq-list\"><details><summary>How much does AI chatbot development cost in India?<span>+</span></summary><p>A grounded FAQ chatbot on one channel costs ₹2–5 Lakhs. A WhatsApp AI agent with CRM integration and lead qualification costs ₹5–15 Lakhs. Enterprise RAG assistants with voice and access control cost ₹15–50 Lakhs. Running costs for WhatsApp and model usage are separate.</p></details><details><summary>Do you do Arabic chatbot development?<span>+</span></summary><p>Yes. Our chatbots converse in Arabic and English and reply in the language the customer uses. For UAE and GCC clients we test with real Gulf-dialect messages and mixed Arabic-English text, which is how most customers actually write.</p></details><details><summary>Are you a WhatsApp chatbot development company?<span>+</span></summary><p>Yes. We set up the official WhatsApp Business Platform through Meta — number registration, business verification and message templates — and build the AI on top. We do not use unofficial tools that risk your number being banned.</p></details><details><summary>What is a RAG chatbot and do we need one?<span>+</span></summary><p>A RAG chatbot retrieves relevant passages from your documents before answering, so replies are grounded in your content rather than the model's general knowledge. If your answers live in manuals, policies or price lists, you need RAG. Our <a href=\"/blog/what-is-rag-in-ai-chatbots/\">RAG guide</a> explains it in plain language.</p></details><details><summary>What is the difference between a chatbot and a WhatsApp AI agent for business?<span>+</span></summary><p>A chatbot answers questions. An AI agent also takes actions — it qualifies the lead, books the appointment, updates your CRM and follows up. Most businesses start with answers and add actions once the bot has earned trust.</p></details><details><summary>Will the chatbot give wrong answers?<span>+</span></summary><p>We restrict answers to your approved content, add guardrails for prices and policies, and set the bot to hand over when it is unsure. Every conversation is logged, so you can review and correct answers during the pilot.</p></details><details><summary>Can the chatbot run on our own servers?<span>+</span></summary><p>Yes. Where data rules are strict — banking, healthcare, government — we can deploy open models on-premise or in your private cloud, so customer data never leaves your environment. See our <a href=\"/services/private-ai/\">private LLM deployment</a> work.</p></details></div></div></div></section><section class=\"pp-guides\"><div class=\"wrap\"><div class=\"section-heading\"><span class=\"eyebrow\"><i></i>Related</span>\n<h2>Explore more.</h2></div><div class=\"grid two\"><a class=\"card\" href=\"/blog/ai-chatbot-development-cost-india/\"><h3>AI chatbot development cost</h3><p>What chatbots and AI agents cost in India in 2026.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: AI chatbot development cost</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card\" href=\"/blog/what-is-rag-in-ai-chatbots/\"><h3>What is RAG in AI chatbots</h3><p>How retrieval keeps a chatbot's answers honest.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: What is RAG in AI chatbots</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card\" href=\"/services/real-estate-ai-agent/\"><h3>Aurelle real estate AI agent</h3><p>WhatsApp and voice AI for brokerages and developers.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Aurelle real estate AI agent</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a><a class=\"card\" href=\"/services/business-ai-automation/\"><h3>Business AI automation</h3><p>WhatsApp, Instagram and web enquiries answered instantly.</p><span class=\"card-link\">Explore<span class=\"sr-only\">: Business AI automation</span> <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></span></a></div></div></section><section class=\"cta-section dark\"><div class=\"wrap cta-grid\"><div><span class=\"eyebrow\"><i></i>A conversation is a good place to start</span>\n<h2>Every enquiry answered. <br><span>Every answer correct.</span></h2>\n<p>Send us your top twenty customer questions and the documents that answer them. We will show you what your chatbot would say.<br>Call us: <a href=\"tel:+918072064524\" style=\"color:#fff\">+91 80720 64524</a></p>\n<div class=\"actions\"><a class=\"btn light\" href=\"/contact/\">Talk to our team <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a>\n<a class=\"btn ghost\" href=\"/inquiry/?interest=AI%20Chatbot%20Development\">Send a project brief <svg class=\"icon \" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16M14 6l6 6-6 6\"></path></svg></a></div></div>\n</div></section>"
+}
